@@ -80,6 +80,9 @@ svg.i { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: rou
 .brand .intro { color: var(--fg); max-width: 58ch; margin-top: 22px; font-size: 16px; text-wrap: pretty; }
 .brand #stat { margin-top: 12px; }
 .brand p b.hi { color: var(--accent2); }
+/* Tooltip "secreto": data e hora da publicação, só com Ctrl+Alt pressionados sobre a data */
+#upd { position: relative; }
+#upd .tip { position: absolute; bottom: calc(100% + 6px); left: 50%; transform: translateX(-50%); white-space: nowrap; z-index: 40; padding: 5px 9px; font-size: 13px; color: var(--fg); background: var(--panel); border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 6px 18px rgb(0 0 0 / .18); pointer-events: none; font-variant-numeric: tabular-nums; }
 .theme { position: absolute; top: 12px; right: max(16px, env(safe-area-inset-right, 0px)); width: 40px; height: 40px; display: grid; place-items: center; padding: 0; color: var(--fg); background: var(--panel); border: 1px solid var(--line); border-radius: 50%; cursor: pointer; }
 .theme svg { width: 20px; height: 20px; }
 .theme:hover { border-color: var(--logo); color: var(--logo); }
@@ -589,7 +592,10 @@ footer p { max-width: 68ch; margin: 0 0 10px; }
       const per = state.pub.mode === 'range' ? 'publicados entre ' + rangeText(r[0], r[1]) : (state.pub.mode === 'd1' ? 'publicados no último dia' : 'nos ' + q[1].toLowerCase());
       stat.append(' · ', el('b', 'hi', n), (n === 1 ? ' novo ' : ' novos ') + per);
     }
-    if (meta.updated) stat.append(' · Última atualização ' + full(meta.updated));
+    if (meta.updated) {
+      const upd = el('span', null, full(meta.updated)); upd.id = 'upd';
+      stat.append(' · Última atualização ', upd);
+    }
   }
 
   function drawCats(base) {
@@ -1089,9 +1095,28 @@ footer p { max-width: 68ch; margin: 0 0 10px; }
   $('vclr').addEventListener('click', () => { state.venues.clear(); save(); shown = PAGE; draw(); });
   $('more').addEventListener('click', () => { shown += PAGE; draw(); });
 
+  // Tooltip "secreto" na data da última atualização: só aparece com Ctrl+Alt pressionados e o mouse sobre a data
+  let builtAt = null, overUpd = false;
+  const secretTip = (on) => {
+    const u = $('upd'); if (!u) return;
+    const t = u.querySelector('.tip');
+    if (!on || !builtAt) { if (t) t.remove(); return; }
+    if (t) return;
+    const txt = builtAt.toLocaleString('pt-BR', { timeZone: 'America/Sao_Paulo', dateStyle: 'full', timeStyle: 'medium' });
+    u.append(el('span', 'tip', txt));
+  };
+  document.addEventListener('mouseover', (ev) => { overUpd = !!ev.target.closest?.('#upd'); secretTip(overUpd && ev.ctrlKey && ev.altKey); });
+  document.addEventListener('mousemove', (ev) => { if (overUpd) secretTip(ev.ctrlKey && ev.altKey); });
+  ['keydown', 'keyup'].forEach((k) => document.addEventListener(k, (ev) => { if (overUpd) secretTip(ev.ctrlKey && ev.altKey); }));
+  window.addEventListener('blur', () => secretTip(false));
+
   drawTabs();
-  fetch(DATA_URL).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((j) => {
-    meta = j.meta || {}; events = (j.events || []).filter((e) => e.e >= todayIso);
+  fetch(DATA_URL).then((r) => {
+    if (!r.ok) throw new Error(r.status);
+    const lm = r.headers.get('Last-Modified'); if (lm && !isNaN(Date.parse(lm))) builtAt = new Date(lm);
+    return r.json();
+  }).then((j) => {
+    meta = j.meta || {}; if (meta.built && !isNaN(Date.parse(meta.built))) builtAt = new Date(meta.built); events = (j.events || []).filter((e) => e.e >= todayIso);
     const vc = {}; events.forEach((e) => { if (e.v) vc[e.v] = (vc[e.v] || 0) + 1; });
     buildVenues(Object.keys(vc).filter((v) => vc[v] > 1).sort((a, b) => a.localeCompare(b, 'pt')));
     [...state.venues].forEach((v) => { if (!(vc[v] > 1)) state.venues.delete(v); });
