@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e174e8ea470c2@agendao-curitiba
+DTSTAMP:20261128T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261211T210000
+DTEND;TZID=America/Sao_Paulo:20261211T230000
+SUMMARY:Knaleta X Isqueiro
+LOCATION:Hera Bar\, Curitiba - PR
+DESCRIPTION:Festa que junta os coletivos Isqueiro e Knaleta pela primeira vez\, com line-up de música eletrônica acelerada no Hera Bar.\n\nhttps://agendaocuritiba.github.io/e/e174e8ea470c2.html
+URL:https://agendaocuritiba.github.io/e/e174e8ea470c2.html
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e975cc57c0c74@agendao-curitiba
+DTSTAMP:20261128T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261218T200000
+DTEND;TZID=America/Sao_Paulo:20261218T220000
+SUMMARY:Forró da Lua - 2026 - Lua Cheia de Dezembro
+LOCATION:Forró da Lua\, Curitiba - PR
+DESCRIPTION:Última edição do ano do Forró da Lua Cheia\, com Thaïs Morell e o grupo Forró de Maravilha.\n\nhttps://agendaocuritiba.github.io/e/e975cc57c0c74.html
+URL:https://agendaocuritiba.github.io/e/e975cc57c0c74.html
+END:VEVENT
+END:VCALENDAR

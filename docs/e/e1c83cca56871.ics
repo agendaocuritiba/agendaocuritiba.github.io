@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e1c83cca56871@agendao-curitiba
+DTSTAMP:20261128T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261226T203000
+DTEND;TZID=America/Sao_Paulo:20261226T223000
+SUMMARY:Smoke'N' Comedy Stand Up Comedy
+LOCATION:Smoke'n' Fire Gastrobar\, Curitiba - PR
+DESCRIPTION:Noite de stand-up no Smoke'n Fire Gastrobar\, no Hauer\, com Gabriel Bueno\, Jerval Machado\, Elder Alexandre e convidados da cena local.\n\nhttps://agendaocuritiba.github.io/e/e1c83cca56871.html
+URL:https://agendaocuritiba.github.io/e/e1c83cca56871.html
+END:VEVENT
+END:VCALENDAR

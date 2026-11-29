@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eae5f78cd2d89@agendao-curitiba
+DTSTAMP:20261128T090000Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:La Dispute (Eua) + Zeta (Venezuela)
+LOCATION:Belvedere\, R. Inácio Lustosa\, Curitiba - PR
+DESCRIPTION:Show da banda americana de post-hardcore La Dispute\, com abertura dos venezuelanos do Zeta\, que misturam punk\, post-rock e ritmos afro-caribenhos.\n\nhttps://agendaocuritiba.github.io/e/eae5f78cd2d89.html
+URL:https://agendaocuritiba.github.io/e/eae5f78cd2d89.html
+END:VEVENT
+END:VCALENDAR

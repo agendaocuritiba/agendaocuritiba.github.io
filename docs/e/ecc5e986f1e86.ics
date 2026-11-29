@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ecc5e986f1e86@agendao-curitiba
+DTSTAMP:20261128T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270306T193000
+DTEND;TZID=America/Sao_Paulo:20270306T213000
+SUMMARY:Uma Noite de Tango - Homenagem a Carlos Gardel e Astor Piazzolla
+LOCATION:Teatro Fernanda Montenegro\, Rua Coronel Dulcidio 517 Curitiba Pr\, Curitiba - PR
+DESCRIPTION:Espetáculo da Cia Tango & Paixão com cinco casais de bailarinos e cantor argentino\, em tributo a Carlos Gardel e Astor Piazzolla.\n\nhttps://agendaocuritiba.github.io/e/ecc5e986f1e86.html
+URL:https://agendaocuritiba.github.io/e/ecc5e986f1e86.html
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e7c490aa63c14@agendao-curitiba
+DTSTAMP:20261128T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261215T190000
+DTEND;TZID=America/Sao_Paulo:20261215T210000
+SUMMARY:KUZMÁ - Sessão especial de cinema no âmbito dos Dias de Cinema Ucraniano
+LOCATION:Cinemateca de Curitiba\, Curitiba - PR
+DESCRIPTION:Sessão do documentário "Kuzmá"\, sobre o músico ucraniano Andriy Kuzmenko\, líder da banda Skryabin\, nos Dias de Cinema Ucraniano.\n\nhttps://agendaocuritiba.github.io/e/e7c490aa63c14.html
+URL:https://agendaocuritiba.github.io/e/e7c490aa63c14.html
+END:VEVENT
+END:VCALENDAR

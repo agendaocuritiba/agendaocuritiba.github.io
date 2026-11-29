@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e0240e6e32035-2026-12-05@agendao-curitiba
+DTSTAMP:20261128T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261205T180000
+DTEND;TZID=America/Sao_Paulo:20261205T200000
+SUMMARY:Casa Encantada
+LOCATION:Bosque Alemão\, Casa Encantada|Rua Francisco Schaffer\, 250\, Curitiba - PR
+DESCRIPTION:A Casa Encantada do Bosque Alemão abre com programação de Natal: sessões de contos natalinos para crianças e famílias à noite e nos fins de semana.\n\nhttps://agendaocuritiba.github.io/e/e0240e6e32035.html
+URL:https://agendaocuritiba.github.io/e/e0240e6e32035.html
+END:VEVENT
+END:VCALENDAR

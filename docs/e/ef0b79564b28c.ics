@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ef0b79564b28c@agendao-curitiba
-DTSTAMP:20261126T090000Z
-DTSTART;VALUE=DATE:20261127
-DTEND;VALUE=DATE:20261128
+DTSTAMP:20261128T090000Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
 SUMMARY:Elza Tributo com Sandra Sá e Caio Prado
 LOCATION:Caixa Cultural Curitiba\, Rua Conselheiro Laurindo nº 280\, Centro\, Curitiba - PR
 DESCRIPTION:Sandra Sá e Caio Prado cantam clássicos de Elza Soares em homenagem aos 70 anos de carreira da artista\, com repertório do álbum Elza\, Ao Vivo no Municipal.\n\nhttps://agendaocuritiba.github.io/e/ef0b79564b28c.html

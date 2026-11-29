@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e1f8633708039@agendao-curitiba
+DTSTAMP:20261128T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261211T203000
+DTEND;TZID=America/Sao_Paulo:20261211T223000
+SUMMARY:Não Entendi Direito com Gabriel Lopes / Stand Up Comedy
+LOCATION:Gaslight Comedy Club\, Curitiba - PR
+DESCRIPTION:Show solo de stand-up do humorista Gabriel Lopes\, "Não Entendi Direito"\, no Gaslight Comedy Club.\n\nhttps://agendaocuritiba.github.io/e/e1f8633708039.html
+URL:https://agendaocuritiba.github.io/e/e1f8633708039.html
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ea1f927b44864@agendao-curitiba
+DTSTAMP:20261128T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261211T180000
+DTEND;TZID=America/Sao_Paulo:20261211T200000
+SUMMARY:Cantata de Natal 2026: Um Caminho até Belém
+LOCATION:Paróquia Santa Madalena Sofia Barat\, Rua Santa Madalena Sofia Barat\, 701\, Curitiba - PR
+DESCRIPTION:Cantata de Natal com vários corais de Curitiba\, encenações natalinas\, feira de comidas e artesanato e show da banda católica Diante do Altíssimo.\n\nhttps://agendaocuritiba.github.io/e/ea1f927b44864.html
+URL:https://agendaocuritiba.github.io/e/ea1f927b44864.html
+END:VEVENT
+END:VCALENDAR

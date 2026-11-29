@@ -6,9 +6,9 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e8e05f8546e24-todas@agendao-curitiba
 DTSTAMP:20261116T090000Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
-RRULE:FREQ=DAILY;COUNT=6
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+RRULE:FREQ=DAILY;COUNT=4
 SUMMARY:Nada de Novo em Oz - 31º Festival Alunos Encena
 LOCATION:Teatro Barracão EnCena\, Curitiba - PR
 DESCRIPTION:Peça de alunos do Festival EnCena que imagina como seria Oz se Dorothy nunca tivesse chegado por lá.\n\nhttps://agendaocuritiba.github.io/e/e8e05f8546e24.html
