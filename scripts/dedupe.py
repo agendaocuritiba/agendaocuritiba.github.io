@@ -44,7 +44,7 @@ STOP = set("""a o as os e de da do das dos em no na nos nas com para por ao the 
 curitiba cwb pr brasil show shows turne tour live ao vivo esgotado sessao extra edicao
 apresenta apr club vibe 2026 2027 data venda geral banco stand up comedy
 segunda terca quarta quinta sexta sabado domingo 2x1""".split())
-ALIAS = {"jr": "junior"}
+ALIAS = {"jr": "junior", "jeann": "jean"}
 VENUE_STOP = set("a o as os e de da do das dos em no na com the curitiba cwb pr teatro bar casa espaco centro cultural auditorio sala clube club hall local definir".split())
 
 
@@ -225,9 +225,20 @@ def title_score(ta, tb):
     return len(shared) / len(short)
 
 
+# salas do Centro Cultural Teatro Guaíra: o site do Guaíra às vezes só diz "Teatro Guaíra"
+GUAIRA_SALAS = re.compile(r"jose maria santos|guairinha|guairao|miniauditorio|salvador de ferrante|glauco flores|bento munhoz")
+
+
+def venue_tokens(v):
+    t = tokens(v, VENUE_STOP)
+    if GUAIRA_SALAS.search(strip_acc(v.lower())):
+        t.add("guaira")
+    return t
+
+
 def venue_overlap(g1, g2):
-    v1 = set().union(*(tokens(o["venue"], VENUE_STOP) for o in g1))
-    v2 = set().union(*(tokens(o["venue"], VENUE_STOP) for o in g2))
+    v1 = set().union(*(venue_tokens(o["venue"]) for o in g1))
+    v2 = set().union(*(venue_tokens(o["venue"]) for o in g2))
     return bool(v1 & v2)
 
 
@@ -297,13 +308,13 @@ KEEP_TC = {"Feira/Exposição", "Gastronomia", "Congresso"}
 RULES = [
     ("Congresso", r"congresso|summit|simposio|seminario|conferencia|pitch day|elixirconf"),
     ("Gastronomia", r"gastronom|curitipao|assado|assafest|twelve beers|food|cerveja|beer|feijoad|costelad|jantar|almoco|vinho|\bwine\b(?! down)|chef pour|mao na massa|na taca|pintura em tacas|festa das nacoes|\bcafes? (especia|combina)|cafe e chocolate|sirene brazil|torneio de torra|chas especiais|corndogada|domingueira|matcha|dinner party"),
-    ("Feira/Exposição", r"(?<!-)\bfeiras?\b|\bexpo|exposi|old & low car|old low car|esoteric|dinos alive|invasao alien|charm show|natal vegan|mostra de audiovisual|dvr fest|visita guiada|tour curitiba sombria|torneio brasil de robotica|vitrin|arvore de natal|estacoes de luz|natal eunic"),
+    ("Feira/Exposição", r"(?<!-)\bfeiras?\b|\bexpo|exposi|old & low car|old low car|esoteric|dinos alive|invasao alien|charm show|natal vegan|mostra de audiovisual|sessao especial de cinema|dvr fest|visita guiada|tour curitiba sombria|torneio brasil de robotica|vitrin|arvore de natal|estacoes de luz|natal eunic"),
     ("Esporte", r"hardest run|corrida(?!s? das blogueiras)|maratona|futebol|campeonato|caminhada|aulao"),
     ("Stand-up", r"stand ?up|comedy|xaveca|piada|enterrado vivo|como nossos pais|afonso padilha|renato albani|ivangelica|indio behn|embrulha pra viagem|nada e combinado|leo lins|humor|improviso|bruna louise|diogo almeida|carol delgado|santo fole|danilo gentili|mallandro|silvetty montilla|victor sarro|jonathan nemer|conte uma fofoca"),
     ("Palestra", r"palestra|lancamento do livro|claudio duarte|padre patrick|catia damasceno|andrea vermont|paua em seja livre|encontro de valor|adultecer|fazimentos texteis|vale do pinhao|cafe com guimaraes"),
-    ("Infantil", r"infantil|tum pa\b|aventura congelante|bicho-?papao|conto de fadas|poke fan fest|kids|crianca|bob esponja|megabolhas|vini pirata|tum tu tubos|parque mikewood|frozen|tres porquinhos|caca aos doces|halloween encantado|spidey|gabby|clubinho|toy story|biscoitos natalinos|papai noel dos correios|fabrica do papai noel"),
+    ("Infantil", r"infantil|tum pa\b|aventura congelante|bicho-?papao|conto de fadas|poke fan fest|kids|crianca|bob esponja|megabolhas|vini pirata|tum tu tubos|parque mikewood|frozen|tres porquinhos|caca aos doces|halloween encantado|spidey|gabby|clubinho|toy story|biscoitos natalinos|papai noel dos correios|fabrica do papai noel|oficina de bolachas|casa encantada"),
     ("Concerto", r"concerto|orquestra|camerata|symphon|sinfoni|in concert|\bcoral\b|\btrio\b|ensemble|classicos do cinema|zelda|zimmer|turandot|candlelight|catedral de luz|palacio avenida|capela da gloria|historia de luz e inspiracao|cantata"),
-    ("Teatro", r"musical|espetaculo|\bpeca\b|teatro(?! paiol)|danca(?! de salao)|gota d.agua|arqueologias do futuro|azaleia oriental|ballet|circo|nono paciente|improvavel|tarsila|misterio buffo|matilda|clube dos canalhas|antes que termine|no me kahlo|plantonistas|despertar da fenix|christmas dream|sonho de natal|disney|misterios s/?a|grande banquete|mostra|terapia infernal|baixa sociedade|kafka|madrugueiro|cidade de jornais|historieta|bela e a fera|morte e vida|capitulo xv|dois de nos|vendedor de sonhos|flamenca|zumbi e dandara|mia cara|manual para recem falecidos|desencantados|magico de oz|entre coroas e viloes|\bo santo\b|que ano foi este|fragmentos do infinito|festival homero|misterio do cristal|reino das aguas claras|onde mora o essencial|bug do multiverso|fabrica de emocoes|abrace o mundo|digestao emocio|familia capivara|um dia com minha mae|fairy doll|\b1945\b|quebra-?nozes|natal no paco|diatribe de amor|broadway|bombshell|marcas do tempo|o caminho - especial de natal"),
+    ("Teatro", r"musical|espetaculo|\bpeca\b|teatro(?! paiol)|danca(?! de salao)|gota d.agua|arqueologias do futuro|azaleia oriental|ballet|circo|nono paciente|improvavel|tarsila|misterio buffo|matilda|clube dos canalhas|antes que termine|no me kahlo|plantonistas|despertar da fenix|christmas dream|sonho de natal|disney|misterios s/?a|grande banquete|mostra|terapia infernal|baixa sociedade|kafka|madrugueiro|cidade de jornais|historieta|bela e a fera|morte e vida|capitulo xv|dois de nos|vendedor de sonhos|flamenca|zumbi e dandara|mia cara|manual para recem falecidos|desencantados|magico de oz|entre coroas e viloes|\bo santo\b|que ano foi este|fragmentos do infinito|festival homero|misterio do cristal|reino das aguas claras|onde mora o essencial|bug do multiverso|fabrica de emocoes|abrace o mundo|digestao emocio|familia capivara|um dia com minha mae|fairy doll|\b1945\b|quebra-?nozes|natal no paco|diatribe de amor|broadway|bombshell|marcas do tempo|o caminho - especial de natal|noite de tango"),
     ("Festa/Balada", r"\bdj\b|all night|techno|after hours|solomun|vintage culture|\balok\b|\bbaile\b|garota sunset|five am|who we are|tranquilo apresenta|chemical surf|curitiba folia|moustache sound|bpm|\bclub vibe\b|\+55 bar|\bczar\b|ceu curitiba|eli iwasa|james zabiela|breaking beattz|showcase|\bgabe\b|\bliu\b|\bzac\b|\bvermont\b|halloween|hallowzot|festa|reveillon|virada|party|revoada|circus|escangalha|antiquario|carnaval|micareta|rumberos|k-pop|watch party|formatura|pink diamond|sabadao latino|ressaca pos show|arrastapia|ultima balada|bloquinho"),
     ("Festival", r"festival|fest\b|kemet|xxxperience"),
 ]
