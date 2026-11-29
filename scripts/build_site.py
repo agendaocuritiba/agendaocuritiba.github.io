@@ -6,7 +6,7 @@ Grava em SITE_DIR: data/events.json, e/<id>.html (uma página por evento, com
 tags de prévia para WhatsApp e redes) e sitemap.xml.
 """
 import json, sys, os, re, shutil, html
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 from urllib.parse import quote, urlencode
 
 SITE_URL = "https://agendaocuritiba.github.io/"
@@ -368,7 +368,8 @@ def main():
         horizon = date(y, m, min(t.day, 28 if m == 2 else 30 if m in (4, 6, 9, 11) else 31)).isoformat()
     os.makedirs(f"{site}/data", exist_ok=True)
     slims = [slim(e) for e in events]
-    data = {"meta": {"updated": run, "horizon": horizon, "firstRun": first_run, "siteUrl": SITE_URL},
+    built = datetime.now(timezone.utc).isoformat(timespec="seconds")  # momento exato da geração (tooltip secreto)
+    data = {"meta": {"updated": run, "built": built, "horizon": horizon, "firstRun": first_run, "siteUrl": SITE_URL},
             "events": slims}
     json.dump(data, open(f"{site}/data/events.json", "w"), ensure_ascii=False, separators=(",", ":"))
     # Páginas de evento: recria a pasta para apagar as de eventos que já passaram
