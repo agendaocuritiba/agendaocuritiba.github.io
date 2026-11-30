@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e2219a8e00482@agendao-curitiba
+DTSTAMP:20261129T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261219T170000
+DTEND;TZID=America/Sao_Paulo:20261219T190000
+SUMMARY:Codinome: Álbum #1 - Stereo Overdrive
+LOCATION:Rufio Pub\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e2219a8e00482.html
+URL:https://agendaocuritiba.github.io/e/e2219a8e00482.html
+END:VEVENT
+END:VCALENDAR

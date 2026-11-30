@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e3f8c0cbcf426@agendao-curitiba
-DTSTAMP:20261128T090000Z
-DTSTART;TZID=America/Sao_Paulo:20261128T200000
-DTEND;TZID=America/Sao_Paulo:20261128T220000
-SUMMARY:O Natal em Curitiba: Uma História de Luz e Inspiração
-LOCATION:Gran Faculdade\, Rua Luiz Parigot de Souza\, 961\, Curitiba - PR
+DTSTAMP:20261129T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261129T120000
+DTEND;TZID=America/Sao_Paulo:20261129T140000
+SUMMARY:Jasełka – Natal das Etnias
+LOCATION:Memorial da Imigração Polonesa - Bosque Santo Papa João Paulo II\, Rua Wellington de Oliveira Vianna\, 40\, Curitiba - PR
 DESCRIPTION:https://agendaocuritiba.github.io/e/e3f8c0cbcf426.html
 URL:https://agendaocuritiba.github.io/e/e3f8c0cbcf426.html
 END:VEVENT

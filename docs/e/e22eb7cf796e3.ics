@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e22eb7cf796e3@agendao-curitiba
+DTSTAMP:20261129T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270529T220000
+DTEND;TZID=America/Sao_Paulo:20270530T000000
+SUMMARY:Boma Cwb
+LOCATION:Pedreira Paulo Leminski\, Rua João Gava\, 970\, Curitiba - PR
+DESCRIPTION:Estreia em Curitiba do evento musical Boma\, na Pedreira Paulo Leminski.\n\nhttps://agendaocuritiba.github.io/e/e22eb7cf796e3.html
+URL:https://agendaocuritiba.github.io/e/e22eb7cf796e3.html
+END:VEVENT
+END:VCALENDAR

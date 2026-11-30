@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e0b63a89da2da-2026-12-04@agendao-curitiba
+DTSTAMP:20261129T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261204T100000
+DTEND;TZID=America/Sao_Paulo:20261204T120000
+SUMMARY:Disney Celebra + Parque de Natal da Disney
+LOCATION:Centro de Eventos Positivo - Parque Barigui\, Rodovia BR-277 Curitiba-Ponta Grossa\, 2518\, Curitiba - PR
+DESCRIPTION:Parque de Natal da Disney no Barigui\, com coreto musical e cinema ao ar livre\, além do espetáculo Disney Celebra: Um Natal Inesquecível.\n\nhttps://agendaocuritiba.github.io/e/e0b63a89da2da.html
+URL:https://agendaocuritiba.github.io/e/e0b63a89da2da.html
+END:VEVENT
+END:VCALENDAR

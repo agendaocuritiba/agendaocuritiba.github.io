@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eaa06322dac9b-2026-12-21@agendao-curitiba
+DTSTAMP:20261129T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261221T193000
+DTEND;TZID=America/Sao_Paulo:20261221T213000
+SUMMARY:Natal Apoteótico no Parque Tanguá
+LOCATION:Parque Tanguá\, Rua Oswaldo Maciel\, 97\, Curitiba - PR
+DESCRIPTION:Musical de Natal ao ar livre no Parque Tanguá\, com coral\, números de circo e efeitos visuais sobre o espelho d'água.\n\nhttps://agendaocuritiba.github.io/e/eaa06322dac9b.html
+URL:https://agendaocuritiba.github.io/e/eaa06322dac9b.html
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e5a915e95b30b@agendao-curitiba
+DTSTAMP:20261129T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261211T210000
+DTEND;TZID=America/Sao_Paulo:20261211T230000
+SUMMARY:Ode 1 Ano
+LOCATION:Tangie Under Club\, Curitiba - PR
+DESCRIPTION:Festa de house e techno que comemora um ano da ODE\, com os DJs Binder e Julia no Tangie Under Club.\n\nhttps://agendaocuritiba.github.io/e/e5a915e95b30b.html
+URL:https://agendaocuritiba.github.io/e/e5a915e95b30b.html
+END:VEVENT
+END:VCALENDAR

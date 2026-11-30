@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ebf44bfd69ed0-2026-12-09@agendao-curitiba
+DTSTAMP:20261129T090000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Natal no Picadeiro - O encanto do circo no Natal de Curitiba 2026
+LOCATION:Park Shopping Boulevard\, Rodovia BR-116\, 16298\, Curitiba - PR
+DESCRIPTION:Espetáculo de circo natalino do Rhoney Espetacular\, com palhaços\, números aéreos e interação com o público\, no Park Shopping Boulevard.\n\nhttps://agendaocuritiba.github.io/e/ebf44bfd69ed0.html
+URL:https://agendaocuritiba.github.io/e/ebf44bfd69ed0.html
+END:VEVENT
+END:VCALENDAR

@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:eb8f462f9936d@agendao-curitiba
-DTSTAMP:20261128T090000Z
-DTSTART;VALUE=DATE:20261128
-DTEND;VALUE=DATE:20261129
+DTSTAMP:20261129T090000Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
 SUMMARY:Feedback e Troca de Cordéis - Arrastapia
 LOCATION:Nosso Espaço (ArrastaPiá)\, Curitiba - PR
 DESCRIPTION:Fim de semana de forró do Arrastapiá\, com workshop dos professores Felipe Júlio e Letícia\, de Juiz de Fora\, e festa dançante.\n\nhttps://agendaocuritiba.github.io/e/eb8f462f9936d.html

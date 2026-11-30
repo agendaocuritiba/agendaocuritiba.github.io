@@ -6,9 +6,9 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:eeeee9f42fb78-todas@agendao-curitiba
 DTSTAMP:20261126T090000Z
-DTSTART;TZID=America/Sao_Paulo:20261128T180000
-DTEND;TZID=America/Sao_Paulo:20261128T200000
-RRULE:FREQ=DAILY;COUNT=11
+DTSTART;TZID=America/Sao_Paulo:20261129T180000
+DTEND;TZID=America/Sao_Paulo:20261129T200000
+RRULE:FREQ=DAILY;COUNT=10
 SUMMARY:AFINA-SE – Apresentações de Alunos do Conservatório de MPB – 2º semestre 2026
 LOCATION:Conservatório de Música Popular Brasileira de Curitiba\, R. MATEUS LEME\, 66\, Curitiba - PR
 DESCRIPTION:Série de apresentações dos alunos do Conservatório de MPB de Curitiba\, com turmas de canto\, violão\, prática de conjunto e outros cursos do semestre.\n\nhttps://agendaocuritiba.github.io/e/eeeee9f42fb78.html
