@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ea8e5cf24d4e7@agendao-curitiba
+DTSTAMP:20261130T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261209T200000
+DTEND;TZID=America/Sao_Paulo:20261209T220000
+SUMMARY:Sonhos
+LOCATION:Centro Estadual de Capacitação em Artes Guido Viaro\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/ea8e5cf24d4e7.html
+URL:https://agendaocuritiba.github.io/e/ea8e5cf24d4e7.html
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e5b9828e06801-2026-12-12@agendao-curitiba
+DTSTAMP:20261130T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261212T203000
+DTEND;TZID=America/Sao_Paulo:20261212T223000
+SUMMARY:Náusea - G2 Cia de Dança
+LOCATION:Guairinha - Salvador de Ferrante\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e5b9828e06801.html
+URL:https://agendaocuritiba.github.io/e/e5b9828e06801.html
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e43593dee4eab-2027-01-29@agendao-curitiba
+DTSTAMP:20261130T090000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:VULTOS - diálogos com a eternidade
+LOCATION:Teatro Barracão Encena\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e43593dee4eab.html
+URL:https://agendaocuritiba.github.io/e/e43593dee4eab.html
+END:VEVENT
+END:VCALENDAR

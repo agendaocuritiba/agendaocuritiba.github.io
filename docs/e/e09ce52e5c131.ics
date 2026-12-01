@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e09ce52e5c131@agendao-curitiba
-DTSTAMP:20261129T090000Z
-DTSTART;TZID=America/Sao_Paulo:20261129T080000
-DTEND;TZID=America/Sao_Paulo:20261129T100000
+DTSTAMP:20261130T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261130T080000
+DTEND;TZID=America/Sao_Paulo:20261130T100000
 SUMMARY:Visita Guiada na Fazenda Urbana Cajuru
 LOCATION:Fazenda Urbana Cajuru\, AV. PREF. MAURÍCIO FRUET\, 1880\, Curitiba - PR
 DESCRIPTION:Visita guiada à Fazenda Urbana do Cajuru\, com técnico da prefeitura explicando o ciclo do alimento\, os cultivos de hortaliças\, frutas\, chás e as PANCs.\n\nhttps://agendaocuritiba.github.io/e/e09ce52e5c131.html

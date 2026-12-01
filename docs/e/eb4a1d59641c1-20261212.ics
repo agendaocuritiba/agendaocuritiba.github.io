@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eb4a1d59641c1-2026-12-12@agendao-curitiba
+DTSTAMP:20261130T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261212T203000
+DTEND;TZID=America/Sao_Paulo:20261212T223000
+SUMMARY:Concerto da Orquestra Sinfônica do Paraná | Encerramento da Temporada de 2026
+LOCATION:Teatro Guaíra - Auditório Bento\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/eb4a1d59641c1.html
+URL:https://agendaocuritiba.github.io/e/eb4a1d59641c1.html
+END:VEVENT
+END:VCALENDAR

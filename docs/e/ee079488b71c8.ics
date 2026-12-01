@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ee079488b71c8@agendao-curitiba
+DTSTAMP:20261130T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270220T130000
+DTEND;TZID=America/Sao_Paulo:20270220T150000
+SUMMARY:CWB Festival - Edição RJ Vibes
+LOCATION:Igloo Super Hall - Jockey Club\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/ee079488b71c8.html
+URL:https://agendaocuritiba.github.io/e/ee079488b71c8.html
+END:VEVENT
+END:VCALENDAR
