@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e5b1dd793490b-2026-12-05@agendao-curitiba
+DTSTAMP:20261201T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261205T200000
+DTEND;TZID=America/Sao_Paulo:20261205T220000
+SUMMARY:Natal da Etnias
+LOCATION:Praça Santos Andrade\, Praça Santos Andrade\, 0\, Curitiba - PR
+DESCRIPTION:Festa gratuita na Praça Santos Andrade com danças e músicas de grupos folclóricos de várias comunidades étnicas de Curitiba\, em dois palcos.\n\nhttps://agendaocuritiba.github.io/e/e5b1dd793490b.html
+URL:https://agendaocuritiba.github.io/e/e5b1dd793490b.html
+END:VEVENT
+END:VCALENDAR

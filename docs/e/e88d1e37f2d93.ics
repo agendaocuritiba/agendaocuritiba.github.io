@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e88d1e37f2d93@agendao-curitiba
+DTSTAMP:20261201T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261218T193000
+DTEND;TZID=America/Sao_Paulo:20261218T213000
+SUMMARY:Elvinos Experience com Cheff Will Peters
+LOCATION:El Vinos Gastrowine\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e88d1e37f2d93.html
+URL:https://agendaocuritiba.github.io/e/e88d1e37f2d93.html
+END:VEVENT
+END:VCALENDAR

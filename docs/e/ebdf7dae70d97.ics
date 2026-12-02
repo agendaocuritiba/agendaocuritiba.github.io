@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ebdf7dae70d97@agendao-curitiba
+DTSTAMP:20261201T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261219T203000
+DTEND;TZID=America/Sao_Paulo:20261219T223000
+SUMMARY:Incubadora de Criação | Balé Teatro Guaíra
+LOCATION:Teatro Guaíra - Auditório Salvador\, Curitiba - PR
+DESCRIPTION:Espetáculo de balé da companhia Balé Teatro Guaíra\, apresentado na Guairinha em duas sessões de fim de semana.\n\nhttps://agendaocuritiba.github.io/e/ebdf7dae70d97.html
+URL:https://agendaocuritiba.github.io/e/ebdf7dae70d97.html
+END:VEVENT
+END:VCALENDAR

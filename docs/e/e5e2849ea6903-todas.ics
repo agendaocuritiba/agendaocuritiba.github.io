@@ -6,9 +6,9 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e5e2849ea6903-todas@agendao-curitiba
 DTSTAMP:20261129T090000Z
-DTSTART;TZID=America/Sao_Paulo:20261130T110000
-DTEND;TZID=America/Sao_Paulo:20261130T130000
-RRULE:FREQ=DAILY;COUNT=21
+DTSTART;TZID=America/Sao_Paulo:20261201T110000
+DTEND;TZID=America/Sao_Paulo:20261201T130000
+RRULE:FREQ=DAILY;COUNT=20
 SUMMARY:Natal de Bonecos
 LOCATION:Memorial de Curitiba\, Rua Doutor Claudino dos Santos\, 79\, Curitiba - PR
 DESCRIPTION:Espetáculos natalinos com bonequeiros de Curitiba\, para todas as idades\, no Memorial de Curitiba.\n\nhttps://agendaocuritiba.github.io/e/e5e2849ea6903.html

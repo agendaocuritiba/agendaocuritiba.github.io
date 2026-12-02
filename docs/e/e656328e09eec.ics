@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e656328e09eec@agendao-curitiba
+DTSTAMP:20261201T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261218T203000
+DTEND;TZID=America/Sao_Paulo:20261218T223000
+SUMMARY:1 Casado e 1 Cansado com Jt Fontoura e Ali Grau/ Stand Up Comedy
+LOCATION:Gaslight Comedy Club\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e656328e09eec.html
+URL:https://agendaocuritiba.github.io/e/e656328e09eec.html
+END:VEVENT
+END:VCALENDAR
