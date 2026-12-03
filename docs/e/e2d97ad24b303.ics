@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e2d97ad24b303@agendao-curitiba
-DTSTAMP:20261201T090000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
+DTSTAMP:20261202T090000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
 SUMMARY:Tchê Garotos no Santa Marta Bar
 LOCATION:Santa Marta Bar\, Curitiba - PR
 DESCRIPTION:Show do Tchê Garotos\, banda de música gaúcha\, na noite de quinta do Santa Marta Bar\, no Batel.\n\nhttps://agendaocuritiba.github.io/e/e2d97ad24b303.html

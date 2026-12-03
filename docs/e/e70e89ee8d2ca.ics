@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e70e89ee8d2ca@agendao-curitiba
-DTSTAMP:20261201T090000Z
-DTSTART;TZID=America/Sao_Paulo:20261201T200000
-DTEND;TZID=America/Sao_Paulo:20261201T220000
+DTSTAMP:20261202T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261202T200000
+DTEND;TZID=America/Sao_Paulo:20261202T220000
 SUMMARY:O Quebra-Nozes nas Ruínas de São Francisco
 LOCATION:Ruínas de São Francisco\, Avenida Jaime Reis\, 147\, Curitiba - PR
 DESCRIPTION:Balé O Quebra-Nozes nas Ruínas de São Francisco\, pela Curitiba Cia. de Dança\, com participação de Ana Botafogo e bailarinos do Theatro Municipal do Rio.\n\nhttps://agendaocuritiba.github.io/e/e70e89ee8d2ca.html

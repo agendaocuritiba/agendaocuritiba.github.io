@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e05b31b93a71d@agendao-curitiba
+DTSTAMP:20261202T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270102T200000
+DTEND;TZID=America/Sao_Paulo:20270102T220000
+SUMMARY:AFTER REVEILLON PARTY - Baile da ressaca
+LOCATION:Clay Highway Bar\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e05b31b93a71d.html
+URL:https://agendaocuritiba.github.io/e/e05b31b93a71d.html
+END:VEVENT
+END:VCALENDAR

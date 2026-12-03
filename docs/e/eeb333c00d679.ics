@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eeb333c00d679@agendao-curitiba
+DTSTAMP:20261202T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261219T200000
+DTEND;TZID=America/Sao_Paulo:20261219T220000
+SUMMARY:Sábado dance night com Radio Vinil + Club Soda + Flash in Back
+LOCATION:Clay Highway Bar\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/eeb333c00d679.html
+URL:https://agendaocuritiba.github.io/e/eeb333c00d679.html
+END:VEVENT
+END:VCALENDAR

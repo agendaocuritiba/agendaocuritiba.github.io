@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e39e983f1a87f-2026-12-11@agendao-curitiba
+DTSTAMP:20261202T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261211T190000
+DTEND;TZID=America/Sao_Paulo:20261211T210000
+SUMMARY:Estrelas da Patinação – Natal 2026: magia\, emoção e encantamento sobre rodas
+LOCATION:Praça Oswaldo Cruz\, Rua Brigadeiro Franco\, 0\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e39e983f1a87f.html
+URL:https://agendaocuritiba.github.io/e/e39e983f1a87f.html
+END:VEVENT
+END:VCALENDAR

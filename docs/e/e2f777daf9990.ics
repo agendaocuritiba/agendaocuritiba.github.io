@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e2f777daf9990@agendao-curitiba
+DTSTAMP:20261202T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261218T200000
+DTEND;TZID=America/Sao_Paulo:20261218T220000
+SUMMARY:ROUPA NOVA cover + W pop rock
+LOCATION:Clay Highway Bar\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e2f777daf9990.html
+URL:https://agendaocuritiba.github.io/e/e2f777daf9990.html
+END:VEVENT
+END:VCALENDAR

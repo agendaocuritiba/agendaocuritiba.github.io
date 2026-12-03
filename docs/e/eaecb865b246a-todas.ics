@@ -6,9 +6,9 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:eaecb865b246a-todas@agendao-curitiba
 DTSTAMP:20261110T090000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
-RRULE:FREQ=DAILY;COUNT=4
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+RRULE:FREQ=DAILY;COUNT=3
 SUMMARY:A Lona dos Sonhos - 31º Festival Alunos Encena
 LOCATION:Teatro Barracão EnCena\, Curitiba - PR
 DESCRIPTION:Peça sobre artistas muito diferentes que se juntam para criar um circo nada convencional\, com mágicos\, palhaços e contorcionistas.\n\nhttps://agendaocuritiba.github.io/e/eaecb865b246a.html
