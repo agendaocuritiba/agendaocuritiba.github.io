@@ -1,0 +1,66 @@
+{
+ "started": "2026-12-04T00:00:13.630873+00:00",
+ "sites": {
+  "eventoon": {
+   "n": 99,
+   "secs": 30,
+   "error": null
+  },
+  "guia": {
+   "n": 65,
+   "secs": 8,
+   "error": null
+  },
+  "dk": {
+   "n": 79,
+   "secs": 6,
+   "error": null
+  },
+  "sy": {
+   "n": 137,
+   "secs": 9,
+   "error": null
+  },
+  "bt": {
+   "n": 27,
+   "secs": 4,
+   "error": null
+  },
+  "bd": {
+   "n": 12,
+   "secs": 13,
+   "error": null
+  },
+  "ig": {
+   "n": 6,
+   "secs": 15,
+   "error": null
+  },
+  "tm": {
+   "n": 5,
+   "secs": 54,
+   "error": null
+  },
+  "fv": {
+   "n": 10,
+   "secs": 25,
+   "error": null
+  },
+  "ic": {
+   "n": 0,
+   "secs": 5,
+   "error": null
+  },
+  "sg": {
+   "n": 13,
+   "secs": 11,
+   "error": null
+  },
+  "tg": {
+   "n": 15,
+   "secs": 6,
+   "error": null
+  }
+ },
+ "finished": "2026-12-04T00:03:35.372089+00:00"
+}
