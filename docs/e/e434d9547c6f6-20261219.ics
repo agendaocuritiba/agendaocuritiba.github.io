@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e434d9547c6f6-2026-12-19@agendao-curitiba
+DTSTAMP:20261203T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261219T210000
+DTEND;TZID=America/Sao_Paulo:20261219T230000
+SUMMARY:Antiquario
+LOCATION:Ponto Gin\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e434d9547c6f6.html
+URL:https://agendaocuritiba.github.io/e/e434d9547c6f6.html
+END:VEVENT
+END:VCALENDAR

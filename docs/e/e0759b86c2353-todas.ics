@@ -6,9 +6,9 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e0759b86c2353-todas@agendao-curitiba
 DTSTAMP:20261129T090000Z
-DTSTART;TZID=America/Sao_Paulo:20261202T200000
-DTEND;TZID=America/Sao_Paulo:20261202T220000
-RRULE:FREQ=DAILY;COUNT=6
+DTSTART;TZID=America/Sao_Paulo:20261203T200000
+DTEND;TZID=America/Sao_Paulo:20261203T220000
+RRULE:FREQ=DAILY;COUNT=5
 SUMMARY:Natal no Sesc Paço da Liberdade
 LOCATION:Paço da Liberdade\, Praça Generoso Marques\, 189\, Curitiba - PR
 DESCRIPTION:Os Guardiões do Acreditar\, da Labirinto Produções: espetáculo do Sesc com música\, projeções na fachada e artistas nas janelas.\n\nhttps://agendaocuritiba.github.io/e/e0759b86c2353.html

@@ -6,9 +6,9 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e8dd8d39371d2-todas@agendao-curitiba
 DTSTAMP:20261129T090000Z
-DTSTART;TZID=America/Sao_Paulo:20261202T060000
-DTEND;TZID=America/Sao_Paulo:20261202T080000
-RRULE:FREQ=DAILY;COUNT=36
+DTSTART;TZID=America/Sao_Paulo:20261203T060000
+DTEND;TZID=America/Sao_Paulo:20261203T080000
+RRULE:FREQ=DAILY;COUNT=35
 SUMMARY:Natal no Jardim Botânico
 LOCATION:Jardim Botânico\, Rua Engenheiro Ostoja Roguski\, 350\, Curitiba - PR
 DESCRIPTION:Decoração de Natal na estufa do Jardim Botânico e exposição de fotos históricas dos Natais curitibanos na Galeria das Quatro Estações.\n\nhttps://agendaocuritiba.github.io/e/e8dd8d39371d2.html

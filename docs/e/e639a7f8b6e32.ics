@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e639a7f8b6e32@agendao-curitiba
+DTSTAMP:20261203T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261210T160000
+DTEND;TZID=America/Sao_Paulo:20261210T180000
+SUMMARY:Prêmio Troféu Gralha Azul
+LOCATION:Teatro Guaíra - Auditório Bento\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e639a7f8b6e32.html
+URL:https://agendaocuritiba.github.io/e/e639a7f8b6e32.html
+END:VEVENT
+END:VCALENDAR

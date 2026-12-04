@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ea4ecf2d06574@agendao-curitiba
-DTSTAMP:20261202T090000Z
-DTSTART;TZID=America/Sao_Paulo:20261205T190000
-DTEND;TZID=America/Sao_Paulo:20261205T210000
+DTSTAMP:20261203T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261209T190000
+DTEND;TZID=America/Sao_Paulo:20261209T210000
 SUMMARY:Circuito de Natal do Parque Náutico
 LOCATION:Parque Náutico\, Avenida Marechal Floriano Peixoto\, 12205\, Curitiba - PR
 DESCRIPTION:Passeio natalino pelo Parque Náutico\, com torre iluminada\, Estrela de Belém sobre o lago\, Casa do Papai Noel e trenzinho.\n\nhttps://agendaocuritiba.github.io/e/ea4ecf2d06574.html

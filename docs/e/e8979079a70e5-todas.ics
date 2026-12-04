@@ -6,9 +6,9 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e8979079a70e5-todas@agendao-curitiba
 DTSTAMP:20261202T090000Z
-DTSTART;TZID=America/Sao_Paulo:20261202T200000
-DTEND;TZID=America/Sao_Paulo:20261202T220000
-RRULE:FREQ=WEEKLY;BYDAY=WE,TH,FR,SU;COUNT=4
+DTSTART;TZID=America/Sao_Paulo:20261203T200000
+DTEND;TZID=America/Sao_Paulo:20261203T220000
+RRULE:FREQ=WEEKLY;BYDAY=TH,FR,SU;COUNT=3
 SUMMARY:Circo Rhoney: Um Natal Espetacular - Sexta 20h00
 LOCATION:Circo Rhoney Espetacular no estacionamento do shopping Boulevard\, Curitiba - PR
 DESCRIPTION:https://agendaocuritiba.github.io/e/e8979079a70e5.html

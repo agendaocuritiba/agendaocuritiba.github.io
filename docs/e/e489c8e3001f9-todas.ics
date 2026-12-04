@@ -6,9 +6,9 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e489c8e3001f9-todas@agendao-curitiba
 DTSTAMP:20261129T090000Z
-DTSTART;TZID=America/Sao_Paulo:20261202T193000
-DTEND;TZID=America/Sao_Paulo:20261202T213000
-RRULE:FREQ=DAILY;COUNT=22
+DTSTART;TZID=America/Sao_Paulo:20261203T193000
+DTEND;TZID=America/Sao_Paulo:20261203T213000
+RRULE:FREQ=DAILY;COUNT=21
 SUMMARY:Natal da Família Madalosso
 LOCATION:Restaurante Família Madalosso\, Avenida Manoel Ribas\, 5875\, Curitiba - PR
 DESCRIPTION:Espetáculo natalino Lumina\, da Família Madalosso\, com música\, teatro\, circo\, balé aéreo e chegada do Papai Noel.\n\nhttps://agendaocuritiba.github.io/e/e489c8e3001f9.html

@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e43cbc3ddcf94@agendao-curitiba
-DTSTAMP:20261202T090000Z
-DTSTART;TZID=America/Sao_Paulo:20261220T160000
-DTEND;TZID=America/Sao_Paulo:20261220T180000
+DTSTAMP:20261203T090000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
 SUMMARY:ATO BRANCO Uma viagem à era do Ballet Romântico
 LOCATION:Teatro José Maria Santos\, Curitiba - PR
 DESCRIPTION:Espetáculo de balé que propõe uma viagem ao repertório da era do Ballet Romântico\, no Teatro José Maria Santos.\n\nhttps://agendaocuritiba.github.io/e/e43cbc3ddcf94.html

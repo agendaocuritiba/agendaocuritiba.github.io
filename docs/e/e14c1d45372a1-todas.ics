@@ -6,9 +6,9 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e14c1d45372a1-todas@agendao-curitiba
 DTSTAMP:20261104T090000Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-RRULE:FREQ=DAILY;COUNT=18
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+RRULE:FREQ=DAILY;COUNT=17
 SUMMARY:Feijoadíssima Mabu
 LOCATION:Hotel Mabu Business - XV de Novembro\, Curitiba - PR
 DESCRIPTION:Temporada de feijoada no restaurante do Hotel Mabu Business\, na Rua XV de Novembro\, no Centro.\n\nhttps://agendaocuritiba.github.io/e/e14c1d45372a1.html

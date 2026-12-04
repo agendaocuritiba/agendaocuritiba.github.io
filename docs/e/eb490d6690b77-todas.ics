@@ -6,9 +6,9 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:eb490d6690b77-todas@agendao-curitiba
 DTSTAMP:20261109T090000Z
-DTSTART;TZID=America/Sao_Paulo:20261202T200000
-DTEND;TZID=America/Sao_Paulo:20261202T220000
-RRULE:FREQ=DAILY;COUNT=3
+DTSTART;TZID=America/Sao_Paulo:20261203T200000
+DTEND;TZID=America/Sao_Paulo:20261203T220000
+RRULE:FREQ=DAILY;COUNT=2
 SUMMARY:Catedral de Luz Ademicon
 LOCATION:Catedral Basílica de Curitiba – Praça Tiradentes\, Rua Barão do Serro Azul\, 31\, Curitiba - PR
 DESCRIPTION:Espetáculo de Natal na Catedral de Curitiba com projeção mapeada e música ao vivo da Orquestra e Coro Anima Musicale\, dirigido por Dirceu Saggin.\n\nhttps://agendaocuritiba.github.io/e/eb490d6690b77.html
