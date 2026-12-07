@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e6d0ecdb852bd@agendao-curitiba
+DTSTAMP:20261206T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261213T190000
+DTEND;TZID=America/Sao_Paulo:20261213T210000
+SUMMARY:Dinho Almeida + Felipe Vaqueiro
+LOCATION:Purple Reis\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e6d0ecdb852bd.html
+URL:https://agendaocuritiba.github.io/e/e6d0ecdb852bd.html
+END:VEVENT
+END:VCALENDAR

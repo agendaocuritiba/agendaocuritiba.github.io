@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e12f9704d1fc0@agendao-curitiba
+DTSTAMP:20261206T090000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Era Uma Vez...
+LOCATION:Teatro José Maria Santos\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e12f9704d1fc0.html
+URL:https://agendaocuritiba.github.io/e/e12f9704d1fc0.html
+END:VEVENT
+END:VCALENDAR

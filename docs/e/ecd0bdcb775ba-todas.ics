@@ -6,9 +6,9 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ecd0bdcb775ba-todas@agendao-curitiba
 DTSTAMP:20261107T090000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-RRULE:FREQ=DAILY;COUNT=29
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+RRULE:FREQ=DAILY;COUNT=26
 SUMMARY:Experiencia Música e Natureza
 LOCATION:Parque Jaime Lerner\, Curitiba - PR
 DESCRIPTION:Programação ligada à música e à natureza no Parque Jaime Lerner\, vendida pela Disk Ingressos.\n\nhttps://agendaocuritiba.github.io/e/ecd0bdcb775ba.html

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e883d58a1b214@agendao-curitiba
+DTSTAMP:20261206T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261216T200000
+DTEND;TZID=America/Sao_Paulo:20261216T220000
+SUMMARY:Cabaré Do Absurdo
+LOCATION:Corleone Pub\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e883d58a1b214.html
+URL:https://agendaocuritiba.github.io/e/e883d58a1b214.html
+END:VEVENT
+END:VCALENDAR

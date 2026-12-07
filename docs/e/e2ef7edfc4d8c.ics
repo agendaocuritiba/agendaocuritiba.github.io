@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e2ef7edfc4d8c@agendao-curitiba
+DTSTAMP:20261206T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261212T200000
+DTEND;TZID=America/Sao_Paulo:20261212T220000
+SUMMARY:Show Nice Luz
+LOCATION:AKASA Arte e Consciência\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e2ef7edfc4d8c.html
+URL:https://agendaocuritiba.github.io/e/e2ef7edfc4d8c.html
+END:VEVENT
+END:VCALENDAR

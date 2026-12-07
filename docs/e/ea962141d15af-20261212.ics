@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ea962141d15af-2026-12-12@agendao-curitiba
+DTSTAMP:20261206T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261212T183000
+DTEND;TZID=America/Sao_Paulo:20261212T203000
+SUMMARY:Camarote Curitiba Cult no Palácio Avenida
+LOCATION:Camarote Curitiba Cult\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/ea962141d15af.html
+URL:https://agendaocuritiba.github.io/e/ea962141d15af.html
+END:VEVENT
+END:VCALENDAR

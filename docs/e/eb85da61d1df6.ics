@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eb85da61d1df6@agendao-curitiba
+DTSTAMP:20261206T090000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:The Wailers e Pato Banton - Summer Reggae Brazil
+LOCATION:Cine Lido\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/eb85da61d1df6.html
+URL:https://agendaocuritiba.github.io/e/eb85da61d1df6.html
+END:VEVENT
+END:VCALENDAR

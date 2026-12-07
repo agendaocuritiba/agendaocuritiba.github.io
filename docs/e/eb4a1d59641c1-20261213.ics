@@ -9,7 +9,7 @@ DTSTAMP:20261130T090000Z
 DTSTART;TZID=America/Sao_Paulo:20261213T193000
 DTEND;TZID=America/Sao_Paulo:20261213T213000
 SUMMARY:Concerto da Orquestra Sinfônica do Paraná
-LOCATION:Guairão\, Curitiba - PR
+LOCATION:Guairão\, Rua Conselheiro Laurindo 175 Curitiba Pr\, Curitiba - PR
 DESCRIPTION:https://agendaocuritiba.github.io/e/eb4a1d59641c1.html
 URL:https://agendaocuritiba.github.io/e/eb4a1d59641c1.html
 END:VEVENT

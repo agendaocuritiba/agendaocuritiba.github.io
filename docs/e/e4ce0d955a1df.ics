@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e4ce0d955a1df@agendao-curitiba
-DTSTAMP:20261203T090000Z
+DTSTAMP:20261206T090000Z
 DTSTART;TZID=America/Sao_Paulo:20270224T190000
 DTEND;TZID=America/Sao_Paulo:20270224T210000
-SUMMARY:BALLET DE KIEV WORLD BALLET TOUR apresenta O Lago dos Cisnes
-LOCATION:Guairão\, Curitiba - PR
+SUMMARY:Ballet de Kiev World Ballet Tour Apresenta o Lago dos Cisnes
+LOCATION:Guairão\, Rua Conselheiro Laurindo 175 Curitiba Pr\, Curitiba - PR
 DESCRIPTION:https://agendaocuritiba.github.io/e/e4ce0d955a1df.html
 URL:https://agendaocuritiba.github.io/e/e4ce0d955a1df.html
 END:VEVENT

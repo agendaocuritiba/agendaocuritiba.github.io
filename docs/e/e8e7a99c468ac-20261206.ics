@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e8e7a99c468ac-2026-12-06@agendao-curitiba
+DTSTAMP:20261206T090000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Uma História Só Nossa! Boulevard Curitibano
+LOCATION:Boulevard Curitibano\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e8e7a99c468ac.html
+URL:https://agendaocuritiba.github.io/e/e8e7a99c468ac.html
+END:VEVENT
+END:VCALENDAR

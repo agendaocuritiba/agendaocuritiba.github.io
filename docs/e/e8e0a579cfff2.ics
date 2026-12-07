@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e8e0a579cfff2@agendao-curitiba
-DTSTAMP:20261203T090000Z
+DTSTAMP:20261206T090000Z
 DTSTART;TZID=America/Sao_Paulo:20261219T170000
 DTEND;TZID=America/Sao_Paulo:20261219T190000
 SUMMARY:Missa Natal Solidário
-LOCATION:Praça Nossa Senhora de Salete\, Avenida Cândido de Abreu\, 1039\, Curitiba - PR
+LOCATION:Teatro Ópera de Arame\, R. JOÃO GAVA\, 920\, Curitiba - PR
 DESCRIPTION:Shows\, auto de Natal e missa com Dom José Antônio Peruzzo\, em evento da Evangelizar do padre Reginaldo Manzotti\; pede doação de alimentos.\n\nhttps://agendaocuritiba.github.io/e/e8e0a579cfff2.html
 URL:https://agendaocuritiba.github.io/e/e8e0a579cfff2.html
 END:VEVENT

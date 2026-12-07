@@ -6,9 +6,9 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e95bca34480ae-todas@agendao-curitiba
 DTSTAMP:20261129T090000Z
-DTSTART;TZID=America/Sao_Paulo:20261203T100000
-DTEND;TZID=America/Sao_Paulo:20261203T120000
-RRULE:FREQ=DAILY;COUNT=22
+DTSTART;TZID=America/Sao_Paulo:20261206T100000
+DTEND;TZID=America/Sao_Paulo:20261206T120000
+RRULE:FREQ=DAILY;COUNT=19
 SUMMARY:Natal Condor no Passeio Público
 LOCATION:Passeio Público\, Parque Passeio Público\, 335\, Curitiba - PR
 DESCRIPTION:Programação de Natal no Passeio Público\, com carrossel\, Casa do Papai Noel\, árvore de luz e o espetáculo da Família Capivara.\n\nhttps://agendaocuritiba.github.io/e/e95bca34480ae.html

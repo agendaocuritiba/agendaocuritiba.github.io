@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e588dfef7a36f@agendao-curitiba
+DTSTAMP:20261206T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261221T200000
+DTEND;TZID=America/Sao_Paulo:20261221T220000
+SUMMARY:Noël En Famille ou Pas
+LOCATION:Teatro Guaíra\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e588dfef7a36f.html
+URL:https://agendaocuritiba.github.io/e/e588dfef7a36f.html
+END:VEVENT
+END:VCALENDAR

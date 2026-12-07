@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e1a108d3fb8c3@agendao-curitiba
+DTSTAMP:20261206T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261211T180000
+DTEND;TZID=America/Sao_Paulo:20261211T200000
+SUMMARY:First Class W/ Paulo Pires
+LOCATION:Speaker | Listening Caffé\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e1a108d3fb8c3.html
+URL:https://agendaocuritiba.github.io/e/e1a108d3fb8c3.html
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e810a5ea0e4f2@agendao-curitiba
+DTSTAMP:20261206T090000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Tokiodk
+LOCATION:Stage Garden\, Av. Mal. Floriano Peixoto\, 4142 - Prado Velho\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e810a5ea0e4f2.html
+URL:https://agendaocuritiba.github.io/e/e810a5ea0e4f2.html
+END:VEVENT
+END:VCALENDAR

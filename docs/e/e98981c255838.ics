@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e98981c255838@agendao-curitiba
-DTSTAMP:20261203T090000Z
-DTSTART;TZID=America/Sao_Paulo:20261213T200000
-DTEND;TZID=America/Sao_Paulo:20261213T220000
+DTSTAMP:20261206T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261218T200000
+DTEND;TZID=America/Sao_Paulo:20261218T220000
 SUMMARY:Natal do Palácio Garibaldi
 LOCATION:Palácio Garibaldi\, Praça Garibaldi\, 12\, Curitiba - PR
 DESCRIPTION:Camarote da Meirelles Joias para assistir ao tradicional espetáculo do Natal do Palácio Avenida\, com o valor do ingresso revertido em compras na loja.\n\nhttps://agendaocuritiba.github.io/e/e98981c255838.html

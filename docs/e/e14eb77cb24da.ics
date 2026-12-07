@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e14eb77cb24da@agendao-curitiba
+DTSTAMP:20261206T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261212T210000
+DTEND;TZID=America/Sao_Paulo:20261212T230000
+SUMMARY:Hauspunx 8 - Haustuff + Roompunx All Night @ Hera Bar
+LOCATION:Hera Bar\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e14eb77cb24da.html
+URL:https://agendaocuritiba.github.io/e/e14eb77cb24da.html
+END:VEVENT
+END:VCALENDAR

@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ef26e20ff3468@agendao-curitiba
-DTSTAMP:20261203T090000Z
+DTSTAMP:20261206T090000Z
 DTSTART;TZID=America/Sao_Paulo:20261218T183000
 DTEND;TZID=America/Sao_Paulo:20261218T203000
-SUMMARY:Dhalika Escola De Dança - A Boneca Viajante
-LOCATION:Teatro Bom Jesus\, Curitiba - PR
+SUMMARY:Dhalika Escola de Dança - a Boneca Viajante
+LOCATION:Teatro Bom Jesus\, 24 De Maio 135 Curitiba Pr\, Curitiba - PR
 DESCRIPTION:https://agendaocuritiba.github.io/e/ef26e20ff3468.html
 URL:https://agendaocuritiba.github.io/e/ef26e20ff3468.html
 END:VEVENT

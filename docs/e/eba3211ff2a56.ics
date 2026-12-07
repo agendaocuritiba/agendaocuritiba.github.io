@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eba3211ff2a56@agendao-curitiba
+DTSTAMP:20261206T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261212T200000
+DTEND;TZID=America/Sao_Paulo:20261212T220000
+SUMMARY:Bomb's Party 2026
+LOCATION:Tangie Under Club\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/eba3211ff2a56.html
+URL:https://agendaocuritiba.github.io/e/eba3211ff2a56.html
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e22c38b393010-2026-12-19@agendao-curitiba
+DTSTAMP:20261206T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261219T190000
+DTEND;TZID=America/Sao_Paulo:20261219T210000
+SUMMARY:Rua 24 Horas: Uma Rua de Doces Memórias
+LOCATION:Rua 24 Horas\, Rua Visconde de Nacar\, 0\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e22c38b393010.html
+URL:https://agendaocuritiba.github.io/e/e22c38b393010.html
+END:VEVENT
+END:VCALENDAR

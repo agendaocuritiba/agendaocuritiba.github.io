@@ -6,9 +6,9 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e9d791e65b72d-todas@agendao-curitiba
 DTSTAMP:20261128T090000Z
-DTSTART;TZID=America/Sao_Paulo:20261203T140000
-DTEND;TZID=America/Sao_Paulo:20261203T160000
-RRULE:FREQ=DAILY;COUNT=21
+DTSTART;TZID=America/Sao_Paulo:20261206T140000
+DTEND;TZID=America/Sao_Paulo:20261206T160000
+RRULE:FREQ=DAILY;COUNT=18
 SUMMARY:Oficina de Bolachas no Bosque Alemão
 LOCATION:Oratório de Bach\, R. NICCOLO PAGANINI\, 282\, Curitiba - PR
 DESCRIPTION:Oficina natalina no Oratório de Bach\, no Bosque Alemão\, em que crianças e famílias decoram bolachinhas com glacê e confeitos\; vagas por ordem de chegada.\n\nhttps://agendaocuritiba.github.io/e/e9d791e65b72d.html
