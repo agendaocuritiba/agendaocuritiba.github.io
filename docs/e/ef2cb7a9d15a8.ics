@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ef2cb7a9d15a8@agendao-curitiba
+DTSTAMP:20261207T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261231T220000
+DTEND;TZID=America/Sao_Paulo:20270101T000000
+SUMMARY:Reveillon Rock Party 2027
+LOCATION:Blood Rock Bar\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/ef2cb7a9d15a8.html
+URL:https://agendaocuritiba.github.io/e/ef2cb7a9d15a8.html
+END:VEVENT
+END:VCALENDAR

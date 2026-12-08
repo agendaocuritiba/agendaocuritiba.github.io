@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:efd50439ea966@agendao-curitiba
-DTSTAMP:20261206T090000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
+DTSTAMP:20261207T090000Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
 SUMMARY:O Grande Natal Baviera 2026
 LOCATION:Restaurante Baviera e Palacete by Baviera\, Alameda Augusto Stellfeld\, 26\, Curitiba - PR
 DESCRIPTION:Temporada de Natal nos restaurantes Baviera\, com decoração\, músicos\, neve artificial\, Vila Secreta do Papai Noel\, espaço kids e gastronomia.\n\nhttps://agendaocuritiba.github.io/e/efd50439ea966.html

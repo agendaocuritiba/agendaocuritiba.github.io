@@ -6,11 +6,11 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ef0b54aa2125b-todas@agendao-curitiba
 DTSTAMP:20261206T090000Z
-DTSTART;TZID=America/Sao_Paulo:20261206T080000
-DTEND;TZID=America/Sao_Paulo:20261206T100000
-RRULE:FREQ=DAILY;COUNT=22
-SUMMARY:Natal Rua 24 Horas
-LOCATION:RUA 24 HORAS\, Rua Visconde de Nacar\, 0\, Curitiba - PR
+DTSTART;TZID=America/Sao_Paulo:20261218T200000
+DTEND;TZID=America/Sao_Paulo:20261218T220000
+RRULE:FREQ=DAILY;COUNT=6
+SUMMARY:Nataleluia 2026 - A maior história de todas
+LOCATION:Primeira Igreja Batista de Curitiba\, Rua Bento Viana\, 1200\, Curitiba - PR
 DESCRIPTION:https://agendaocuritiba.github.io/e/ef0b54aa2125b.html
 URL:https://agendaocuritiba.github.io/e/ef0b54aa2125b.html
 END:VEVENT

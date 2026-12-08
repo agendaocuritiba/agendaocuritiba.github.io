@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e44382c001645@agendao-curitiba
+DTSTAMP:20261207T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261212T090000
+DTEND;TZID=America/Sao_Paulo:20261212T110000
+SUMMARY:Visita Guiada Padrão ao Cemitério Municipal São Francisco de Paula (dia 12)
+LOCATION:Cemitério Municipal São Francisco de Paula\, PÇ. PE. JOÃO SOTTO-MAIOR\, 50\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e44382c001645.html
+URL:https://agendaocuritiba.github.io/e/e44382c001645.html
+END:VEVENT
+END:VCALENDAR

@@ -6,9 +6,9 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e81ea2dca0c5e-todas@agendao-curitiba
 DTSTAMP:20261129T090000Z
-DTSTART;TZID=America/Sao_Paulo:20261206T200000
-DTEND;TZID=America/Sao_Paulo:20261206T220000
-RRULE:FREQ=DAILY;COUNT=25
+DTSTART;TZID=America/Sao_Paulo:20261207T200000
+DTEND;TZID=America/Sao_Paulo:20261207T220000
+RRULE:FREQ=DAILY;COUNT=24
 SUMMARY:Show de Águas no Parque Tingui - O Natal da Natureza
 LOCATION:Parque Tingui\, Rua Melchíades Silveira do Valle\, 1094\, Curitiba - PR
 DESCRIPTION:O Natal da Natureza: espetáculo da Fundação Cultural com 40 atores e bailarinos\, música\, projeções\, luzes e águas no Parque Tingui.\n\nhttps://agendaocuritiba.github.io/e/e81ea2dca0c5e.html

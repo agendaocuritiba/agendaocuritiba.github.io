@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e2d94bb1389bc@agendao-curitiba
+DTSTAMP:20261207T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270109T230000
+DTEND;TZID=America/Sao_Paulo:20270110T010000
+SUMMARY:Fatsync - Opening 2027
+LOCATION:Club Vibe\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e2d94bb1389bc.html
+URL:https://agendaocuritiba.github.io/e/e2d94bb1389bc.html
+END:VEVENT
+END:VCALENDAR

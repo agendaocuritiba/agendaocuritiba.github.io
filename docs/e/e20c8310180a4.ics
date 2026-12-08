@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e20c8310180a4@agendao-curitiba
+DTSTAMP:20261207T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261217T193000
+DTEND;TZID=America/Sao_Paulo:20261217T213000
+SUMMARY:Ciclo de Conversas - Festa de Fim de Ciclo 2026
+LOCATION:Soma Galeria\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e20c8310180a4.html
+URL:https://agendaocuritiba.github.io/e/e20c8310180a4.html
+END:VEVENT
+END:VCALENDAR

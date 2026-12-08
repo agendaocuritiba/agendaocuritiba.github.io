@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e6badbc4fd6b4@agendao-curitiba
+DTSTAMP:20261207T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261211T200000
+DTEND;TZID=America/Sao_Paulo:20261211T220000
+SUMMARY:Baile Do Sydney - 11/12
+LOCATION:Tangie Under Club\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e6badbc4fd6b4.html
+URL:https://agendaocuritiba.github.io/e/e6badbc4fd6b4.html
+END:VEVENT
+END:VCALENDAR

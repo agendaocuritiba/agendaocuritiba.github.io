@@ -6,9 +6,9 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e33f479b8d5a6-todas@agendao-curitiba
 DTSTAMP:20261126T090000Z
-DTSTART;TZID=America/Sao_Paulo:20261206T160000
-DTEND;TZID=America/Sao_Paulo:20261206T180000
-RRULE:FREQ=DAILY;COUNT=21
+DTSTART;TZID=America/Sao_Paulo:20261207T160000
+DTEND;TZID=America/Sao_Paulo:20261207T180000
+RRULE:FREQ=DAILY;COUNT=20
 SUMMARY:Natal O Boticário na Rua XV de Novembro
 LOCATION:Rua XV de Novembro\, Avenida Luiz Xavier\, 103\, Curitiba - PR
 DESCRIPTION:Roda-gigante no calçadão da Rua XV com a Casa do Natal O Boticário\, circuito em que o público cria um cartão-postal e entrega ao Carteiro Natalino.\n\nhttps://agendaocuritiba.github.io/e/e33f479b8d5a6.html

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e4b6872346c23-todas@agendao-curitiba
+DTSTAMP:20261207T090000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+RRULE:FREQ=DAILY;COUNT=2
+SUMMARY:Natal in Concert 2026 – Orquestra e Coro Anima Musicale
+LOCATION:Guairão\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e4b6872346c23.html
+URL:https://agendaocuritiba.github.io/e/e4b6872346c23.html
+END:VEVENT
+END:VCALENDAR

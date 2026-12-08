@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ed0341557af63-2026-12-19@agendao-curitiba
+DTSTAMP:20261207T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261219T183000
+DTEND;TZID=America/Sao_Paulo:20261219T203000
+SUMMARY:Natal Esperança
+LOCATION:Diversos locais\, Avenida Prefeito Maurício Fruet\, 2150\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/ed0341557af63.html
+URL:https://agendaocuritiba.github.io/e/ed0341557af63.html
+END:VEVENT
+END:VCALENDAR
