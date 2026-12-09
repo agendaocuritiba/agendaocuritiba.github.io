@@ -6,9 +6,9 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e34180c5a8038-todas@agendao-curitiba
 DTSTAMP:20261126T090000Z
-DTSTART;TZID=America/Sao_Paulo:20261207T193000
-DTEND;TZID=America/Sao_Paulo:20261207T213000
-RRULE:FREQ=DAILY;COUNT=4
+DTSTART;TZID=America/Sao_Paulo:20261208T193000
+DTEND;TZID=America/Sao_Paulo:20261208T213000
+RRULE:FREQ=DAILY;COUNT=3
 SUMMARY:O Espírito do Natal no Largo da Ordem
 LOCATION:Largo da Ordem\, Rua Mateus Leme\, 1\, Curitiba - PR
 DESCRIPTION:Espetáculo natalino da Fundação Cultural de Curitiba em palco no centro do Largo da Ordem\, com música e dança vistas de todos os lados.\n\nhttps://agendaocuritiba.github.io/e/e34180c5a8038.html

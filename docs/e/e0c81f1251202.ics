@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e0c81f1251202@agendao-curitiba
+DTSTAMP:20261208T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261219T090000
+DTEND;TZID=America/Sao_Paulo:20261219T110000
+SUMMARY:Visita Guiada ao Cemitério Municipal temática em Arquitetura
+LOCATION:Cemitério Municipal São Francisco de Paula\, PÇ. PE. JOÃO SOTTO-MAIOR\, 50\, Curitiba - PR
+DESCRIPTION:Caminhada guiada pela pesquisadora Clarissa Grassi sobre os estilos arquitetônicos dos túmulos do cemitério\, com inscrição prévia.\n\nhttps://agendaocuritiba.github.io/e/e0c81f1251202.html
+URL:https://agendaocuritiba.github.io/e/e0c81f1251202.html
+END:VEVENT
+END:VCALENDAR

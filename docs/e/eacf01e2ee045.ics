@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eacf01e2ee045@agendao-curitiba
+DTSTAMP:20261208T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261214T193000
+DTEND;TZID=America/Sao_Paulo:20261214T213000
+SUMMARY:A Bruxinha que era boa
+LOCATION:Centro Estadual de Capacitação em Artes Guido Viaro\, Curitiba - PR
+DESCRIPTION:Mostra de processo do clássico infantil de Maria Clara Machado\, com o grupo infantojuvenil iniciante de teatro do CECA Guido Viaro.\n\nhttps://agendaocuritiba.github.io/e/eacf01e2ee045.html
+URL:https://agendaocuritiba.github.io/e/eacf01e2ee045.html
+END:VEVENT
+END:VCALENDAR

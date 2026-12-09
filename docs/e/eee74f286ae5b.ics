@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:eee74f286ae5b@agendao-curitiba
-DTSTAMP:20261207T090000Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
+DTSTAMP:20261208T090000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
 SUMMARY:Concurso de Vitrinismo
 LOCATION:Estabelecimentos Participantes\, Rua XV de Novembro\, 621\, Curitiba - PR
 DESCRIPTION:Concurso da Associação Comercial do Paraná que premia as vitrines e fachadas natalinas mais criativas do Centro\, com votação popular.\n\nhttps://agendaocuritiba.github.io/e/eee74f286ae5b.html

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e6d6b7bda5f11@agendao-curitiba
+DTSTAMP:20261208T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270321T200000
+DTEND;TZID=America/Sao_Paulo:20270321T220000
+SUMMARY:Candlelight: O Melhor de Hans Zimmer
+LOCATION:Teatro da FEP\, Curitiba - PR
+DESCRIPTION:Concerto à luz de velas com o Quarteto de Cordas Monte Cristo tocando temas de filmes compostos por Hans Zimmer.\n\nhttps://agendaocuritiba.github.io/e/e6d6b7bda5f11.html
+URL:https://agendaocuritiba.github.io/e/e6d6b7bda5f11.html
+END:VEVENT
+END:VCALENDAR

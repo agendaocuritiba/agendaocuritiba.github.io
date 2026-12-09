@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e39e76418ebb2-todas@agendao-curitiba
+DTSTAMP:20261017T090000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+RRULE:FREQ=DAILY;COUNT=59
+SUMMARY:Candlelight: Vivaldi\, As Quatro Estações
+LOCATION:Teatro da FEP\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e39e76418ebb2.html
+URL:https://agendaocuritiba.github.io/e/e39e76418ebb2.html
+END:VEVENT
+END:VCALENDAR

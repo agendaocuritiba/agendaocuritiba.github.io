@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e734f34546b3a-2026-12-19@agendao-curitiba
+DTSTAMP:20261208T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261219T203000
+DTEND;TZID=America/Sao_Paulo:20261219T223000
+SUMMARY:Natal In Concert
+LOCATION:Teatro Guaíra - Auditório Bento\, Curitiba - PR
+DESCRIPTION:Concerto natalino com músicos\, cantores e solistas\, unindo clássicos\, pop e canções de Natal a projeções em grandes esferas luminosas.\n\nhttps://agendaocuritiba.github.io/e/e734f34546b3a.html
+URL:https://agendaocuritiba.github.io/e/e734f34546b3a.html
+END:VEVENT
+END:VCALENDAR

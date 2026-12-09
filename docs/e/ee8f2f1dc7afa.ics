@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ee8f2f1dc7afa@agendao-curitiba
+DTSTAMP:20261208T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261222T180000
+DTEND;TZID=America/Sao_Paulo:20261222T200000
+SUMMARY:Brinca Pizza
+LOCATION:Brinca Pizza\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/ee8f2f1dc7afa.html
+URL:https://agendaocuritiba.github.io/e/ee8f2f1dc7afa.html
+END:VEVENT
+END:VCALENDAR
