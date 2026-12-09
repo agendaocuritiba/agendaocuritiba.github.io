@@ -592,8 +592,12 @@ footer p { max-width: 68ch; margin: 0 0 10px; }
       const per = state.pub.mode === 'range' ? 'publicados entre ' + rangeText(r[0], r[1]) : (state.pub.mode === 'd1' ? 'publicados no último dia' : 'nos ' + q[1].toLowerCase());
       stat.append(' · ', el('b', 'hi', n), (n === 1 ? ' novo ' : ' novos ') + per);
     }
-    if (meta.updated) {
-      const upd = el('span', null, full(meta.updated)); upd.id = 'upd';
+    // Data em que o site foi publicado com dados novos (não a da coleta); sites antigos sem "published" mostram a coleta
+    const pub = meta.published && !isNaN(Date.parse(meta.published))
+      ? new Date(meta.published).toLocaleDateString('pt-BR', { timeZone: 'America/Sao_Paulo' })
+      : (meta.updated ? full(meta.updated) : '');
+    if (pub) {
+      const upd = el('span', null, pub); upd.id = 'upd';
       stat.append(' · Última atualização ', upd);
     }
   }
@@ -1095,7 +1099,7 @@ footer p { max-width: 68ch; margin: 0 0 10px; }
   $('vclr').addEventListener('click', () => { state.venues.clear(); save(); shown = PAGE; draw(); });
   $('more').addEventListener('click', () => { shown += PAGE; draw(); });
 
-  // Tooltip "secreto" na data da última atualização: só aparece com Ctrl+Alt pressionados e o mouse sobre a data
+  // Tooltip "secreto" na data da última atualização (hora exata da publicação): só aparece com Ctrl+Alt pressionados e o mouse sobre a data
   let builtAt = null, overUpd = false;
   const secretTip = (on) => {
     const u = $('upd'); if (!u) return;
@@ -1116,7 +1120,7 @@ footer p { max-width: 68ch; margin: 0 0 10px; }
     const lm = r.headers.get('Last-Modified'); if (lm && !isNaN(Date.parse(lm))) builtAt = new Date(lm);
     return r.json();
   }).then((j) => {
-    meta = j.meta || {}; if (meta.built && !isNaN(Date.parse(meta.built))) builtAt = new Date(meta.built); events = (j.events || []).filter((e) => e.e >= todayIso);
+    meta = j.meta || {}; const ts = meta.published || meta.built; if (ts && !isNaN(Date.parse(ts))) builtAt = new Date(ts); events = (j.events || []).filter((e) => e.e >= todayIso);
     const vc = {}; events.forEach((e) => { if (e.v) vc[e.v] = (vc[e.v] || 0) + 1; });
     buildVenues(Object.keys(vc).filter((v) => vc[v] > 1).sort((a, b) => a.localeCompare(b, 'pt')));
     [...state.venues].forEach((v) => { if (!(vc[v] > 1)) state.venues.delete(v); });
