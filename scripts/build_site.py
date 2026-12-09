@@ -369,7 +369,18 @@ def main():
     os.makedirs(f"{site}/data", exist_ok=True)
     slims = [slim(e) for e in events]
     built = datetime.now(timezone.utc).isoformat(timespec="seconds")  # momento exato da geração (tooltip secreto)
-    data = {"meta": {"updated": run, "built": built, "horizon": horizon, "firstRun": first_run, "siteUrl": SITE_URL},
+    # "published": quando o site passou a mostrar esta coleta (é a "Última atualização" exibida).
+    # Gerar o site de novo com a mesma coleta (ajuste de código) não muda a data; se a coleta falhar,
+    # a rotina não publica nada e o valor anterior continua no ar.
+    published = built
+    try:
+        prev = json.load(open(f"{site}/data/events.json")).get("meta", {})
+        if prev.get("updated") == run:
+            published = prev.get("published") or prev.get("built") or built
+    except (OSError, ValueError):
+        pass
+    data = {"meta": {"updated": run, "built": built, "published": published, "horizon": horizon,
+                     "firstRun": first_run, "siteUrl": SITE_URL},
             "events": slims}
     json.dump(data, open(f"{site}/data/events.json", "w"), ensure_ascii=False, separators=(",", ":"))
     # Páginas de evento: recria a pasta para apagar as de eventos que já passaram
