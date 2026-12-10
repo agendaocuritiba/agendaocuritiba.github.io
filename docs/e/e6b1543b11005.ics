@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e6b1543b11005@agendao-curitiba
+DTSTAMP:20261209T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261212T080000
+DTEND;TZID=America/Sao_Paulo:20261212T100000
+SUMMARY:Feirão de Natal
+LOCATION:Rua Isaac Guelmann\, 4387\, Curitiba - PR
+DESCRIPTION:Ação de vendas de motos Yamaha 0 km da concessionária DVR Motos\, com café para os clientes e apresentação de toda a linha da marca.\n\nhttps://agendaocuritiba.github.io/e/e6b1543b11005.html
+URL:https://agendaocuritiba.github.io/e/e6b1543b11005.html
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e8b2f48edc4a3-2026-12-18@agendao-curitiba
+DTSTAMP:20261209T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261218T090000
+DTEND;TZID=America/Sao_Paulo:20261218T110000
+SUMMARY:Natal Vegan Curitiba
+LOCATION:Agrupa Cultura\, Avenida Jaime Reis\, 176\, Curitiba - PR
+DESCRIPTION:Feira com 18 expositores de produtos veganos\, de doces e salgados a cosméticos e artesanato\, e a ONG Onça Animal tirando dúvidas sobre veganismo.\n\nhttps://agendaocuritiba.github.io/e/e8b2f48edc4a3.html
+URL:https://agendaocuritiba.github.io/e/e8b2f48edc4a3.html
+END:VEVENT
+END:VCALENDAR

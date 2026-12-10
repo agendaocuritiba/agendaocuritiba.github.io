@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e90bc90d2ab6c@agendao-curitiba
+DTSTAMP:20261209T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270313T210000
+DTEND;TZID=America/Sao_Paulo:20270313T230000
+SUMMARY:Caramelo - La Primera Vez
+LOCATION:Llama Bar\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e90bc90d2ab6c.html
+URL:https://agendaocuritiba.github.io/e/e90bc90d2ab6c.html
+END:VEVENT
+END:VCALENDAR

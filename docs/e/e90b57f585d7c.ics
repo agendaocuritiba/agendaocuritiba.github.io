@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e90b57f585d7c@agendao-curitiba
-DTSTAMP:20261208T090000Z
-DTSTART;TZID=America/Sao_Paulo:20261208T193000
-DTEND;TZID=America/Sao_Paulo:20261208T213000
+DTSTAMP:20261209T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261209T193000
+DTEND;TZID=America/Sao_Paulo:20261209T213000
 SUMMARY:Natal da Família Moletta no Umbará
 LOCATION:Rua Iluminada Família Moletta\, Rua Nicola Pellanda\, 5962\, Curitiba - PR
 DESCRIPTION:Rua iluminada da Família Moletta\, no Umbará\, com decoração temática de Natal e um castelo de luzes.\n\nhttps://agendaocuritiba.github.io/e/e90b57f585d7c.html

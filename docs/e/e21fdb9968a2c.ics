@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e21fdb9968a2c@agendao-curitiba
+DTSTAMP:20261209T090000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Natal Boulevard Curitibano 2026
+LOCATION:Boulevard Curitibano\, Curitiba - PR
+DESCRIPTION:Programação de Natal do shopping\, com oficina infantil de decoração de chocotone\, visita do Papai Noel e atrações surpresa para a família.\n\nhttps://agendaocuritiba.github.io/e/e21fdb9968a2c.html
+URL:https://agendaocuritiba.github.io/e/e21fdb9968a2c.html
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ef05708713368@agendao-curitiba
+DTSTAMP:20261209T090000Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+SUMMARY:Gavin James
+LOCATION:Teatro Paulo Autran\, Rua Coronel Dulcidio 517 Curitiba Pr\, Curitiba - PR
+DESCRIPTION:Show do cantor e compositor irlandês Gavin James\, conhecido por "Always" e pela parceria com Alan Walker em "Tired".\n\nhttps://agendaocuritiba.github.io/e/ef05708713368.html
+URL:https://agendaocuritiba.github.io/e/ef05708713368.html
+END:VEVENT
+END:VCALENDAR

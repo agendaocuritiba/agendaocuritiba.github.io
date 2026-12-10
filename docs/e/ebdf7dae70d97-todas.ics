@@ -9,7 +9,7 @@ DTSTAMP:20261201T090000Z
 DTSTART;TZID=America/Sao_Paulo:20261219T203000
 DTEND;TZID=America/Sao_Paulo:20261219T223000
 RRULE:FREQ=DAILY;COUNT=2
-SUMMARY:Incubadora De Criação
+SUMMARY:Incubadora de Criação | Balé Teatro Guaíra
 LOCATION:Guairinha - Salvador de Ferrante\, Curitiba - PR
 DESCRIPTION:Espetáculo de balé da companhia Balé Teatro Guaíra\, apresentado na Guairinha em duas sessões de fim de semana.\n\nhttps://agendaocuritiba.github.io/e/ebdf7dae70d97.html
 URL:https://agendaocuritiba.github.io/e/ebdf7dae70d97.html

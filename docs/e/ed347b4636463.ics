@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ed347b4636463@agendao-curitiba
+DTSTAMP:20261209T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261220T190000
+DTEND;TZID=America/Sao_Paulo:20261220T210000
+SUMMARY:Revoada Sunset
+LOCATION:+55 Bar\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/ed347b4636463.html
+URL:https://agendaocuritiba.github.io/e/ed347b4636463.html
+END:VEVENT
+END:VCALENDAR

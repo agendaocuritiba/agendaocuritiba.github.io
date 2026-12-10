@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e2aecaece2803@agendao-curitiba
+DTSTAMP:20261209T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261215T190000
+DTEND;TZID=America/Sao_Paulo:20261215T210000
+SUMMARY:Confraternização Toda Joana Run
+LOCATION:DHOUSE\, Curitiba - PR
+DESCRIPTION:Festa de fim de temporada da comunidade de corrida Toda Joana Run\, só para mulheres maiores de 18 anos que tenham a camiseta do grupo.\n\nhttps://agendaocuritiba.github.io/e/e2aecaece2803.html
+URL:https://agendaocuritiba.github.io/e/e2aecaece2803.html
+END:VEVENT
+END:VCALENDAR
