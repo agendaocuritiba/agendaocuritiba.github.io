@@ -2,18 +2,23 @@ name: coleta
 
 # Coleta diária dos sites de eventos (antes feita no PC, às 21h, pelo Agendador do Windows).
 # Envia os brutos para o branch coleta-bruta; a rotina na nuvem processa e publica às 6h.
+#
+# Duas tentativas por manhã: 5h e 5h30. Cada execução do GitHub sai por um IP diferente e alguns sites
+# (Fever) bloqueiam IPs de forma intermitente. A das 5h30 só coleta se a das 5h deixou sites ruins.
 on:
   schedule:
-    # 5h em São Paulo (UTC-3), com uma hora de folga antes da rotina das 6h; o Actions pode atrasar alguns minutos.
+    # 5h em São Paulo (UTC-3): primeira tentativa, com uma hora de folga antes da rotina das 6h.
     - cron: "0 8 * * *"
+    # 5h30 em São Paulo: segunda tentativa (só coleta se a de hoje está incompleta).
+    - cron: "30 8 * * *"
   workflow_dispatch:
     inputs:
       branch_destino:
         description: "Branch que recebe os brutos"
         default: "coleta-bruta"
         required: true
-  # SÓ NA FASE DE TESTE: roda ao enviar commits para o branch migracao-coleta, sempre gravando em coleta-bruta-teste.
-  # Remover este bloco ao integrar ao main.
+  # SÓ NA FASE DE TESTE: roda ao enviar commits para o branch migracao-coleta, sempre gravando em coleta-bruta-teste
+  # e se comportando como segunda tentativa. Remover este bloco ao integrar ao main.
   push:
     branches: [migracao-coleta]
     paths:
@@ -36,6 +41,8 @@ jobs:
       RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
       # Teste (push) nunca escreve no coleta-bruta real.
       DESTINO: ${{ github.event_name == 'push' && 'coleta-bruta-teste' || github.event.inputs.branch_destino || 'coleta-bruta' }}
+      # 2 = segunda tentativa (agendamento das 5h30; no teste, todo push). Disparo manual e agendamento das 5h = 1.
+      TENTATIVA: ${{ (github.event.schedule == '30 8 * * *' || github.event_name == 'push') && '2' || '1' }}
     steps:
       - uses: actions/checkout@v4
 
@@ -45,7 +52,15 @@ jobs:
           cache: pip
           cache-dependency-path: scripts/coleta/requirements-coleta.txt
 
+      - name: Decidir (segunda tentativa só repete se a coleta de hoje está incompleta)
+        id: decidir
+        if: ${{ env.TENTATIVA == '2' }}
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/coleta/verificar_anterior.py "$DESTINO"
+
       - name: Instalar Playwright e Chromium
+        if: ${{ steps.decidir.outputs.pular != 'true' }}
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq xvfb
@@ -53,28 +68,46 @@ jobs:
           python -m playwright install --with-deps chromium
 
       - name: Coletar (Chromium com janela, em tela virtual)
+        if: ${{ steps.decidir.outputs.pular != 'true' }}
         run: |
           mkdir -p work
           xvfb-run -a --server-args="-screen 0 1366x900x24" \
-            python -X utf8 scripts/coleta/run_local.py work/raw --repetir-vazios
+            python -X utf8 scripts/coleta/run_local.py work/raw
 
       - name: Avaliar coleta
         id: avaliar
+        if: ${{ steps.decidir.outputs.pular != 'true' }}
+        env:
+          PREV_TOTAL: ${{ steps.decidir.outputs.total_anterior }}
         run: python scripts/coleta/avaliar_coleta.py work/raw
 
       - name: Publicar brutos
+        if: ${{ steps.decidir.outputs.pular != 'true' && steps.avaliar.outputs.publicar == 'true' }}
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: bash scripts/coleta/publicar_bruta.sh work/raw "$DESTINO"
 
       - name: Avisar sites com falha
-        if: ${{ success() && steps.avaliar.outputs.ruins != '' }}
+        if: ${{ success() && steps.decidir.outputs.pular != 'true' && steps.avaliar.outputs.ruins != '' }}
         env:
           RUINS: ${{ steps.avaliar.outputs.ruins }}
+          PUBLICAR: ${{ steps.avaliar.outputs.publicar }}
         run: |
+          if [ "$TENTATIVA" = "1" ]; then
+            resto="Nova tentativa às 5h30."
+          elif [ "$PUBLICAR" = "true" ]; then
+            resto="A segunda tentativa também ficou com falhas; os dados foram enviados."
+          else
+            resto="A segunda tentativa não melhorou; a coleta das 5h foi mantida."
+          fi
           bash scripts/coleta/avisar_ntfy.sh "Agendão: coleta com falhas" \
-            "Sites com falha ou vazios: $RUINS. Os dados foram enviados mesmo assim." \
-            default "$RUN_URL"
+            "Sites com falha ou vazios: $RUINS. $resto" default "$RUN_URL"
+
+      - name: Avisar coleta recuperada
+        if: ${{ success() && env.TENTATIVA == '2' && steps.decidir.outputs.pular != 'true' && steps.avaliar.outputs.ruins == '' && steps.avaliar.outputs.publicar == 'true' }}
+        run: |
+          bash scripts/coleta/avisar_ntfy.sh "Agendão: coleta completa" \
+            "A segunda tentativa recuperou os sites que tinham falhado." low "$RUN_URL"
 
       - name: Guardar log da coleta
         if: always()

@@ -1,6 +1,6 @@
 """Coleta sem Claude: abre cada site num Chromium (Playwright) e roda o .js correspondente.
 
-Uso: python scripts/coleta/run_local.py OUT_DIR [--headless] [--only sy,tm] [--repetir-vazios]
+Uso: python scripts/coleta/run_local.py OUT_DIR [--headless] [--only sy,tm]
 Abre uma janela de navegador normal: o guia da Prefeitura recusa (403) o navegador sem janela.
 Grava OUT_DIR/raw_eventoon.json, raw_turismo.json, raw_extras.json e coleta_log.json.
 Os .js são rodados com semântica de REPL (await no topo, valor da última expressão),
@@ -25,8 +25,6 @@ SITES = [  # (chave, url, arquivo de saída ou None = extras)
     ("sg", "https://shotgun.live/pt-br/cities/curitiba", None),
     ("tg", "https://www.teatroguaira.pr.gov.br/calendario-eventos", None),
 ]
-# Sites que costumam vir vazios de propósito (ic) ou que o IP do GitHub não alcança (tm): não vale repetir.
-NAO_REPETIR = {"ic", "tm"}
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36")
 
@@ -66,41 +64,11 @@ def run_site(ctx, key, url):
         page.close()
 
 
-def coletar_site(ctx, key, url, repetir_vazios=False, pausa=30):
-    """Coleta um site, com até 2 tentativas em caso de erro. Devolve (linhas, erro, repetido).
-    Com repetir_vazios, um resultado vazio (sem erro) ganha UMA nova tentativa depois de `pausa` segundos:
-    bloqueios intermitentes aparecem como lista vazia, já que os .js engolem os erros por item."""
-    def tentar():
-        rows, err = None, None
-        for _ in range(2):
-            try:
-                rows = run_site(ctx, key, url)
-                if not isinstance(rows, list):
-                    raise RuntimeError("resultado não é lista: %r" % (str(rows)[:200],))
-                err = None
-                break
-            except Exception as e:
-                err = "%s: %s" % (type(e).__name__, str(e)[:500])
-        return rows, err
-
-    rows, err = tentar()
-    if repetir_vazios and not err and not rows:
-        print("%-9s vazio; nova tentativa em %ds" % (key, pausa), flush=True)
-        time.sleep(pausa)
-        rows2, err2 = tentar()
-        if rows2:
-            return rows2, None, True
-        return (rows2 if rows2 is not None else rows), (err2 or err), True
-    return rows, err, False
-
-
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("out")
     ap.add_argument("--headless", action="store_true")
     ap.add_argument("--only", default="")
-    ap.add_argument("--repetir-vazios", action="store_true",
-                    help="repete uma vez, depois de uma pausa, os sites que vierem vazios (exceto ic e tm)")
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)
     only = set(filter(None, a.only.split(",")))
@@ -114,14 +82,19 @@ def main():
             if only and key not in only:
                 continue
             t0 = time.time()
-            repetir = a.repetir_vazios and key not in NAO_REPETIR
-            rows, err, repetido = coletar_site(ctx, key, url, repetir)
+            rows, err = None, None
+            for tentativa in range(2):
+                try:
+                    rows = run_site(ctx, key, url)
+                    if not isinstance(rows, list):
+                        raise RuntimeError("resultado não é lista: %r" % (str(rows)[:200],))
+                    err = None
+                    break
+                except Exception as e:
+                    err = "%s: %s" % (type(e).__name__, str(e)[:500])
             n = len(rows) if rows is not None else 0
             log["sites"][key] = {"n": n, "secs": round(time.time() - t0), "error": err}
-            if repetido:
-                log["sites"][key]["repetido"] = True
-            print("%-9s %5d  %4ds  %s%s" % (key, n, time.time() - t0, err or "",
-                                           "  (repetido)" if repetido else ""), flush=True)
+            print("%-9s %5d  %4ds  %s" % (key, n, time.time() - t0, err or ""), flush=True)
             if outfile:
                 if rows is not None:
                     json.dump(rows, open(os.path.join(a.out, outfile), "w", encoding="utf-8"),
