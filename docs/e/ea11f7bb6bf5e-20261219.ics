@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ea11f7bb6bf5e-2026-12-19@agendao-curitiba
+DTSTAMP:20261126T090000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Rainha do gelo espetáculo de dança 2026
+LOCATION:80530-010\, Curitiba - PR
+DESCRIPTION:Espetáculo de dança Rainha do Gelo\, realizado pela escola Beca Arte & Movimento.\n\nhttps://agendaocuritiba.github.io/e/ea11f7bb6bf5e.html
+URL:https://agendaocuritiba.github.io/e/ea11f7bb6bf5e.html
+END:VEVENT
+END:VCALENDAR

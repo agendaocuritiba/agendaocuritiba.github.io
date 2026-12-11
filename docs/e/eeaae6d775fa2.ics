@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eeaae6d775fa2@agendao-curitiba
+DTSTAMP:20261211T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261218T180000
+DTEND;TZID=America/Sao_Paulo:20261218T200000
+SUMMARY:Xposure Session
+LOCATION:R. Comendador Araújo\, 534 - Centro\, Curitiba - PR\, 80420-000\, Brazil\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/eeaae6d775fa2.html
+URL:https://agendaocuritiba.github.io/e/eeaae6d775fa2.html
+END:VEVENT
+END:VCALENDAR

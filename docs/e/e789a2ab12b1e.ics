@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e789a2ab12b1e@agendao-curitiba
-DTSTAMP:20261209T090000Z
-DTSTART;TZID=America/Sao_Paulo:20261209T210000
-DTEND;TZID=America/Sao_Paulo:20261209T230000
+DTSTAMP:20261211T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261211T210000
+DTEND;TZID=America/Sao_Paulo:20261211T230000
 SUMMARY:A Inesquecível Fábrica de Emoções - Teatro Guaíra
 LOCATION:Praça Santos Andrade\, Praça Santos Andrade\, 41\, Curitiba - PR
 DESCRIPTION:Musical natalino em palco aberto diante do Teatro Guaíra\, da Labirinto Produções\, sobre um Papai Noel que sai em viagem para recuperar a inspiração.\n\nhttps://agendaocuritiba.github.io/e/e789a2ab12b1e.html

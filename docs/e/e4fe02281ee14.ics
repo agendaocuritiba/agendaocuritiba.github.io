@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e4fe02281ee14@agendao-curitiba
+DTSTAMP:20261211T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270306T190000
+DTEND;TZID=America/Sao_Paulo:20270306T210000
+SUMMARY:Pigs & Diamonds - Pink Floyd Tribute - URBAN FARM ANIMALS 50th ANNIVERSARY TOUR
+LOCATION:Teatro Bom Jesus\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e4fe02281ee14.html
+URL:https://agendaocuritiba.github.io/e/e4fe02281ee14.html
+END:VEVENT
+END:VCALENDAR

@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e03799c8d6bfa@agendao-curitiba
-DTSTAMP:20261209T090000Z
-DTSTART;TZID=America/Sao_Paulo:20261209T200000
-DTEND;TZID=America/Sao_Paulo:20261209T220000
+DTSTAMP:20261211T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261211T200000
+DTEND;TZID=America/Sao_Paulo:20261211T220000
 SUMMARY:Marcas do Tempo\, Memórias do Natal - Natal 60+
 LOCATION:Teatro José Maria Santos\, Rua Treze de Maio\, 655\, Curitiba - PR
 DESCRIPTION:Espetáculo de teatro natalino no Teatro José Maria Santos\, com sessões gratuitas para todas as idades.\n\nhttps://agendaocuritiba.github.io/e/e03799c8d6bfa.html

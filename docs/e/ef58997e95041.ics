@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ef58997e95041@agendao-curitiba
+DTSTAMP:20261211T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261223T210000
+DTEND;TZID=America/Sao_Paulo:20261223T230000
+SUMMARY:Baseado em Baseados Reais com Edu Fenix / Stand Up Comedy
+LOCATION:Gaslight Comedy Club\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/ef58997e95041.html
+URL:https://agendaocuritiba.github.io/e/ef58997e95041.html
+END:VEVENT
+END:VCALENDAR

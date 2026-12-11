@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e2c6ac004f559@agendao-curitiba
-DTSTAMP:20261209T090000Z
-DTSTART;TZID=America/Sao_Paulo:20261210T200000
-DTEND;TZID=America/Sao_Paulo:20261210T220000
+DTSTAMP:20261211T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261211T200000
+DTEND;TZID=America/Sao_Paulo:20261211T220000
 SUMMARY:Mostra Garalhufa 7 anos
 LOCATION:Teatro Guaíra - Auditório Glauco\, Curitiba - PR
 DESCRIPTION:Mostra com os espetáculos Conselho de Classe\, Compilada\, Boa Preguiça e Faça Ela Voltar\, no Auditório Glauco Flores de Sá Brito.\n\nhttps://agendaocuritiba.github.io/e/e2c6ac004f559.html

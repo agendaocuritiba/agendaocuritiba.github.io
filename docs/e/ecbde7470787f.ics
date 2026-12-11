@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ecbde7470787f@agendao-curitiba
-DTSTAMP:20261209T090000Z
-DTSTART;TZID=America/Sao_Paulo:20261209T183000
-DTEND;TZID=America/Sao_Paulo:20261209T203000
+DTSTAMP:20261211T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261211T183000
+DTEND;TZID=America/Sao_Paulo:20261211T203000
 SUMMARY:Cortejinho na XV
 LOCATION:Rua XV de Novembro\, Rua XV de Novembro\, 621\, Curitiba - PR
 DESCRIPTION:Desfile do Papai Noel pelo calçadão da Rua XV em veículo próprio\, acompanhado de palhaços\, atores e uma fanfara com sopros e batucada.\n\nhttps://agendaocuritiba.github.io/e/ecbde7470787f.html

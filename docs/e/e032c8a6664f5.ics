@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e032c8a6664f5@agendao-curitiba
+DTSTAMP:20261211T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270508T200000
+DTEND;TZID=America/Sao_Paulo:20270508T220000
+SUMMARY:Amado Batista - Especial Dia Das Mães
+LOCATION:Teatro Positivo\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e032c8a6664f5.html
+URL:https://agendaocuritiba.github.io/e/e032c8a6664f5.html
+END:VEVENT
+END:VCALENDAR

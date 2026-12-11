@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e6a66312645bf@agendao-curitiba
+DTSTAMP:20261211T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261219T170000
+DTEND;TZID=America/Sao_Paulo:20261219T190000
+SUMMARY:Distrito 1340 Apresenta: JINGLE HELLS
+LOCATION:Distrito 1340\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e6a66312645bf.html
+URL:https://agendaocuritiba.github.io/e/e6a66312645bf.html
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ef43205e83a8b@agendao-curitiba
+DTSTAMP:20261211T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270130T190000
+DTEND;TZID=America/Sao_Paulo:20270130T210000
+SUMMARY:Tranquilo Apresenta Yoùn - Curitiba (Pr)
+LOCATION:Czar\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/ef43205e83a8b.html
+URL:https://agendaocuritiba.github.io/e/ef43205e83a8b.html
+END:VEVENT
+END:VCALENDAR

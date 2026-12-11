@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e87e24b8e687d@agendao-curitiba
+DTSTAMP:20261211T090000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:O Quebra Nozes
+LOCATION:Ópera de Arame\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e87e24b8e687d.html
+URL:https://agendaocuritiba.github.io/e/e87e24b8e687d.html
+END:VEVENT
+END:VCALENDAR

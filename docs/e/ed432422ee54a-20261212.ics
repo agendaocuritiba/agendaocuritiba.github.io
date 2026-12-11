@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ed432422ee54a-2026-12-12@agendao-curitiba
+DTSTAMP:20261211T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261212T180000
+DTEND;TZID=America/Sao_Paulo:20261212T200000
+SUMMARY:2ª Edição Exposição de Artes Viver Não Tem Idade
+LOCATION:Teatro da Reitoria da UFPR\, Rua Doutor Faivre\, 1299\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/ed432422ee54a.html
+URL:https://agendaocuritiba.github.io/e/ed432422ee54a.html
+END:VEVENT
+END:VCALENDAR

@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ecd527b4ac955@agendao-curitiba
-DTSTAMP:20261209T090000Z
+DTSTAMP:20261211T090000Z
 DTSTART;TZID=America/Sao_Paulo:20261212T140000
 DTEND;TZID=America/Sao_Paulo:20261212T160000
-SUMMARY:Espetáculo MOB - Descendentes + High School Musical
-LOCATION:Teatro Positivo\, Curitiba - PR
+SUMMARY:Espetáculo Mob - Descendentes + High School Musical
+LOCATION:Teatro Positivo\, Pedro Viriato Parigot De Souza 5300 Curitiba Pr\, Curitiba - PR
 DESCRIPTION:https://agendaocuritiba.github.io/e/ecd527b4ac955.html
 URL:https://agendaocuritiba.github.io/e/ecd527b4ac955.html
 END:VEVENT

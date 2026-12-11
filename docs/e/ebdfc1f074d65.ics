@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ebdfc1f074d65@agendao-curitiba
+DTSTAMP:20261211T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261226T140000
+DTEND;TZID=America/Sao_Paulo:20261226T160000
+SUMMARY:Distrito 1340 Apresenta: The Last Dance
+LOCATION:Distrito 1340\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/ebdfc1f074d65.html
+URL:https://agendaocuritiba.github.io/e/ebdfc1f074d65.html
+END:VEVENT
+END:VCALENDAR
