@@ -17,13 +17,6 @@ on:
         description: "Branch que recebe os brutos"
         default: "coleta-bruta"
         required: true
-  # SÓ NA FASE DE TESTE: roda ao enviar commits para o branch migracao-coleta, sempre gravando em coleta-bruta-teste
-  # e se comportando como segunda tentativa. Remover este bloco ao integrar ao main.
-  push:
-    branches: [migracao-coleta]
-    paths:
-      - ".github/workflows/coleta.yml"
-      - "scripts/coleta/**"
 
 permissions:
   contents: write
@@ -39,10 +32,9 @@ jobs:
     env:
       NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
       RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
-      # Teste (push) nunca escreve no coleta-bruta real.
-      DESTINO: ${{ github.event_name == 'push' && 'coleta-bruta-teste' || github.event.inputs.branch_destino || 'coleta-bruta' }}
-      # 2 = segunda tentativa (agendamento das 5h30; no teste, todo push). Disparo manual e agendamento das 5h = 1.
-      TENTATIVA: ${{ (github.event.schedule == '30 8 * * *' || github.event_name == 'push') && '2' || '1' }}
+      DESTINO: ${{ github.event.inputs.branch_destino || 'coleta-bruta' }}
+      # 2 = segunda tentativa (agendamento das 5h30). Disparo manual e agendamento das 5h = 1.
+      TENTATIVA: ${{ github.event.schedule == '30 8 * * *' && '2' || '1' }}
     steps:
       - uses: actions/checkout@v4
 
