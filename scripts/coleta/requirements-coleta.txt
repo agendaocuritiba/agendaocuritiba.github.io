@@ -1,1 +1,1 @@
-playwright==0.0.0.teste-de-falha
+playwright==1.58.0
