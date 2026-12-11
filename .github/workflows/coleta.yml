@@ -1,11 +1,11 @@
 name: coleta
 
 # Coleta diária dos sites de eventos (antes feita no PC, às 21h, pelo Agendador do Windows).
-# Envia os brutos para o branch coleta-bruta; a rotina na nuvem processa às 22h (e às 10h30).
+# Envia os brutos para o branch coleta-bruta; a rotina na nuvem processa e publica às 6h.
 on:
   schedule:
-    # 20h30 em São Paulo (UTC-3), com folga antes da rotina das 22h; o Actions pode atrasar alguns minutos.
-    - cron: "30 23 * * *"
+    # 5h em São Paulo (UTC-3), com uma hora de folga antes da rotina das 6h; o Actions pode atrasar alguns minutos.
+    - cron: "0 8 * * *"
   workflow_dispatch:
     inputs:
       branch_destino:
