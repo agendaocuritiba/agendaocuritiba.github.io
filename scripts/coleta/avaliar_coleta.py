@@ -3,7 +3,8 @@
 Uso: python scripts/coleta/avaliar_coleta.py DIR_RAW
 
 Regras (as mesmas do aviso do coleta_local.ps1, mais uma trava de publicação):
-- "sites ruins" = sites com erro ou vazios, exceto o ic (Ingresso.com costuma vir vazio).
+- "sites ruins" = sites com erro ou vazios, exceto o ic (Ingresso.com costuma vir vazio) e o tm
+  (Ticketmaster bloqueia o IP do GitHub).
 - Não publica (sai com código 1) se o log não existe, se o Evento ON e o guia da Prefeitura vieram
   os dois vazios, ou se mais de MAX_RUINS sites ficaram ruins. Assim uma coleta bloqueada não
   sobrescreve o coleta-bruta bom da noite anterior.
@@ -12,7 +13,9 @@ Saídas: lista de sites ruins em $GITHUB_OUTPUT (ruins=...) e uma tabela em $GIT
 import json, os, sys
 
 MAX_RUINS = 4
-IGNORADOS = {"ic"}
+# ic: Ingresso.com costuma vir vazio. tm: Ticketmaster bloqueia o IP do GitHub (403); decisão de 11/12/2026:
+# aceitar a perda na nuvem (cerca de 7 eventos, 2,5%). Se um dia voltar a funcionar, tirar daqui.
+IGNORADOS = {"ic", "tm"}
 ESSENCIAIS = ("eventoon", "guia")
 
 
