@@ -1,0 +1,93 @@
+name: coleta
+
+# Coleta diária dos sites de eventos (antes feita no PC, às 21h, pelo Agendador do Windows).
+# Envia os brutos para o branch coleta-bruta; a rotina na nuvem processa às 22h (e às 10h30).
+on:
+  schedule:
+    # 20h30 em São Paulo (UTC-3), com folga antes da rotina das 22h; o Actions pode atrasar alguns minutos.
+    - cron: "30 23 * * *"
+  workflow_dispatch:
+    inputs:
+      branch_destino:
+        description: "Branch que recebe os brutos"
+        default: "coleta-bruta"
+        required: true
+  # SÓ NA FASE DE TESTE: roda ao enviar commits para o branch migracao-coleta, sempre gravando em coleta-bruta-teste.
+  # Remover este bloco ao integrar ao main.
+  push:
+    branches: [migracao-coleta]
+    paths:
+      - ".github/workflows/coleta.yml"
+      - "scripts/coleta/**"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: coleta
+  cancel-in-progress: false
+
+jobs:
+  coletar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+      # Teste (push) nunca escreve no coleta-bruta real.
+      DESTINO: ${{ github.event_name == 'push' && 'coleta-bruta-teste' || github.event.inputs.branch_destino || 'coleta-bruta' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: scripts/coleta/requirements-coleta.txt
+
+      - name: Instalar Playwright e Chromium
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq xvfb
+          python -m pip install -r scripts/coleta/requirements-coleta.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Coletar (Chromium com janela, em tela virtual)
+        run: |
+          mkdir -p work
+          xvfb-run -a --server-args="-screen 0 1366x900x24" \
+            python -X utf8 scripts/coleta/run_local.py work/raw
+
+      - name: Avaliar coleta
+        id: avaliar
+        run: python scripts/coleta/avaliar_coleta.py work/raw
+
+      - name: Publicar brutos
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bash scripts/coleta/publicar_bruta.sh work/raw "$DESTINO"
+
+      - name: Avisar sites com falha
+        if: ${{ success() && steps.avaliar.outputs.ruins != '' }}
+        env:
+          RUINS: ${{ steps.avaliar.outputs.ruins }}
+        run: |
+          bash scripts/coleta/avisar_ntfy.sh "Agendão: coleta com falhas" \
+            "Sites com falha ou vazios: $RUINS. Os dados foram enviados mesmo assim." \
+            default "$RUN_URL"
+
+      - name: Guardar log da coleta
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: coleta-log
+          path: work/raw/coleta_log.json
+          if-no-files-found: ignore
+          retention-days: 14
+
+      - name: Avisar falha
+        if: failure()
+        run: |
+          bash scripts/coleta/avisar_ntfy.sh "Agendão: coleta NÃO rodou" \
+            "A coleta no GitHub Actions falhou ou foi bloqueada. Toque para ver o motivo." \
+            high "$RUN_URL"
