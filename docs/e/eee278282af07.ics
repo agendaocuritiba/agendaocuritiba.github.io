@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eee278282af07@agendao-curitiba
+DTSTAMP:20261213T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270116T220000
+DTEND;TZID=America/Sao_Paulo:20270117T000000
+SUMMARY:Entendida: Epidemia Da Dança
+LOCATION:Alameda Doutor Muricy\, 949 - Centro\, Curitiba - PR\, 80020-040\, Brasil\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/eee278282af07.html
+URL:https://agendaocuritiba.github.io/e/eee278282af07.html
+END:VEVENT
+END:VCALENDAR
