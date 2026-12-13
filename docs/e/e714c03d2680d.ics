@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e714c03d2680d@agendao-curitiba
+DTSTAMP:20261212T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261231T220000
+DTEND;TZID=America/Sao_Paulo:20270101T000000
+SUMMARY:Virada No Vu 2027 Com 2h De Open Bar
+LOCATION:VU Bar\, Curitiba - PR
+DESCRIPTION:Réveillon no VU Bar com duas pistas\, uma de pop e pop rock e outra de funk\, e duas horas de open bar.\n\nhttps://agendaocuritiba.github.io/e/e714c03d2680d.html
+URL:https://agendaocuritiba.github.io/e/e714c03d2680d.html
+END:VEVENT
+END:VCALENDAR

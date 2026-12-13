@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e96493872923a@agendao-curitiba
+DTSTAMP:20261212T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261231T190000
+DTEND;TZID=America/Sao_Paulo:20261231T210000
+SUMMARY:Virada 2027 - Raveon | Soma Galeria
+LOCATION:Rua Mal Jose B Bormann\, 730 - Batel\, Curitiba - PR\, 80730-350\, Brasil\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e96493872923a.html
+URL:https://agendaocuritiba.github.io/e/e96493872923a.html
+END:VEVENT
+END:VCALENDAR

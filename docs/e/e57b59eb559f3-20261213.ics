@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e57b59eb559f3-2026-12-13@agendao-curitiba
+DTSTAMP:20261212T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261213T170000
+DTEND;TZID=America/Sao_Paulo:20261213T190000
+SUMMARY:Nem É Meme - 31º Festival Alunos Encena
+LOCATION:Teatro Barracão EnCena\, Curitiba - PR
+DESCRIPTION:Festival Alunos EnCena: “Nem é Meme”\, cenas cômicas sobre memes e cultura digital\, e “O Inspetor Geral”\, comédia baseada em Gogol.\n\nhttps://agendaocuritiba.github.io/e/e57b59eb559f3.html
+URL:https://agendaocuritiba.github.io/e/e57b59eb559f3.html
+END:VEVENT
+END:VCALENDAR

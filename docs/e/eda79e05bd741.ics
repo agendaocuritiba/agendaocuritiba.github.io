@@ -5,10 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:eda79e05bd741@agendao-curitiba
-DTSTAMP:20261211T090000Z
-DTSTART;TZID=America/Sao_Paulo:20261211T200000
-DTEND;TZID=America/Sao_Paulo:20261211T220000
-SUMMARY:A revolução dos Bichos
+DTSTAMP:20261212T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261214T200000
+DTEND;TZID=America/Sao_Paulo:20261214T220000
+SUMMARY:A revolução dos Bichos Sessão Extra
 LOCATION:Centro Estadual de Capacitação em Artes Guido Viaro\, Curitiba - PR
 DESCRIPTION:https://agendaocuritiba.github.io/e/eda79e05bd741.html
 URL:https://agendaocuritiba.github.io/e/eda79e05bd741.html
