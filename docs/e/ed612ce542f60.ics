@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ed612ce542f60@agendao-curitiba
+DTSTAMP:20261214T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270212T203000
+DTEND;TZID=America/Sao_Paulo:20270212T223000
+SUMMARY:O Neguinho da Beija-Flor - Musical
+LOCATION:Teatro Guaíra - Auditório Bento\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/ed612ce542f60.html
+URL:https://agendaocuritiba.github.io/e/ed612ce542f60.html
+END:VEVENT
+END:VCALENDAR
