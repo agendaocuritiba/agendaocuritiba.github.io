@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e07d6f9807be4@agendao-curitiba
+DTSTAMP:20261215T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270116T190000
+DTEND;TZID=America/Sao_Paulo:20270116T210000
+SUMMARY:Carmina Burana De Carl Orff
+LOCATION:Guairão\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e07d6f9807be4.html
+URL:https://agendaocuritiba.github.io/e/e07d6f9807be4.html
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e288b2a315072@agendao-curitiba
+DTSTAMP:20261215T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270121T190000
+DTEND;TZID=America/Sao_Paulo:20270121T210000
+SUMMARY:Os Garotin
+LOCATION:Guairão\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e288b2a315072.html
+URL:https://agendaocuritiba.github.io/e/e288b2a315072.html
+END:VEVENT
+END:VCALENDAR

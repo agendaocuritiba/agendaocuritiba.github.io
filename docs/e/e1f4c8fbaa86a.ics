@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e1f4c8fbaa86a@agendao-curitiba
-DTSTAMP:20261214T090000Z
-DTSTART;TZID=America/Sao_Paulo:20261214T201500
-DTEND;TZID=America/Sao_Paulo:20261214T221500
+DTSTAMP:20261215T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261215T201500
+DTEND;TZID=America/Sao_Paulo:20261215T221500
 SUMMARY:Natal Bradesco Palácio Avenida - Encantares
 LOCATION:Palácio Avenida – Rua XV de Novembro\, Avenida Luiz Xavier\, 11\, Curitiba - PR
 DESCRIPTION:Encantares\, 36ª edição do Natal do Palácio Avenida\, com música\, luzes e um coral de 90 crianças e adolescentes nas janelas.\n\nhttps://agendaocuritiba.github.io/e/e1f4c8fbaa86a.html

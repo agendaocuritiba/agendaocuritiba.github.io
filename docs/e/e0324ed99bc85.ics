@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e0324ed99bc85@agendao-curitiba
+DTSTAMP:20261215T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270116T230000
+DTEND;TZID=America/Sao_Paulo:20270117T010000
+SUMMARY:94A Showcase
+LOCATION:Club Vibe\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e0324ed99bc85.html
+URL:https://agendaocuritiba.github.io/e/e0324ed99bc85.html
+END:VEVENT
+END:VCALENDAR

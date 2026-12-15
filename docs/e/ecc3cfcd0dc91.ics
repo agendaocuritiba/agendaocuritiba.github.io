@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ecc3cfcd0dc91@agendao-curitiba
+DTSTAMP:20261215T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270129T230000
+DTEND;TZID=America/Sao_Paulo:20270130T010000
+SUMMARY:Pink Lemonade By Trivø
+LOCATION:Club Vibe\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/ecc3cfcd0dc91.html
+URL:https://agendaocuritiba.github.io/e/ecc3cfcd0dc91.html
+END:VEVENT
+END:VCALENDAR

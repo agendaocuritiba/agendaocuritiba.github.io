@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ebb3e3264c0a9@agendao-curitiba
+DTSTAMP:20261215T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270119T180000
+DTEND;TZID=America/Sao_Paulo:20270119T200000
+SUMMARY:Noite Do Choro
+LOCATION:Guairinha - Salvador de Ferrante\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/ebb3e3264c0a9.html
+URL:https://agendaocuritiba.github.io/e/ebb3e3264c0a9.html
+END:VEVENT
+END:VCALENDAR

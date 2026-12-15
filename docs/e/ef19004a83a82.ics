@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ef19004a83a82@agendao-curitiba
+DTSTAMP:20261215T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270115T180000
+DTEND;TZID=America/Sao_Paulo:20270115T200000
+SUMMARY:Vestígios De Um Circo: Entre Alhures E Antanho
+LOCATION:Guairinha - Salvador de Ferrante\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/ef19004a83a82.html
+URL:https://agendaocuritiba.github.io/e/ef19004a83a82.html
+END:VEVENT
+END:VCALENDAR

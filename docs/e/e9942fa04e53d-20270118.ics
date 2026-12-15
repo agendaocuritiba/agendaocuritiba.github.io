@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e9942fa04e53d-2027-01-18@agendao-curitiba
+DTSTAMP:20261215T090000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Curso de Verão: Danza Mais
+LOCATION:Escola Danza Mais\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e9942fa04e53d.html
+URL:https://agendaocuritiba.github.io/e/e9942fa04e53d.html
+END:VEVENT
+END:VCALENDAR

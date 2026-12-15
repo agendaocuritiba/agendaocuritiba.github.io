@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e52d81643bcc4-2027-01-24@agendao-curitiba
+DTSTAMP:20261215T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270124T170000
+DTEND;TZID=America/Sao_Paulo:20270124T190000
+SUMMARY:Encerramento Da Classe De Ópera Estúdio - Don Giovanni De Wolfgang Amadeus Mozart
+LOCATION:Guairinha - Salvador de Ferrante\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e52d81643bcc4.html
+URL:https://agendaocuritiba.github.io/e/e52d81643bcc4.html
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e62dfa41676ac@agendao-curitiba
+DTSTAMP:20261215T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270119T190000
+DTEND;TZID=America/Sao_Paulo:20270119T210000
+SUMMARY:Banda Lyra Curitibana Convida Sérgio Loroza
+LOCATION:Guairão\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e62dfa41676ac.html
+URL:https://agendaocuritiba.github.io/e/e62dfa41676ac.html
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e36863dfab6b7@agendao-curitiba
+DTSTAMP:20261215T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261218T200000
+DTEND;TZID=America/Sao_Paulo:20261218T220000
+SUMMARY:Giro Dos Artistas - 18/12
+LOCATION:Tangie Under Club\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e36863dfab6b7.html
+URL:https://agendaocuritiba.github.io/e/e36863dfab6b7.html
+END:VEVENT
+END:VCALENDAR

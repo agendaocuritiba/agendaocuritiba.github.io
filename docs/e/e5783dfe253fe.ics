@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e5783dfe253fe@agendao-curitiba
+DTSTAMP:20261215T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270114T190000
+DTEND;TZID=America/Sao_Paulo:20270114T210000
+SUMMARY:Tributo A Tom Jobim: 100 Anos Do Maestro Soberano – Oabc Convida Daniel Jobim E Kell Smith
+LOCATION:Guairão\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e5783dfe253fe.html
+URL:https://agendaocuritiba.github.io/e/e5783dfe253fe.html
+END:VEVENT
+END:VCALENDAR
