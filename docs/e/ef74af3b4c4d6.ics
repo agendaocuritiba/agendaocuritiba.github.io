@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ef74af3b4c4d6@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270113T200000
+DTEND;TZID=America/Sao_Paulo:20270113T220000
+SUMMARY:De Beethoven A Jobim: A Universalidade Da Música
+LOCATION:Teatro Guaíra - Auditório Bento Munhoz da Rocha Neto\, R. CONS. LAURINDO\, 175\, Curitiba - PR
+DESCRIPTION:Concerto de abertura da 44ª Oficina de Música\, com Orquestra de Câmara de Curitiba\, Vocal Brasileirão e Daniel Jobim\, regidos por Abel Rocha.\n\nhttps://agendaocuritiba.github.io/e/ef74af3b4c4d6.html
+URL:https://agendaocuritiba.github.io/e/ef74af3b4c4d6.html
+END:VEVENT
+END:VCALENDAR

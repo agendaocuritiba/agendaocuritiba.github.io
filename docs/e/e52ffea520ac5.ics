@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e52ffea520ac5@agendao-curitiba
-DTSTAMP:20261215T090000Z
-DTSTART;TZID=America/Sao_Paulo:20270118T180000
-DTEND;TZID=America/Sao_Paulo:20270118T200000
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270118T190000
+DTEND;TZID=America/Sao_Paulo:20270118T210000
 SUMMARY:Bastidores E Canções: Histórias Da Música Brasileira Com Nelson Motta
-LOCATION:Guairinha - Salvador de Ferrante\, Curitiba - PR
+LOCATION:Teatro Guaíra - Auditório Salvador de Ferrante\, R. XV DE NOVEMBRO\, 971\, Curitiba - PR
 DESCRIPTION:https://agendaocuritiba.github.io/e/e52ffea520ac5.html
 URL:https://agendaocuritiba.github.io/e/e52ffea520ac5.html
 END:VEVENT

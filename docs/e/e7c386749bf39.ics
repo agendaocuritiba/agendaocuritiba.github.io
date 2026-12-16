@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e7c386749bf39@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270116T200000
+DTEND;TZID=America/Sao_Paulo:20270116T220000
+SUMMARY:Palco dos 5 Sentidos ‒ Circuito OFF da 44ª Oficina de Música de Curitiba
+LOCATION:Palco dos 5 Sentidos\, Rua Barão do Rio Branco\, 438\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e7c386749bf39.html
+URL:https://agendaocuritiba.github.io/e/e7c386749bf39.html
+END:VEVENT
+END:VCALENDAR

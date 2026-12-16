@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e6ea6e74161b5@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270117T190000
+DTEND;TZID=America/Sao_Paulo:20270117T210000
+SUMMARY:Concerto Dos Professores De Música Antiga
+LOCATION:Auditório Capela Santa Maria\, R. CONS. LAURINDO\, 273\, Curitiba - PR
+DESCRIPTION:Concerto reunindo os professores de música antiga da 44ª Oficina de Música de Curitiba.\n\nhttps://agendaocuritiba.github.io/e/e6ea6e74161b5.html
+URL:https://agendaocuritiba.github.io/e/e6ea6e74161b5.html
+END:VEVENT
+END:VCALENDAR

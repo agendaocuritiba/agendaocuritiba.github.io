@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e04e828b6d103@agendao-curitiba
-DTSTAMP:20261215T090000Z
-DTSTART;TZID=America/Sao_Paulo:20270117T180000
-DTEND;TZID=America/Sao_Paulo:20270117T200000
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270117T190000
+DTEND;TZID=America/Sao_Paulo:20270117T210000
 SUMMARY:Espetáculo Já Que Sou Brasileiro – 10 Anos Em Cena
-LOCATION:Guairinha - Salvador de Ferrante\, Curitiba - PR
+LOCATION:Teatro Guaíra - Auditório Salvador de Ferrante\, R. XV DE NOVEMBRO\, 971\, Curitiba - PR
 DESCRIPTION:https://agendaocuritiba.github.io/e/e04e828b6d103.html
 URL:https://agendaocuritiba.github.io/e/e04e828b6d103.html
 END:VEVENT

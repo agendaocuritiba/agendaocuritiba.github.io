@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ea22f5d914d73-2027-01-15@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270115T190000
+DTEND;TZID=America/Sao_Paulo:20270115T210000
+SUMMARY:Música De Câmara Navona Ensemble – Vozes Da Hungria
+LOCATION:Auditório Capela Santa Maria\, R. CONS. LAURINDO\, 273\, Curitiba - PR
+DESCRIPTION:Programação de música de câmara da 44ª Oficina de Música na Capela Santa Maria\, com o Navona Ensemble em Vozes da Hungria.\n\nhttps://agendaocuritiba.github.io/e/ea22f5d914d73.html
+URL:https://agendaocuritiba.github.io/e/ea22f5d914d73.html
+END:VEVENT
+END:VCALENDAR

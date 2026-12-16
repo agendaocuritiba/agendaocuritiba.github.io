@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ebbfddea7c906-2027-01-14@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270114T152000
+DTEND;TZID=America/Sao_Paulo:20270114T172000
+SUMMARY:Rua da Música ‒ Circuito OFF da 44° Oficina de Música de Curitiba
+LOCATION:Rua da Música\, Rua João Gava\, 970\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/ebbfddea7c906.html
+URL:https://agendaocuritiba.github.io/e/ebbfddea7c906.html
+END:VEVENT
+END:VCALENDAR

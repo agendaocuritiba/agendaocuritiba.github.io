@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e51a767eb8e44@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270116T190000
+DTEND;TZID=America/Sao_Paulo:20270116T210000
+SUMMARY:Música Antiga - Concerto “As Nações - Trio Sonatas
+LOCATION:Capela da Glória\, Rodovia BR-116\, 565\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e51a767eb8e44.html
+URL:https://agendaocuritiba.github.io/e/e51a767eb8e44.html
+END:VEVENT
+END:VCALENDAR

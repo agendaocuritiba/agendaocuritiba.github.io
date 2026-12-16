@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e98b8331062e0@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261222T210000
+DTEND;TZID=America/Sao_Paulo:20261222T230000
+SUMMARY:Natalícia
+LOCATION:Sociedade Operária Beneficente 13 de Maio\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e98b8331062e0.html
+URL:https://agendaocuritiba.github.io/e/e98b8331062e0.html
+END:VEVENT
+END:VCALENDAR

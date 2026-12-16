@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e227af82cc9a0-2026-12-21@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261221T153000
+DTEND;TZID=America/Sao_Paulo:20261221T173000
+SUMMARY:Voo Cativo de Balão
+LOCATION:Velódromo Adir Luiz Romeo\, R. DR. JORGE MEYER FILHO\, 1210\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e227af82cc9a0.html
+URL:https://agendaocuritiba.github.io/e/e227af82cc9a0.html
+END:VEVENT
+END:VCALENDAR

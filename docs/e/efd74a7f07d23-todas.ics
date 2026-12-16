@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:efd74a7f07d23-todas@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+RRULE:FREQ=DAILY;COUNT=2
+SUMMARY:Sacolinha de Natal para Colorir | Vila Encantada Copa Open Mall
+LOCATION:Copa Open Mall\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/efd74a7f07d23.html
+URL:https://agendaocuritiba.github.io/e/efd74a7f07d23.html
+END:VEVENT
+END:VCALENDAR

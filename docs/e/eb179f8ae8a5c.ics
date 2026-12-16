@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eb179f8ae8a5c@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270115T200000
+DTEND;TZID=America/Sao_Paulo:20270115T220000
+SUMMARY:Bicicletaria Cultural ‒ Circuito OFF da 44° Oficina De Música de Curitiba
+LOCATION:Bicicletaria Cultural\, Rua Presidente Faria\, 226\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/eb179f8ae8a5c.html
+URL:https://agendaocuritiba.github.io/e/eb179f8ae8a5c.html
+END:VEVENT
+END:VCALENDAR

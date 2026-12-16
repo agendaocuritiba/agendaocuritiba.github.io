@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e906f7d3980cc@agendao-curitiba
-DTSTAMP:20261215T090000Z
-DTSTART;TZID=America/Sao_Paulo:20270124T180000
-DTEND;TZID=America/Sao_Paulo:20270124T200000
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270124T190000
+DTEND;TZID=America/Sao_Paulo:20270124T210000
 SUMMARY:Concerto de Encerramento da 44ª Oficina de Música de Curitiba Orquestra e Coro Sinfônico
-LOCATION:Guairão\, Curitiba - PR
+LOCATION:Teatro Guaíra - Auditório Bento Munhoz da Rocha Neto\, R. CONS. LAURINDO\, 175\, Curitiba - PR
 DESCRIPTION:https://agendaocuritiba.github.io/e/e906f7d3980cc.html
 URL:https://agendaocuritiba.github.io/e/e906f7d3980cc.html
 END:VEVENT

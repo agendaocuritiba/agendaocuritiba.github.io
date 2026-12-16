@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ee680f1789992@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270118T190000
+DTEND;TZID=America/Sao_Paulo:20270118T210000
+SUMMARY:Davi Sartori Revive Tenório Jr.
+LOCATION:Teatro do Paiol\, R. CEL. ZACARIAS\, 51\, Curitiba - PR
+DESCRIPTION:Show de Davi Sartori em homenagem ao pianista Tenório Jr.\, na programação da 44ª Oficina de Música.\n\nhttps://agendaocuritiba.github.io/e/ee680f1789992.html
+URL:https://agendaocuritiba.github.io/e/ee680f1789992.html
+END:VEVENT
+END:VCALENDAR

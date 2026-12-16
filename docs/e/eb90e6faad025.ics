@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:eb90e6faad025@agendao-curitiba
-DTSTAMP:20261215T090000Z
-DTSTART;TZID=America/Sao_Paulo:20270116T180000
-DTEND;TZID=America/Sao_Paulo:20270116T200000
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270116T190000
+DTEND;TZID=America/Sao_Paulo:20270116T210000
 SUMMARY:Do Carimbó Ao Chamamé – Edu Ribeiro & Ary Colares + Quarteto Poty
-LOCATION:Guairinha - Salvador de Ferrante\, Curitiba - PR
+LOCATION:Teatro Guaíra - Auditório Salvador de Ferrante\, R. XV DE NOVEMBRO\, 971\, Curitiba - PR
 DESCRIPTION:https://agendaocuritiba.github.io/e/eb90e6faad025.html
 URL:https://agendaocuritiba.github.io/e/eb90e6faad025.html
 END:VEVENT

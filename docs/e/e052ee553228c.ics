@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e052ee553228c@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270122T230000
+DTEND;TZID=America/Sao_Paulo:20270123T010000
+SUMMARY:Anderson Noise By Nhot Techno
+LOCATION:Club Vibe\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e052ee553228c.html
+URL:https://agendaocuritiba.github.io/e/e052ee553228c.html
+END:VEVENT
+END:VCALENDAR

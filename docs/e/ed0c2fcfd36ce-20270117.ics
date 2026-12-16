@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ed0c2fcfd36ce-2027-01-17@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270117T200000
+DTEND;TZID=America/Sao_Paulo:20270117T220000
+SUMMARY:Don Max - Circuito OFF da 44° Oficina de Música de Curitiba
+LOCATION:Restaurante Don Max\, Rua Petit Carneiro\, 394\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/ed0c2fcfd36ce.html
+URL:https://agendaocuritiba.github.io/e/ed0c2fcfd36ce.html
+END:VEVENT
+END:VCALENDAR

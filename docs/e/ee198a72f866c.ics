@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ee198a72f866c@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270123T170000
+DTEND;TZID=America/Sao_Paulo:20270123T190000
+SUMMARY:Encerramento Das Classes  De Cordas – Violinos\, Violas\, Violoncelos E Contrabaixos
+LOCATION:Auditório Regina Casillo\, Rua Lourenço Pinto\, 500\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/ee198a72f866c.html
+URL:https://agendaocuritiba.github.io/e/ee198a72f866c.html
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e1f0f45ae6e75@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270119T190000
+DTEND;TZID=America/Sao_Paulo:20270119T210000
+SUMMARY:Gabriel Schwartz – Folk-Bossa
+LOCATION:Teatro do Paiol\, R. CEL. ZACARIAS\, 51\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e1f0f45ae6e75.html
+URL:https://agendaocuritiba.github.io/e/e1f0f45ae6e75.html
+END:VEVENT
+END:VCALENDAR

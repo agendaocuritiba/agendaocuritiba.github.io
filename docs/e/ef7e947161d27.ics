@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ef7e947161d27@agendao-curitiba
-DTSTAMP:20261215T090000Z
-DTSTART;TZID=America/Sao_Paulo:20270120T180000
-DTEND;TZID=America/Sao_Paulo:20270120T200000
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270120T190000
+DTEND;TZID=America/Sao_Paulo:20270120T210000
 SUMMARY:Quem É De Sambar – Brasileirão Convida Marcos Sacramento
-LOCATION:Guairinha - Salvador de Ferrante\, Curitiba - PR
+LOCATION:Teatro Guaíra - Auditório Salvador de Ferrante\, R. XV DE NOVEMBRO\, 971\, Curitiba - PR
 DESCRIPTION:https://agendaocuritiba.github.io/e/ef7e947161d27.html
 URL:https://agendaocuritiba.github.io/e/ef7e947161d27.html
 END:VEVENT

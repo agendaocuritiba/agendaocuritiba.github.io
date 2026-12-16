@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ea8ae6032c598@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270123T163000
+DTEND;TZID=America/Sao_Paulo:20270123T183000
+SUMMARY:Encerramento da classe de composição
+LOCATION:Auditório Mário Schoemberger (EMBAP - UNESPAR)\, R. BR. DO RIO BRANCO\, 370\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/ea8ae6032c598.html
+URL:https://agendaocuritiba.github.io/e/ea8ae6032c598.html
+END:VEVENT
+END:VCALENDAR

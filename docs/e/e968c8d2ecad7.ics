@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e968c8d2ecad7@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270124T150000
+DTEND;TZID=America/Sao_Paulo:20270124T170000
+SUMMARY:Encerramento Da Classe De Regência De Coro Adulto
+LOCATION:Auditório Capela Santa Maria\, R. CONS. LAURINDO\, 273\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e968c8d2ecad7.html
+URL:https://agendaocuritiba.github.io/e/e968c8d2ecad7.html
+END:VEVENT
+END:VCALENDAR

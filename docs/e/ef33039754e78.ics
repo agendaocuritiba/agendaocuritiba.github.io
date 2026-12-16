@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ef33039754e78@agendao-curitiba
-DTSTAMP:20261215T090000Z
-DTSTART;TZID=America/Sao_Paulo:20270114T180000
-DTEND;TZID=America/Sao_Paulo:20270114T200000
-SUMMARY:Senhora Da Canção: Brejeiras Cantam Ivone Lara
-LOCATION:Guairinha - Salvador de Ferrante\, Curitiba - PR
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270114T190000
+DTEND;TZID=America/Sao_Paulo:20270114T210000
+SUMMARY:Senhora Da Canção: Brejeiras Cantam Ivone Lara – Participação Especial Áurea Martins
+LOCATION:Teatro Guaíra - Auditório Salvador de Ferrante\, R. XV DE NOVEMBRO\, 971\, Curitiba - PR
 DESCRIPTION:https://agendaocuritiba.github.io/e/ef33039754e78.html
 URL:https://agendaocuritiba.github.io/e/ef33039754e78.html
 END:VEVENT

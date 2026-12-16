@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eb8788ab52195@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270121T203000
+DTEND;TZID=America/Sao_Paulo:20270121T223000
+SUMMARY:OSC – ORQUESTRA SINFÔNICA DE CURITIBA:  Sinfonia Jobim – The Lords on Stage
+LOCATION:Teatro Positivo\, Rua Professor Pedro Viriato Parigot de Souza\, 5300\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/eb8788ab52195.html
+URL:https://agendaocuritiba.github.io/e/eb8788ab52195.html
+END:VEVENT
+END:VCALENDAR

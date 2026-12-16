@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ec2a22b3385fd@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270117T180000
+DTEND;TZID=America/Sao_Paulo:20270117T200000
+SUMMARY:Coletivo PIANOVERO: Ouvir Estrelas
+LOCATION:Auditório Regina Casillo\, Rua Lourenço Pinto\, 500\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/ec2a22b3385fd.html
+URL:https://agendaocuritiba.github.io/e/ec2a22b3385fd.html
+END:VEVENT
+END:VCALENDAR

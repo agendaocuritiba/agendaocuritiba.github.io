@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e2bd463b29a62@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270119T190000
+DTEND;TZID=America/Sao_Paulo:20270119T210000
+SUMMARY:Recital De Canto
+LOCATION:Auditório Regina Casillo\, Rua Lourenço Pinto\, 500\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e2bd463b29a62.html
+URL:https://agendaocuritiba.github.io/e/e2bd463b29a62.html
+END:VEVENT
+END:VCALENDAR

@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e90bde0fe73c4@agendao-curitiba
-DTSTAMP:20261215T090000Z
-DTSTART;TZID=America/Sao_Paulo:20270123T190000
-DTEND;TZID=America/Sao_Paulo:20270123T210000
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270123T200000
+DTEND;TZID=America/Sao_Paulo:20270123T220000
 SUMMARY:Concerto De Encerramento Mpb – Orquestras Da Oficina E Mariana Aydar
-LOCATION:Guairão\, Curitiba - PR
+LOCATION:Teatro Guaíra - Auditório Bento Munhoz da Rocha Neto\, R. CONS. LAURINDO\, 175\, Curitiba - PR
 DESCRIPTION:https://agendaocuritiba.github.io/e/e90bde0fe73c4.html
 URL:https://agendaocuritiba.github.io/e/e90bde0fe73c4.html
 END:VEVENT

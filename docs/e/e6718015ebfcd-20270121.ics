@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e6718015ebfcd-2027-01-21@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270121T190000
+DTEND;TZID=America/Sao_Paulo:20270121T210000
+SUMMARY:Música Antiga Recital De Cravo Jacques Ogg
+LOCATION:Capela da Glória\, Rodovia BR-116\, 565\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e6718015ebfcd.html
+URL:https://agendaocuritiba.github.io/e/e6718015ebfcd.html
+END:VEVENT
+END:VCALENDAR

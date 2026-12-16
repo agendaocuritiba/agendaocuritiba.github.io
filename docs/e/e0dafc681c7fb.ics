@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e0dafc681c7fb@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270117T150000
+DTEND;TZID=America/Sao_Paulo:20270117T170000
+SUMMARY:Show Grupo Velhos Amigos - Samba Da Velha Guarda Da Vila
+LOCATION:Centro Cultural Teatro da Vila\, R. DAVI XAVIER DA SILVA\, 451\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e0dafc681c7fb.html
+URL:https://agendaocuritiba.github.io/e/e0dafc681c7fb.html
+END:VEVENT
+END:VCALENDAR

@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ebb3e3264c0a9@agendao-curitiba
-DTSTAMP:20261215T090000Z
-DTSTART;TZID=America/Sao_Paulo:20270119T180000
-DTEND;TZID=America/Sao_Paulo:20270119T200000
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270119T190000
+DTEND;TZID=America/Sao_Paulo:20270119T210000
 SUMMARY:Noite Do Choro
-LOCATION:Guairinha - Salvador de Ferrante\, Curitiba - PR
+LOCATION:Teatro Guaíra - Auditório Salvador de Ferrante\, R. XV DE NOVEMBRO\, 971\, Curitiba - PR
 DESCRIPTION:https://agendaocuritiba.github.io/e/ebb3e3264c0a9.html
 URL:https://agendaocuritiba.github.io/e/ebb3e3264c0a9.html
 END:VEVENT

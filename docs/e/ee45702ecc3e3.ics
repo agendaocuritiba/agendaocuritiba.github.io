@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ee45702ecc3e3@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270124T160000
+DTEND;TZID=America/Sao_Paulo:20270124T180000
+SUMMARY:Beatles Para Crianças – Meu Primeiro Show De Rock
+LOCATION:Teatro da Reitoria da Ufpr\, R. XV DE NOVEMBRO\, 1299\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/ee45702ecc3e3.html
+URL:https://agendaocuritiba.github.io/e/ee45702ecc3e3.html
+END:VEVENT
+END:VCALENDAR
