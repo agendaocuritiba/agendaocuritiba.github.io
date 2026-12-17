@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e9c380b65bc05@agendao-curitiba
+DTSTAMP:20261217T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270117T120000
+DTEND;TZID=America/Sao_Paulo:20270117T140000
+SUMMARY:Música Antiga Capelle - Musica Poética Retórica E Afetos Na Música Germânica
+LOCATION:Igreja da Ordem Terceira de São Francisco das Chagas\, R. MATEUS LEME\, 1\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e9c380b65bc05.html
+URL:https://agendaocuritiba.github.io/e/e9c380b65bc05.html
+END:VEVENT
+END:VCALENDAR

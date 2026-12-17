@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e1fae5c5bb998@agendao-curitiba
+DTSTAMP:20261217T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270124T110000
+DTEND;TZID=America/Sao_Paulo:20270124T130000
+SUMMARY:Orquestra De Metais E Percussão Gênesis
+LOCATION:Memorial de Curitiba\, R. DR. CLAUDINO DOS SANTOS\, 79\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e1fae5c5bb998.html
+URL:https://agendaocuritiba.github.io/e/e1fae5c5bb998.html
+END:VEVENT
+END:VCALENDAR

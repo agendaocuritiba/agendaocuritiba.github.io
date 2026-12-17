@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e41df00212cd5@agendao-curitiba
+DTSTAMP:20261217T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270117T160000
+DTEND;TZID=America/Sao_Paulo:20270117T180000
+SUMMARY:Orquestra Sinfônica da 44ª Oficina de Música de Curitiba
+LOCATION:Museu Oscar Niemeyer\, R. MAL. HERMES\, 999\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e41df00212cd5.html
+URL:https://agendaocuritiba.github.io/e/e41df00212cd5.html
+END:VEVENT
+END:VCALENDAR

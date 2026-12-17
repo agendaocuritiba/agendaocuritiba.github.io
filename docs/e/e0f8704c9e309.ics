@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e0f8704c9e309@agendao-curitiba
+DTSTAMP:20261217T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270124T123000
+DTEND;TZID=America/Sao_Paulo:20270124T143000
+SUMMARY:Duo Curityba - Violino E Piano - Tangos De Todas As Partes
+LOCATION:Centro Cultural Solar da Glória\, AV. JOÃO GUALBERTO\, 531\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e0f8704c9e309.html
+URL:https://agendaocuritiba.github.io/e/e0f8704c9e309.html
+END:VEVENT
+END:VCALENDAR

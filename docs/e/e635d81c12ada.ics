@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e635d81c12ada@agendao-curitiba
+DTSTAMP:20261217T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270116T170000
+DTEND;TZID=America/Sao_Paulo:20270116T190000
+SUMMARY:Carminha Canta João Lopes
+LOCATION:Parque Natural Municipal Lago Azul\, R. COLOMBA MERLIN\, 831\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e635d81c12ada.html
+URL:https://agendaocuritiba.github.io/e/e635d81c12ada.html
+END:VEVENT
+END:VCALENDAR

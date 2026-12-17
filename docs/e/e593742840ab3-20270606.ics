@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e593742840ab3-2027-06-06@agendao-curitiba
+DTSTAMP:20261217T090000Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+SUMMARY:Show: Maria Clara e JP – Brincar e Imaginar
+LOCATION:Teatro Bom Jesus\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e593742840ab3.html
+URL:https://agendaocuritiba.github.io/e/e593742840ab3.html
+END:VEVENT
+END:VCALENDAR

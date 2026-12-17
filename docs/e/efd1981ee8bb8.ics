@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:efd1981ee8bb8@agendao-curitiba
+DTSTAMP:20261217T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270122T120000
+DTEND;TZID=America/Sao_Paulo:20270122T140000
+SUMMARY:O Baile - Rosa Armorial
+LOCATION:Calçadão da Rua XV - Palco das Flores\, Rua XV de Novembro\, 279\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/efd1981ee8bb8.html
+URL:https://agendaocuritiba.github.io/e/efd1981ee8bb8.html
+END:VEVENT
+END:VCALENDAR

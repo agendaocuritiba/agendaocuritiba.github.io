@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e92d71bc336c4@agendao-curitiba
+DTSTAMP:20261217T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270116T190000
+DTEND;TZID=America/Sao_Paulo:20270116T210000
+SUMMARY:Música Antiga - Recital De Órgão: Obras De Johann Sebastian Bach
+LOCATION:Paróquia Senhor Bom Jesus dos Perdões\, Praça Rui Barbosa\, 149\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e92d71bc336c4.html
+URL:https://agendaocuritiba.github.io/e/e92d71bc336c4.html
+END:VEVENT
+END:VCALENDAR

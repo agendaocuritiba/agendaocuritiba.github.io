@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e97445323891e@agendao-curitiba
+DTSTAMP:20261217T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270122T180000
+DTEND;TZID=America/Sao_Paulo:20270122T200000
+SUMMARY:Apresentação Dos Alunos Da Orquestra Armorial
+LOCATION:Calçadão da Rua XV - Palco das Flores\, Rua XV de Novembro\, 279\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e97445323891e.html
+URL:https://agendaocuritiba.github.io/e/e97445323891e.html
+END:VEVENT
+END:VCALENDAR

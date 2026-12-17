@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e5565b1a1258e@agendao-curitiba
+DTSTAMP:20261217T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270117T150000
+DTEND;TZID=America/Sao_Paulo:20270117T170000
+SUMMARY:Música Antiga Kammerstyl – Núcleo De Música De Câmara Barroca (Embap/Unespar)
+LOCATION:Oratório de Bach\, R. NICCOLO PAGANINI\, 282\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e5565b1a1258e.html
+URL:https://agendaocuritiba.github.io/e/e5565b1a1258e.html
+END:VEVENT
+END:VCALENDAR

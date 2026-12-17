@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ee523ebd54cd4@agendao-curitiba
+DTSTAMP:20261217T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270108T220000
+DTEND;TZID=America/Sao_Paulo:20270109T000000
+SUMMARY:Grand Opening: Petroski
+LOCATION:+55 Bar\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/ee523ebd54cd4.html
+URL:https://agendaocuritiba.github.io/e/ee523ebd54cd4.html
+END:VEVENT
+END:VCALENDAR

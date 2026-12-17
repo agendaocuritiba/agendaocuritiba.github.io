@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e53ae88e76455@agendao-curitiba
+DTSTAMP:20261217T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270120T123000
+DTEND;TZID=America/Sao_Paulo:20270120T143000
+SUMMARY:Música Antiga - All'Armi\, Pensieri
+LOCATION:Centro Cultural Solar da Glória\, AV. JOÃO GUALBERTO\, 531\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e53ae88e76455.html
+URL:https://agendaocuritiba.github.io/e/e53ae88e76455.html
+END:VEVENT
+END:VCALENDAR

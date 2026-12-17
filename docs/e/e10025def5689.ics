@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e10025def5689@agendao-curitiba
+DTSTAMP:20261217T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270123T150000
+DTEND;TZID=America/Sao_Paulo:20270123T170000
+SUMMARY:Concerto De Encerramento Da Classe De Violão
+LOCATION:Oratório de Bach\, R. NICCOLO PAGANINI\, 282\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e10025def5689.html
+URL:https://agendaocuritiba.github.io/e/e10025def5689.html
+END:VEVENT
+END:VCALENDAR

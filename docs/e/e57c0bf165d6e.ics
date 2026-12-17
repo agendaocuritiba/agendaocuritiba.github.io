@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e57c0bf165d6e@agendao-curitiba
+DTSTAMP:20261217T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270123T130000
+DTEND;TZID=America/Sao_Paulo:20270123T150000
+SUMMARY:Apresentação Dos Alunos De Mpb
+LOCATION:Calçadão da Rua XV - Palco das Flores\, Rua XV de Novembro\, 279\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e57c0bf165d6e.html
+URL:https://agendaocuritiba.github.io/e/e57c0bf165d6e.html
+END:VEVENT
+END:VCALENDAR

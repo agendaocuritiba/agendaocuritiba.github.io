@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e691d7abe8ba6@agendao-curitiba
+DTSTAMP:20261217T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270120T190000
+DTEND;TZID=America/Sao_Paulo:20270120T210000
+SUMMARY:Música Antiga - Recital De Cravo Em Homenagem A Roberto De Regina
+LOCATION:Centro Cultural Solar da Glória\, AV. JOÃO GUALBERTO\, 531\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e691d7abe8ba6.html
+URL:https://agendaocuritiba.github.io/e/e691d7abe8ba6.html
+END:VEVENT
+END:VCALENDAR

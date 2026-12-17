@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e0e6ff0925a57@agendao-curitiba
+DTSTAMP:20261217T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270124T120000
+DTEND;TZID=America/Sao_Paulo:20270124T140000
+SUMMARY:Viola E Cantoria – Rock Rural – Orquestra Viola E Cantoria
+LOCATION:Calçadão da Rua XV - Palco das Flores\, Rua XV de Novembro\, 279\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e0e6ff0925a57.html
+URL:https://agendaocuritiba.github.io/e/e0e6ff0925a57.html
+END:VEVENT
+END:VCALENDAR

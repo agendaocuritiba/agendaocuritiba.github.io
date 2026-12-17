@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e0bfa40ade617@agendao-curitiba
+DTSTAMP:20261217T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270122T210000
+DTEND;TZID=America/Sao_Paulo:20270122T230000
+SUMMARY:Nil Agra em "40 anos\, zero paciência"
+LOCATION:D House\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e0bfa40ade617.html
+URL:https://agendaocuritiba.github.io/e/e0bfa40ade617.html
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e4784051f80de@agendao-curitiba
+DTSTAMP:20261217T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270124T120000
+DTEND;TZID=America/Sao_Paulo:20270124T140000
+SUMMARY:Música Antiga Ilex Ensemble - O Barroco Instrumental Português
+LOCATION:Igreja da Ordem Terceira de São Francisco das Chagas\, R. MATEUS LEME\, 1\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e4784051f80de.html
+URL:https://agendaocuritiba.github.io/e/e4784051f80de.html
+END:VEVENT
+END:VCALENDAR

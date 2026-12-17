@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e98472030dfa0@agendao-curitiba
+DTSTAMP:20261217T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270116T150000
+DTEND;TZID=America/Sao_Paulo:20270116T170000
+SUMMARY:MÚSICA ANTIGA - Júlia Abdalla & Ensemble
+LOCATION:Oratório de Bach\, R. NICCOLO PAGANINI\, 282\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e98472030dfa0.html
+URL:https://agendaocuritiba.github.io/e/e98472030dfa0.html
+END:VEVENT
+END:VCALENDAR

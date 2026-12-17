@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e1c60aa7a76f7@agendao-curitiba
+DTSTAMP:20261217T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270411T140000
+DTEND;TZID=America/Sao_Paulo:20270411T160000
+SUMMARY:Kadabra - Show De Mágica
+LOCATION:Teatro Bom Jesus\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e1c60aa7a76f7.html
+URL:https://agendaocuritiba.github.io/e/e1c60aa7a76f7.html
+END:VEVENT
+END:VCALENDAR

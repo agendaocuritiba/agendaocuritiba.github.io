@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e11ec92e2a243@agendao-curitiba
+DTSTAMP:20261217T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270124T140000
+DTEND;TZID=America/Sao_Paulo:20270124T160000
+SUMMARY:Mandala Folk
+LOCATION:Calçadão da Rua XV - Palco das Flores\, Rua XV de Novembro\, 279\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e11ec92e2a243.html
+URL:https://agendaocuritiba.github.io/e/e11ec92e2a243.html
+END:VEVENT
+END:VCALENDAR

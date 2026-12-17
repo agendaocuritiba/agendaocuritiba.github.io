@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e959b3738ca74@agendao-curitiba
+DTSTAMP:20261217T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270116T150000
+DTEND;TZID=America/Sao_Paulo:20270116T170000
+SUMMARY:Tupi Pererê Conta E Canta
+LOCATION:Parque Natural Municipal Lago Azul\, R. COLOMBA MERLIN\, 831\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e959b3738ca74.html
+URL:https://agendaocuritiba.github.io/e/e959b3738ca74.html
+END:VEVENT
+END:VCALENDAR

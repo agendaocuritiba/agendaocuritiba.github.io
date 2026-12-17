@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e2d9daa92830d@agendao-curitiba
+DTSTAMP:20261217T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270117T170000
+DTEND;TZID=America/Sao_Paulo:20270117T190000
+SUMMARY:Show Do Grupo Jumpjazz
+LOCATION:Parque Municipal Tanguá\, R. OSWALDO MACIEL\, 97\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e2d9daa92830d.html
+URL:https://agendaocuritiba.github.io/e/e2d9daa92830d.html
+END:VEVENT
+END:VCALENDAR

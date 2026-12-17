@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eda7dd8f01758@agendao-curitiba
+DTSTAMP:20261217T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270118T180000
+DTEND;TZID=America/Sao_Paulo:20270118T200000
+SUMMARY:Trilhas De Cinema Com A Big Belas Band
+LOCATION:Terminal Santa Cândida\, AV. PARANÁ\, 4818\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/eda7dd8f01758.html
+URL:https://agendaocuritiba.github.io/e/eda7dd8f01758.html
+END:VEVENT
+END:VCALENDAR

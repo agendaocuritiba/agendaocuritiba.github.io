@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e66bbd2335171@agendao-curitiba
+DTSTAMP:20261217T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270117T150000
+DTEND;TZID=America/Sao_Paulo:20270117T170000
+SUMMARY:Forró De Maravilha - Tem Mulher No Forró
+LOCATION:Parque Municipal Tanguá\, R. OSWALDO MACIEL\, 97\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e66bbd2335171.html
+URL:https://agendaocuritiba.github.io/e/e66bbd2335171.html
+END:VEVENT
+END:VCALENDAR

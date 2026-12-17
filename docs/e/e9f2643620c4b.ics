@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e9f2643620c4b@agendao-curitiba
+DTSTAMP:20261217T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270117T113000
+DTEND;TZID=America/Sao_Paulo:20270117T133000
+SUMMARY:Apresentação dos alunos participantes das práticas de Música Popular Brasileira
+LOCATION:Conservatório de Música Popular Brasileira de Curitiba\, R. MATEUS LEME\, 66\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e9f2643620c4b.html
+URL:https://agendaocuritiba.github.io/e/e9f2643620c4b.html
+END:VEVENT
+END:VCALENDAR

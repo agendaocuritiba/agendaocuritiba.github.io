@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ef20bab5aef58@agendao-curitiba
+DTSTAMP:20261217T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270109T220000
+DTEND;TZID=America/Sao_Paulo:20270110T000000
+SUMMARY:Afrodisíaco
+LOCATION:+55 Bar\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/ef20bab5aef58.html
+URL:https://agendaocuritiba.github.io/e/ef20bab5aef58.html
+END:VEVENT
+END:VCALENDAR

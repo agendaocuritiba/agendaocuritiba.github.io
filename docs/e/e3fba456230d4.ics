@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e3fba456230d4@agendao-curitiba
+DTSTAMP:20261217T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270120T183000
+DTEND;TZID=America/Sao_Paulo:20270120T203000
+SUMMARY:Garibaldis E Sacis 28 Anos
+LOCATION:Calçadão do Teatro Guaíra\, Rua XV de Novembro\, 971\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e3fba456230d4.html
+URL:https://agendaocuritiba.github.io/e/e3fba456230d4.html
+END:VEVENT
+END:VCALENDAR

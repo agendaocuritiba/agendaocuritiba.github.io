@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e0b776880aec0@agendao-curitiba
+DTSTAMP:20261217T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270123T183000
+DTEND;TZID=America/Sao_Paulo:20270123T203000
+SUMMARY:Show Da Rosa – Escola De Samba Rosa Do Povo
+LOCATION:Calçadão do Teatro Guaíra\, Rua XV de Novembro\, 971\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e0b776880aec0.html
+URL:https://agendaocuritiba.github.io/e/e0b776880aec0.html
+END:VEVENT
+END:VCALENDAR

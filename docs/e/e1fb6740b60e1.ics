@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e1fb6740b60e1@agendao-curitiba
-DTSTAMP:20261216T090000Z
-DTSTART;TZID=America/Sao_Paulo:20261216T193000
-DTEND;TZID=America/Sao_Paulo:20261216T213000
+DTSTAMP:20261217T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261217T193000
+DTEND;TZID=America/Sao_Paulo:20261217T213000
 SUMMARY:Concerto no Memorial Paranista
 LOCATION:Memorial Paranista\, Rua Mateus Leme\, 4700\, Curitiba - PR
 DESCRIPTION:Concerto de Natal no Memorial Paranista com o coral Ottava Bassa\, de mais de 60 vozes\, e orquestra ao vivo em clássicos como Noite Feliz e Hallelujah.\n\nhttps://agendaocuritiba.github.io/e/e1fb6740b60e1.html

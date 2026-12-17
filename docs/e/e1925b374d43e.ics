@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e1925b374d43e@agendao-curitiba
+DTSTAMP:20261217T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270122T220000
+DTEND;TZID=America/Sao_Paulo:20270123T000000
+SUMMARY:Suco De Verão: DJ Matt D
+LOCATION:+55 Bar\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e1925b374d43e.html
+URL:https://agendaocuritiba.github.io/e/e1925b374d43e.html
+END:VEVENT
+END:VCALENDAR

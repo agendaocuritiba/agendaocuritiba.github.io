@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e18152601f4bf@agendao-curitiba
+DTSTAMP:20261217T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270120T180000
+DTEND;TZID=America/Sao_Paulo:20270120T200000
+SUMMARY:Bananeira Brass Band
+LOCATION:Terminal Boqueirão\, AV. MAL. FLORIANO PEIXOTO\, 10350\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e18152601f4bf.html
+URL:https://agendaocuritiba.github.io/e/e18152601f4bf.html
+END:VEVENT
+END:VCALENDAR

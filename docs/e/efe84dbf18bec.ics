@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:efe84dbf18bec@agendao-curitiba
+DTSTAMP:20261217T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270124T130000
+DTEND;TZID=America/Sao_Paulo:20270124T150000
+SUMMARY:Rádio Caixinha De Condão - Caroline Casagrande – Luana Godin
+LOCATION:Calçadão da Rua XV - Palco das Flores\, Rua XV de Novembro\, 279\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/efe84dbf18bec.html
+URL:https://agendaocuritiba.github.io/e/efe84dbf18bec.html
+END:VEVENT
+END:VCALENDAR

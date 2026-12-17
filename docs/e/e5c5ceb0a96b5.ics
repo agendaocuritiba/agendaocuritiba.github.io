@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e5c5ceb0a96b5@agendao-curitiba
+DTSTAMP:20261217T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270130T180000
+DTEND;TZID=America/Sao_Paulo:20270130T200000
+SUMMARY:PERLA FLAMENCA TABLAO - Segunda Sessão 30-01-2027\, 20h
+LOCATION:Perla Flamenca Arte em Movimento\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e5c5ceb0a96b5.html
+URL:https://agendaocuritiba.github.io/e/e5c5ceb0a96b5.html
+END:VEVENT
+END:VCALENDAR
