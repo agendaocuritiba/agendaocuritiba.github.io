@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e7418da9d77a4-2026-12-19@agendao-curitiba
+DTSTAMP:20261218T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261219T200000
+DTEND;TZID=America/Sao_Paulo:20261219T220000
+SUMMARY:Conto de Natal
+LOCATION:PAINEL DIGITAL\, Rua Marechal Deodoro\, 500\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e7418da9d77a4.html
+URL:https://agendaocuritiba.github.io/e/e7418da9d77a4.html
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ec0df3017d91a@agendao-curitiba
+DTSTAMP:20261218T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270115T143000
+DTEND;TZID=America/Sao_Paulo:20270115T163000
+SUMMARY:Oficina de plantio de flores - Crianças a partir de 8 anos
+LOCATION:Horto Municipal Guabirotuba\, AV. SEN. SALGADO FILHO\, 1050\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/ec0df3017d91a.html
+URL:https://agendaocuritiba.github.io/e/ec0df3017d91a.html
+END:VEVENT
+END:VCALENDAR

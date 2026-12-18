@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e3610af4789f9@agendao-curitiba
+DTSTAMP:20261218T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270116T120000
+DTEND;TZID=America/Sao_Paulo:20270116T140000
+SUMMARY:Camerata Utfpr Apresenta: Vivaldi Ao Ar Livre
+LOCATION:Jardim Botânico Municipal Francisca Maria Garfunkel Rischibieter\, R. ENG. OSTOJA ROGUSKI\, 350\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e3610af4789f9.html
+URL:https://agendaocuritiba.github.io/e/e3610af4789f9.html
+END:VEVENT
+END:VCALENDAR

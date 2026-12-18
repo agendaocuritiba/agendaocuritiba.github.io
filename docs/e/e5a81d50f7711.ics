@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e5a81d50f7711@agendao-curitiba
+DTSTAMP:20261218T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270120T143000
+DTEND;TZID=America/Sao_Paulo:20270120T163000
+SUMMARY:Vivencia: Brincadeiras para criar cardume - Crianças de 3 a 8 anos
+LOCATION:Estúdio Casa Hoffmann\, R. DR. CLAUDINO DOS SANTOS\, 58\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e5a81d50f7711.html
+URL:https://agendaocuritiba.github.io/e/e5a81d50f7711.html
+END:VEVENT
+END:VCALENDAR

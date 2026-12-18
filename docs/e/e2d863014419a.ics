@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e2d863014419a@agendao-curitiba
+DTSTAMP:20261218T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270118T143000
+DTEND;TZID=America/Sao_Paulo:20270118T163000
+SUMMARY:Biodiversão Com O Mago Jardineiro
+LOCATION:Gibiteca de Curitiba\, R. SÃO FRANCISCO\, 326\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e2d863014419a.html
+URL:https://agendaocuritiba.github.io/e/e2d863014419a.html
+END:VEVENT
+END:VCALENDAR

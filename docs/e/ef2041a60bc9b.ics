@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ef2041a60bc9b@agendao-curitiba
+DTSTAMP:20261218T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270415T193000
+DTEND;TZID=America/Sao_Paulo:20270415T213000
+SUMMARY:Surto Coletivo - Temporada 2027
+LOCATION:Teatro Bom Jesus\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/ef2041a60bc9b.html
+URL:https://agendaocuritiba.github.io/e/ef2041a60bc9b.html
+END:VEVENT
+END:VCALENDAR

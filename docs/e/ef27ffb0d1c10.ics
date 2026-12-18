@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ef27ffb0d1c10@agendao-curitiba
+DTSTAMP:20261218T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270117T133000
+DTEND;TZID=America/Sao_Paulo:20270117T153000
+SUMMARY:Bicicletando
+LOCATION:Praça de Bolso do Ciclista\, Rodovia BR-116\, 226\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/ef27ffb0d1c10.html
+URL:https://agendaocuritiba.github.io/e/ef27ffb0d1c10.html
+END:VEVENT
+END:VCALENDAR

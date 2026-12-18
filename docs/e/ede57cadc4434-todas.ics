@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ede57cadc4434-todas@agendao-curitiba
+DTSTAMP:20261218T090000Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+RRULE:FREQ=DAILY;COUNT=21
+SUMMARY:Candlelight: Disney Canções de Amor
+LOCATION:Teatro da FEP\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/ede57cadc4434.html
+URL:https://agendaocuritiba.github.io/e/ede57cadc4434.html
+END:VEVENT
+END:VCALENDAR

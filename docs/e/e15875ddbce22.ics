@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e15875ddbce22@agendao-curitiba
+DTSTAMP:20261218T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270122T143000
+DTEND;TZID=America/Sao_Paulo:20270122T163000
+SUMMARY:Oficina de Compostagem com Flávia de Sá Soto Maior
+LOCATION:Gibiteca de Curitiba\, R. SÃO FRANCISCO\, 326\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e15875ddbce22.html
+URL:https://agendaocuritiba.github.io/e/e15875ddbce22.html
+END:VEVENT
+END:VCALENDAR

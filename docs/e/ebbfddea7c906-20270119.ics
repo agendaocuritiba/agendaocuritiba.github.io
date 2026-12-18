@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ebbfddea7c906-2027-01-19@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270119T152000
+DTEND;TZID=America/Sao_Paulo:20270119T172000
+SUMMARY:Vale da Música ‒ Circuito OFF da 44° Oficina de Música de Curitiba
+LOCATION:Vale da Música\, Rua João Gava\, 920\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/ebbfddea7c906.html
+URL:https://agendaocuritiba.github.io/e/ebbfddea7c906.html
+END:VEVENT
+END:VCALENDAR

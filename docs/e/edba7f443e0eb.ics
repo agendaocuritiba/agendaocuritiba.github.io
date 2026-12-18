@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:edba7f443e0eb@agendao-curitiba
+DTSTAMP:20261218T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270121T143000
+DTEND;TZID=America/Sao_Paulo:20270121T163000
+SUMMARY:Conhecendo as abelhas sem ferrão com Raoni Duarte
+LOCATION:Fazenda Urbana Cajuru\, AV. PREF. MAURÍCIO FRUET\, 1880\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/edba7f443e0eb.html
+URL:https://agendaocuritiba.github.io/e/edba7f443e0eb.html
+END:VEVENT
+END:VCALENDAR

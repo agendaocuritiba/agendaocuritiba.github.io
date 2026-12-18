@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e0254ee609cec-todas@agendao-curitiba
+DTSTAMP:20261218T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270114T190000
+DTEND;TZID=America/Sao_Paulo:20270114T210000
+RRULE:FREQ=WEEKLY;BYDAY=MO,WE,TH,FR,SA,SU;COUNT=10
+SUMMARY:Koyaanisqatsi - Mostra Philip Glass – 90 Anos: “O Som Que Hipnotiza O Cinema”
+LOCATION:Centro Cultural Cinemateca de Curitiba\, R. PRES. CARLOS CAVALCANTI\, 1174\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e0254ee609cec.html
+URL:https://agendaocuritiba.github.io/e/e0254ee609cec.html
+END:VEVENT
+END:VCALENDAR

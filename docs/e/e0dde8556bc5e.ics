@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e0dde8556bc5e@agendao-curitiba
+DTSTAMP:20261218T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270116T120000
+DTEND;TZID=America/Sao_Paulo:20270116T140000
+SUMMARY:Aula de equilíbrio sobre bicicleta - Com Fernando Rosenbaum
+LOCATION:Bicicletaria Cultural\, Rua Presidente Faria\, 226\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e0dde8556bc5e.html
+URL:https://agendaocuritiba.github.io/e/e0dde8556bc5e.html
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e899c8b724329@agendao-curitiba
+DTSTAMP:20261218T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270117T150000
+DTEND;TZID=America/Sao_Paulo:20270117T170000
+SUMMARY:Soma Galeria  ‒ Circuito OFF da 44° Oficina De Música de Curitiba
+LOCATION:Soma Galeria\, Rua Marechal José Bernardino Bormann\, 730\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e899c8b724329.html
+URL:https://agendaocuritiba.github.io/e/e899c8b724329.html
+END:VEVENT
+END:VCALENDAR
