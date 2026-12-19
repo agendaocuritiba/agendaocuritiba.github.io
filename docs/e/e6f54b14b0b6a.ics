@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e6f54b14b0b6a@agendao-curitiba
+DTSTAMP:20261219T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270323T210000
+DTEND;TZID=America/Sao_Paulo:20270323T230000
+SUMMARY:Seu Pereira
+LOCATION:Local a definir\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e6f54b14b0b6a.html
+URL:https://agendaocuritiba.github.io/e/e6f54b14b0b6a.html
+END:VEVENT
+END:VCALENDAR

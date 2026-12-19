@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ee6305d5f5421-todas@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270114T200000
+DTEND;TZID=America/Sao_Paulo:20270114T220000
+RRULE:FREQ=WEEKLY;BYDAY=TU,TH;COUNT=3
+SUMMARY:Quintal do Monge ‒ Circuito OFF da 44° Oficina De Música de Curitiba
+LOCATION:Quintal do Monge\, Rua Doutor Claudino dos Santos\, 24\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/ee6305d5f5421.html
+URL:https://agendaocuritiba.github.io/e/ee6305d5f5421.html
+END:VEVENT
+END:VCALENDAR

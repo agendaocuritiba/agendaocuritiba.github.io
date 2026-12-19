@@ -4,11 +4,370 @@ PRODID:-//Agendao Curitiba//PT
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:e56d3c5774ee6-todas@agendao-curitiba
+UID:e56d3c5774ee6-2027-01-14@agendao-curitiba
 DTSTAMP:20261216T090000Z
 DTSTART;TZID=America/Sao_Paulo:20270114T200000
 DTEND;TZID=America/Sao_Paulo:20270114T220000
-RRULE:FREQ=WEEKLY;BYDAY=TH,SA;COUNT=2
+SUMMARY:Purple Cat ‒ Circuito OFF da 44° Oficina De Música de Curitiba
+LOCATION:Purple Cat listening bar & records\, Alameda Doutor Carlos de Carvalho\, 691\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+URL:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e56d3c5774ee6-2027-01-16@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270116T200000
+DTEND;TZID=America/Sao_Paulo:20270116T220000
+SUMMARY:Purple Cat ‒ Circuito OFF da 44° Oficina De Música de Curitiba
+LOCATION:Purple Cat listening bar & records\, Alameda Doutor Carlos de Carvalho\, 691\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+URL:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e56d3c5774ee6-2027-01-21@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270121T200000
+DTEND;TZID=America/Sao_Paulo:20270121T220000
+SUMMARY:Purple Cat ‒ Circuito OFF da 44° Oficina De Música de Curitiba
+LOCATION:Purple Cat listening bar & records\, Alameda Doutor Carlos de Carvalho\, 691\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+URL:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e56d3c5774ee6-2027-01-22@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270122T200000
+DTEND;TZID=America/Sao_Paulo:20270122T220000
+SUMMARY:Purple Cat ‒ Circuito OFF da 44° Oficina De Música de Curitiba
+LOCATION:Purple Cat listening bar & records\, Alameda Doutor Carlos de Carvalho\, 691\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+URL:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e56d3c5774ee6-2027-01-23@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270123T200000
+DTEND;TZID=America/Sao_Paulo:20270123T220000
+SUMMARY:Purple Cat ‒ Circuito OFF da 44° Oficina De Música de Curitiba
+LOCATION:Purple Cat listening bar & records\, Alameda Doutor Carlos de Carvalho\, 691\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+URL:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e56d3c5774ee6-2027-01-24@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270124T200000
+DTEND;TZID=America/Sao_Paulo:20270124T220000
+SUMMARY:Purple Cat ‒ Circuito OFF da 44° Oficina De Música de Curitiba
+LOCATION:Purple Cat listening bar & records\, Alameda Doutor Carlos de Carvalho\, 691\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+URL:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e56d3c5774ee6-2027-01-25@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270125T200000
+DTEND;TZID=America/Sao_Paulo:20270125T220000
+SUMMARY:Purple Cat ‒ Circuito OFF da 44° Oficina De Música de Curitiba
+LOCATION:Purple Cat listening bar & records\, Alameda Doutor Carlos de Carvalho\, 691\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+URL:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e56d3c5774ee6-2027-01-26@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270126T200000
+DTEND;TZID=America/Sao_Paulo:20270126T220000
+SUMMARY:Purple Cat ‒ Circuito OFF da 44° Oficina De Música de Curitiba
+LOCATION:Purple Cat listening bar & records\, Alameda Doutor Carlos de Carvalho\, 691\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+URL:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e56d3c5774ee6-2027-01-27@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270127T200000
+DTEND;TZID=America/Sao_Paulo:20270127T220000
+SUMMARY:Purple Cat ‒ Circuito OFF da 44° Oficina De Música de Curitiba
+LOCATION:Purple Cat listening bar & records\, Alameda Doutor Carlos de Carvalho\, 691\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+URL:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e56d3c5774ee6-2027-01-28@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270128T200000
+DTEND;TZID=America/Sao_Paulo:20270128T220000
+SUMMARY:Purple Cat ‒ Circuito OFF da 44° Oficina De Música de Curitiba
+LOCATION:Purple Cat listening bar & records\, Alameda Doutor Carlos de Carvalho\, 691\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+URL:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e56d3c5774ee6-2027-01-29@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270129T200000
+DTEND;TZID=America/Sao_Paulo:20270129T220000
+SUMMARY:Purple Cat ‒ Circuito OFF da 44° Oficina De Música de Curitiba
+LOCATION:Purple Cat listening bar & records\, Alameda Doutor Carlos de Carvalho\, 691\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+URL:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e56d3c5774ee6-2027-01-30@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270130T200000
+DTEND;TZID=America/Sao_Paulo:20270130T220000
+SUMMARY:Purple Cat ‒ Circuito OFF da 44° Oficina De Música de Curitiba
+LOCATION:Purple Cat listening bar & records\, Alameda Doutor Carlos de Carvalho\, 691\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+URL:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e56d3c5774ee6-2027-01-31@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270131T200000
+DTEND;TZID=America/Sao_Paulo:20270131T220000
+SUMMARY:Purple Cat ‒ Circuito OFF da 44° Oficina De Música de Curitiba
+LOCATION:Purple Cat listening bar & records\, Alameda Doutor Carlos de Carvalho\, 691\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+URL:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e56d3c5774ee6-2027-02-01@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270201T200000
+DTEND;TZID=America/Sao_Paulo:20270201T220000
+SUMMARY:Purple Cat ‒ Circuito OFF da 44° Oficina De Música de Curitiba
+LOCATION:Purple Cat listening bar & records\, Alameda Doutor Carlos de Carvalho\, 691\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+URL:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e56d3c5774ee6-2027-02-02@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270202T200000
+DTEND;TZID=America/Sao_Paulo:20270202T220000
+SUMMARY:Purple Cat ‒ Circuito OFF da 44° Oficina De Música de Curitiba
+LOCATION:Purple Cat listening bar & records\, Alameda Doutor Carlos de Carvalho\, 691\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+URL:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e56d3c5774ee6-2027-02-03@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270203T200000
+DTEND;TZID=America/Sao_Paulo:20270203T220000
+SUMMARY:Purple Cat ‒ Circuito OFF da 44° Oficina De Música de Curitiba
+LOCATION:Purple Cat listening bar & records\, Alameda Doutor Carlos de Carvalho\, 691\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+URL:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e56d3c5774ee6-2027-02-04@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270204T200000
+DTEND;TZID=America/Sao_Paulo:20270204T220000
+SUMMARY:Purple Cat ‒ Circuito OFF da 44° Oficina De Música de Curitiba
+LOCATION:Purple Cat listening bar & records\, Alameda Doutor Carlos de Carvalho\, 691\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+URL:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e56d3c5774ee6-2027-02-05@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270205T200000
+DTEND;TZID=America/Sao_Paulo:20270205T220000
+SUMMARY:Purple Cat ‒ Circuito OFF da 44° Oficina De Música de Curitiba
+LOCATION:Purple Cat listening bar & records\, Alameda Doutor Carlos de Carvalho\, 691\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+URL:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e56d3c5774ee6-2027-02-06@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270206T200000
+DTEND;TZID=America/Sao_Paulo:20270206T220000
+SUMMARY:Purple Cat ‒ Circuito OFF da 44° Oficina De Música de Curitiba
+LOCATION:Purple Cat listening bar & records\, Alameda Doutor Carlos de Carvalho\, 691\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+URL:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e56d3c5774ee6-2027-02-07@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270207T200000
+DTEND;TZID=America/Sao_Paulo:20270207T220000
+SUMMARY:Purple Cat ‒ Circuito OFF da 44° Oficina De Música de Curitiba
+LOCATION:Purple Cat listening bar & records\, Alameda Doutor Carlos de Carvalho\, 691\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+URL:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e56d3c5774ee6-2027-02-08@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270208T200000
+DTEND;TZID=America/Sao_Paulo:20270208T220000
+SUMMARY:Purple Cat ‒ Circuito OFF da 44° Oficina De Música de Curitiba
+LOCATION:Purple Cat listening bar & records\, Alameda Doutor Carlos de Carvalho\, 691\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+URL:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e56d3c5774ee6-2027-02-09@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270209T200000
+DTEND;TZID=America/Sao_Paulo:20270209T220000
+SUMMARY:Purple Cat ‒ Circuito OFF da 44° Oficina De Música de Curitiba
+LOCATION:Purple Cat listening bar & records\, Alameda Doutor Carlos de Carvalho\, 691\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+URL:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e56d3c5774ee6-2027-02-10@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270210T200000
+DTEND;TZID=America/Sao_Paulo:20270210T220000
+SUMMARY:Purple Cat ‒ Circuito OFF da 44° Oficina De Música de Curitiba
+LOCATION:Purple Cat listening bar & records\, Alameda Doutor Carlos de Carvalho\, 691\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+URL:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e56d3c5774ee6-2027-02-11@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270211T200000
+DTEND;TZID=America/Sao_Paulo:20270211T220000
+SUMMARY:Purple Cat ‒ Circuito OFF da 44° Oficina De Música de Curitiba
+LOCATION:Purple Cat listening bar & records\, Alameda Doutor Carlos de Carvalho\, 691\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+URL:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e56d3c5774ee6-2027-02-12@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270212T200000
+DTEND;TZID=America/Sao_Paulo:20270212T220000
+SUMMARY:Purple Cat ‒ Circuito OFF da 44° Oficina De Música de Curitiba
+LOCATION:Purple Cat listening bar & records\, Alameda Doutor Carlos de Carvalho\, 691\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+URL:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e56d3c5774ee6-2027-02-13@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270213T200000
+DTEND;TZID=America/Sao_Paulo:20270213T220000
+SUMMARY:Purple Cat ‒ Circuito OFF da 44° Oficina De Música de Curitiba
+LOCATION:Purple Cat listening bar & records\, Alameda Doutor Carlos de Carvalho\, 691\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+URL:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e56d3c5774ee6-2027-02-14@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270214T200000
+DTEND;TZID=America/Sao_Paulo:20270214T220000
+SUMMARY:Purple Cat ‒ Circuito OFF da 44° Oficina De Música de Curitiba
+LOCATION:Purple Cat listening bar & records\, Alameda Doutor Carlos de Carvalho\, 691\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+URL:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e56d3c5774ee6-2027-02-15@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270215T200000
+DTEND;TZID=America/Sao_Paulo:20270215T220000
+SUMMARY:Purple Cat ‒ Circuito OFF da 44° Oficina De Música de Curitiba
+LOCATION:Purple Cat listening bar & records\, Alameda Doutor Carlos de Carvalho\, 691\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+URL:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e56d3c5774ee6-2027-02-16@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270216T200000
+DTEND;TZID=America/Sao_Paulo:20270216T220000
+SUMMARY:Purple Cat ‒ Circuito OFF da 44° Oficina De Música de Curitiba
+LOCATION:Purple Cat listening bar & records\, Alameda Doutor Carlos de Carvalho\, 691\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+URL:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e56d3c5774ee6-2027-02-17@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270217T200000
+DTEND;TZID=America/Sao_Paulo:20270217T220000
+SUMMARY:Purple Cat ‒ Circuito OFF da 44° Oficina De Música de Curitiba
+LOCATION:Purple Cat listening bar & records\, Alameda Doutor Carlos de Carvalho\, 691\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+URL:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e56d3c5774ee6-2027-02-18@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270218T200000
+DTEND;TZID=America/Sao_Paulo:20270218T220000
+SUMMARY:Purple Cat ‒ Circuito OFF da 44° Oficina De Música de Curitiba
+LOCATION:Purple Cat listening bar & records\, Alameda Doutor Carlos de Carvalho\, 691\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+URL:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e56d3c5774ee6-2027-02-19@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270219T200000
+DTEND;TZID=America/Sao_Paulo:20270219T220000
+SUMMARY:Purple Cat ‒ Circuito OFF da 44° Oficina De Música de Curitiba
+LOCATION:Purple Cat listening bar & records\, Alameda Doutor Carlos de Carvalho\, 691\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+URL:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e56d3c5774ee6-2027-02-20@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270220T200000
+DTEND;TZID=America/Sao_Paulo:20270220T220000
+SUMMARY:Purple Cat ‒ Circuito OFF da 44° Oficina De Música de Curitiba
+LOCATION:Purple Cat listening bar & records\, Alameda Doutor Carlos de Carvalho\, 691\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+URL:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e56d3c5774ee6-2027-02-21@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270221T200000
+DTEND;TZID=America/Sao_Paulo:20270221T220000
+SUMMARY:Purple Cat ‒ Circuito OFF da 44° Oficina De Música de Curitiba
+LOCATION:Purple Cat listening bar & records\, Alameda Doutor Carlos de Carvalho\, 691\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+URL:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e56d3c5774ee6-2027-02-22@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270222T200000
+DTEND;TZID=America/Sao_Paulo:20270222T220000
+SUMMARY:Purple Cat ‒ Circuito OFF da 44° Oficina De Música de Curitiba
+LOCATION:Purple Cat listening bar & records\, Alameda Doutor Carlos de Carvalho\, 691\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+URL:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e56d3c5774ee6-2027-02-23@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270223T200000
+DTEND;TZID=America/Sao_Paulo:20270223T220000
+SUMMARY:Purple Cat ‒ Circuito OFF da 44° Oficina De Música de Curitiba
+LOCATION:Purple Cat listening bar & records\, Alameda Doutor Carlos de Carvalho\, 691\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+URL:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e56d3c5774ee6-2027-02-24@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270224T200000
+DTEND;TZID=America/Sao_Paulo:20270224T220000
 SUMMARY:Purple Cat ‒ Circuito OFF da 44° Oficina De Música de Curitiba
 LOCATION:Purple Cat listening bar & records\, Alameda Doutor Carlos de Carvalho\, 691\, Curitiba - PR
 DESCRIPTION:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html

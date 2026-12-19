@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e81cbd2f14077@agendao-curitiba
+DTSTAMP:20261219T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270117T190000
+DTEND;TZID=America/Sao_Paulo:20270117T210000
+SUMMARY:Cine Luz - Gonzaga – De pai para filho
+LOCATION:Cine Passeio\, R. RIACHUELO\, 410\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e81cbd2f14077.html
+URL:https://agendaocuritiba.github.io/e/e81cbd2f14077.html
+END:VEVENT
+END:VCALENDAR

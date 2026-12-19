@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ecec9daf78919-2027-01-21@agendao-curitiba
+DTSTAMP:20261219T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270121T200000
+DTEND;TZID=America/Sao_Paulo:20270121T220000
+SUMMARY:Llama Bar - Circuito OFF da 44ª Oficina de Música de Curitiba
+LOCATION:Llama Bar\, Avenida Jaime Reis\, 212\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/ecec9daf78919.html
+URL:https://agendaocuritiba.github.io/e/ecec9daf78919.html
+END:VEVENT
+END:VCALENDAR

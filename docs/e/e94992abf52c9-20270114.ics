@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e94992abf52c9-2027-01-14@agendao-curitiba
+DTSTAMP:20261218T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270114T190000
+DTEND;TZID=America/Sao_Paulo:20270114T210000
+SUMMARY:COLLAB MUSICAL - Circuito OFF da 44ª Oficina de Música de Curitiba
+LOCATION:Collab Musical\, Rua José de Alencar\, 1344\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e94992abf52c9.html
+URL:https://agendaocuritiba.github.io/e/e94992abf52c9.html
+END:VEVENT
+END:VCALENDAR

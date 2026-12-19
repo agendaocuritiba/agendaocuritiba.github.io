@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e4ff6ad84e660-2027-02-20@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270220T223000
+DTEND;TZID=America/Sao_Paulo:20270221T003000
+SUMMARY:Macro Bar e Pista ‒ Circuito OFF da 44ª Oficina de Música de Curitiba
+LOCATION:Macro Bar e Pista\, Rua João Negrão\, 2450\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+URL:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+END:VEVENT
+END:VCALENDAR

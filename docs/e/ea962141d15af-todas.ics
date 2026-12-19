@@ -6,9 +6,9 @@ METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ea962141d15af-todas@agendao-curitiba
 DTSTAMP:20261206T090000Z
-DTSTART;TZID=America/Sao_Paulo:20261218T183000
-DTEND;TZID=America/Sao_Paulo:20261218T203000
-RRULE:FREQ=DAILY;COUNT=3
+DTSTART;TZID=America/Sao_Paulo:20261219T183000
+DTEND;TZID=America/Sao_Paulo:20261219T203000
+RRULE:FREQ=DAILY;COUNT=2
 SUMMARY:Camarote Curitiba Cult no Palácio Avenida
 LOCATION:Camarote Curitiba Cult\, Curitiba - PR
 DESCRIPTION:https://agendaocuritiba.github.io/e/ea962141d15af.html

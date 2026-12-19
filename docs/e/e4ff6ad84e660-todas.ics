@@ -4,11 +4,350 @@ PRODID:-//Agendao Curitiba//PT
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:e4ff6ad84e660-todas@agendao-curitiba
+UID:e4ff6ad84e660-2027-01-14@agendao-curitiba
 DTSTAMP:20261216T090000Z
 DTSTART;TZID=America/Sao_Paulo:20270114T223000
 DTEND;TZID=America/Sao_Paulo:20270115T003000
-RRULE:FREQ=DAILY;COUNT=2
+SUMMARY:Macro Bar e Pista ‒ Circuito OFF da 44ª Oficina de Música de Curitiba
+LOCATION:Macro Bar e Pista\, Rua João Negrão\, 2450\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+URL:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e4ff6ad84e660-2027-01-15@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270115T223000
+DTEND;TZID=America/Sao_Paulo:20270116T003000
+SUMMARY:Macro Bar e Pista ‒ Circuito OFF da 44ª Oficina de Música de Curitiba
+LOCATION:Macro Bar e Pista\, Rua João Negrão\, 2450\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+URL:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e4ff6ad84e660-2027-01-22@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270122T223000
+DTEND;TZID=America/Sao_Paulo:20270123T003000
+SUMMARY:Macro Bar e Pista ‒ Circuito OFF da 44ª Oficina de Música de Curitiba
+LOCATION:Macro Bar e Pista\, Rua João Negrão\, 2450\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+URL:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e4ff6ad84e660-2027-01-23@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270123T223000
+DTEND;TZID=America/Sao_Paulo:20270124T003000
+SUMMARY:Macro Bar e Pista ‒ Circuito OFF da 44ª Oficina de Música de Curitiba
+LOCATION:Macro Bar e Pista\, Rua João Negrão\, 2450\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+URL:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e4ff6ad84e660-2027-01-24@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270124T223000
+DTEND;TZID=America/Sao_Paulo:20270125T003000
+SUMMARY:Macro Bar e Pista ‒ Circuito OFF da 44ª Oficina de Música de Curitiba
+LOCATION:Macro Bar e Pista\, Rua João Negrão\, 2450\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+URL:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e4ff6ad84e660-2027-01-25@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270125T223000
+DTEND;TZID=America/Sao_Paulo:20270126T003000
+SUMMARY:Macro Bar e Pista ‒ Circuito OFF da 44ª Oficina de Música de Curitiba
+LOCATION:Macro Bar e Pista\, Rua João Negrão\, 2450\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+URL:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e4ff6ad84e660-2027-01-26@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270126T223000
+DTEND;TZID=America/Sao_Paulo:20270127T003000
+SUMMARY:Macro Bar e Pista ‒ Circuito OFF da 44ª Oficina de Música de Curitiba
+LOCATION:Macro Bar e Pista\, Rua João Negrão\, 2450\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+URL:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e4ff6ad84e660-2027-01-27@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270127T223000
+DTEND;TZID=America/Sao_Paulo:20270128T003000
+SUMMARY:Macro Bar e Pista ‒ Circuito OFF da 44ª Oficina de Música de Curitiba
+LOCATION:Macro Bar e Pista\, Rua João Negrão\, 2450\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+URL:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e4ff6ad84e660-2027-01-28@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270128T223000
+DTEND;TZID=America/Sao_Paulo:20270129T003000
+SUMMARY:Macro Bar e Pista ‒ Circuito OFF da 44ª Oficina de Música de Curitiba
+LOCATION:Macro Bar e Pista\, Rua João Negrão\, 2450\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+URL:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e4ff6ad84e660-2027-01-29@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270129T223000
+DTEND;TZID=America/Sao_Paulo:20270130T003000
+SUMMARY:Macro Bar e Pista ‒ Circuito OFF da 44ª Oficina de Música de Curitiba
+LOCATION:Macro Bar e Pista\, Rua João Negrão\, 2450\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+URL:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e4ff6ad84e660-2027-01-30@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270130T223000
+DTEND;TZID=America/Sao_Paulo:20270131T003000
+SUMMARY:Macro Bar e Pista ‒ Circuito OFF da 44ª Oficina de Música de Curitiba
+LOCATION:Macro Bar e Pista\, Rua João Negrão\, 2450\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+URL:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e4ff6ad84e660-2027-01-31@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270131T223000
+DTEND;TZID=America/Sao_Paulo:20270201T003000
+SUMMARY:Macro Bar e Pista ‒ Circuito OFF da 44ª Oficina de Música de Curitiba
+LOCATION:Macro Bar e Pista\, Rua João Negrão\, 2450\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+URL:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e4ff6ad84e660-2027-02-01@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270201T223000
+DTEND;TZID=America/Sao_Paulo:20270202T003000
+SUMMARY:Macro Bar e Pista ‒ Circuito OFF da 44ª Oficina de Música de Curitiba
+LOCATION:Macro Bar e Pista\, Rua João Negrão\, 2450\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+URL:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e4ff6ad84e660-2027-02-02@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270202T223000
+DTEND;TZID=America/Sao_Paulo:20270203T003000
+SUMMARY:Macro Bar e Pista ‒ Circuito OFF da 44ª Oficina de Música de Curitiba
+LOCATION:Macro Bar e Pista\, Rua João Negrão\, 2450\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+URL:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e4ff6ad84e660-2027-02-03@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270203T223000
+DTEND;TZID=America/Sao_Paulo:20270204T003000
+SUMMARY:Macro Bar e Pista ‒ Circuito OFF da 44ª Oficina de Música de Curitiba
+LOCATION:Macro Bar e Pista\, Rua João Negrão\, 2450\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+URL:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e4ff6ad84e660-2027-02-04@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270204T223000
+DTEND;TZID=America/Sao_Paulo:20270205T003000
+SUMMARY:Macro Bar e Pista ‒ Circuito OFF da 44ª Oficina de Música de Curitiba
+LOCATION:Macro Bar e Pista\, Rua João Negrão\, 2450\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+URL:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e4ff6ad84e660-2027-02-05@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270205T223000
+DTEND;TZID=America/Sao_Paulo:20270206T003000
+SUMMARY:Macro Bar e Pista ‒ Circuito OFF da 44ª Oficina de Música de Curitiba
+LOCATION:Macro Bar e Pista\, Rua João Negrão\, 2450\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+URL:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e4ff6ad84e660-2027-02-06@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270206T223000
+DTEND;TZID=America/Sao_Paulo:20270207T003000
+SUMMARY:Macro Bar e Pista ‒ Circuito OFF da 44ª Oficina de Música de Curitiba
+LOCATION:Macro Bar e Pista\, Rua João Negrão\, 2450\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+URL:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e4ff6ad84e660-2027-02-07@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270207T223000
+DTEND;TZID=America/Sao_Paulo:20270208T003000
+SUMMARY:Macro Bar e Pista ‒ Circuito OFF da 44ª Oficina de Música de Curitiba
+LOCATION:Macro Bar e Pista\, Rua João Negrão\, 2450\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+URL:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e4ff6ad84e660-2027-02-08@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270208T223000
+DTEND;TZID=America/Sao_Paulo:20270209T003000
+SUMMARY:Macro Bar e Pista ‒ Circuito OFF da 44ª Oficina de Música de Curitiba
+LOCATION:Macro Bar e Pista\, Rua João Negrão\, 2450\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+URL:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e4ff6ad84e660-2027-02-09@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270209T223000
+DTEND;TZID=America/Sao_Paulo:20270210T003000
+SUMMARY:Macro Bar e Pista ‒ Circuito OFF da 44ª Oficina de Música de Curitiba
+LOCATION:Macro Bar e Pista\, Rua João Negrão\, 2450\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+URL:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e4ff6ad84e660-2027-02-10@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270210T223000
+DTEND;TZID=America/Sao_Paulo:20270211T003000
+SUMMARY:Macro Bar e Pista ‒ Circuito OFF da 44ª Oficina de Música de Curitiba
+LOCATION:Macro Bar e Pista\, Rua João Negrão\, 2450\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+URL:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e4ff6ad84e660-2027-02-11@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270211T223000
+DTEND;TZID=America/Sao_Paulo:20270212T003000
+SUMMARY:Macro Bar e Pista ‒ Circuito OFF da 44ª Oficina de Música de Curitiba
+LOCATION:Macro Bar e Pista\, Rua João Negrão\, 2450\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+URL:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e4ff6ad84e660-2027-02-12@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270212T223000
+DTEND;TZID=America/Sao_Paulo:20270213T003000
+SUMMARY:Macro Bar e Pista ‒ Circuito OFF da 44ª Oficina de Música de Curitiba
+LOCATION:Macro Bar e Pista\, Rua João Negrão\, 2450\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+URL:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e4ff6ad84e660-2027-02-13@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270213T223000
+DTEND;TZID=America/Sao_Paulo:20270214T003000
+SUMMARY:Macro Bar e Pista ‒ Circuito OFF da 44ª Oficina de Música de Curitiba
+LOCATION:Macro Bar e Pista\, Rua João Negrão\, 2450\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+URL:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e4ff6ad84e660-2027-02-14@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270214T223000
+DTEND;TZID=America/Sao_Paulo:20270215T003000
+SUMMARY:Macro Bar e Pista ‒ Circuito OFF da 44ª Oficina de Música de Curitiba
+LOCATION:Macro Bar e Pista\, Rua João Negrão\, 2450\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+URL:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e4ff6ad84e660-2027-02-15@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270215T223000
+DTEND;TZID=America/Sao_Paulo:20270216T003000
+SUMMARY:Macro Bar e Pista ‒ Circuito OFF da 44ª Oficina de Música de Curitiba
+LOCATION:Macro Bar e Pista\, Rua João Negrão\, 2450\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+URL:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e4ff6ad84e660-2027-02-16@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270216T223000
+DTEND;TZID=America/Sao_Paulo:20270217T003000
+SUMMARY:Macro Bar e Pista ‒ Circuito OFF da 44ª Oficina de Música de Curitiba
+LOCATION:Macro Bar e Pista\, Rua João Negrão\, 2450\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+URL:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e4ff6ad84e660-2027-02-17@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270217T223000
+DTEND;TZID=America/Sao_Paulo:20270218T003000
+SUMMARY:Macro Bar e Pista ‒ Circuito OFF da 44ª Oficina de Música de Curitiba
+LOCATION:Macro Bar e Pista\, Rua João Negrão\, 2450\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+URL:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e4ff6ad84e660-2027-02-18@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270218T223000
+DTEND;TZID=America/Sao_Paulo:20270219T003000
+SUMMARY:Macro Bar e Pista ‒ Circuito OFF da 44ª Oficina de Música de Curitiba
+LOCATION:Macro Bar e Pista\, Rua João Negrão\, 2450\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+URL:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e4ff6ad84e660-2027-02-19@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270219T223000
+DTEND;TZID=America/Sao_Paulo:20270220T003000
+SUMMARY:Macro Bar e Pista ‒ Circuito OFF da 44ª Oficina de Música de Curitiba
+LOCATION:Macro Bar e Pista\, Rua João Negrão\, 2450\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+URL:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e4ff6ad84e660-2027-02-20@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270220T223000
+DTEND;TZID=America/Sao_Paulo:20270221T003000
+SUMMARY:Macro Bar e Pista ‒ Circuito OFF da 44ª Oficina de Música de Curitiba
+LOCATION:Macro Bar e Pista\, Rua João Negrão\, 2450\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+URL:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e4ff6ad84e660-2027-02-21@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270221T223000
+DTEND;TZID=America/Sao_Paulo:20270222T003000
+SUMMARY:Macro Bar e Pista ‒ Circuito OFF da 44ª Oficina de Música de Curitiba
+LOCATION:Macro Bar e Pista\, Rua João Negrão\, 2450\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+URL:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e4ff6ad84e660-2027-02-22@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270222T223000
+DTEND;TZID=America/Sao_Paulo:20270223T003000
+SUMMARY:Macro Bar e Pista ‒ Circuito OFF da 44ª Oficina de Música de Curitiba
+LOCATION:Macro Bar e Pista\, Rua João Negrão\, 2450\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+URL:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html
+END:VEVENT
+BEGIN:VEVENT
+UID:e4ff6ad84e660-2027-02-23@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270223T223000
+DTEND;TZID=America/Sao_Paulo:20270224T003000
 SUMMARY:Macro Bar e Pista ‒ Circuito OFF da 44ª Oficina de Música de Curitiba
 LOCATION:Macro Bar e Pista\, Rua João Negrão\, 2450\, Curitiba - PR
 DESCRIPTION:https://agendaocuritiba.github.io/e/e4ff6ad84e660.html

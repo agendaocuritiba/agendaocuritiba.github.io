@@ -5,11 +5,11 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e2ed494722a4e@agendao-curitiba
-DTSTAMP:20261218T090000Z
+DTSTAMP:20261219T090000Z
 DTSTART;TZID=America/Sao_Paulo:20270307T170000
 DTEND;TZID=America/Sao_Paulo:20270307T190000
 SUMMARY:Classicos do Rock Brasileiro
-LOCATION:Guairão\, Curitiba - PR
+LOCATION:Guairão\, Rua Conselheiro Laurindo 175 Curitiba Pr\, Curitiba - PR
 DESCRIPTION:https://agendaocuritiba.github.io/e/e2ed494722a4e.html
 URL:https://agendaocuritiba.github.io/e/e2ed494722a4e.html
 END:VEVENT

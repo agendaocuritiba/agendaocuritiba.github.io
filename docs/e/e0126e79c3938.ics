@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e0126e79c3938@agendao-curitiba
+DTSTAMP:20261219T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270120T200000
+DTEND;TZID=America/Sao_Paulo:20270120T220000
+SUMMARY:Jokers Pub ‒ Circuito Off da 44° Oficina de Música de Curitiba
+LOCATION:Jokers Pub\, Rua São Francisco\, 164\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e0126e79c3938.html
+URL:https://agendaocuritiba.github.io/e/e0126e79c3938.html
+END:VEVENT
+END:VCALENDAR

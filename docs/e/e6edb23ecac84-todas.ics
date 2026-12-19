@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e6edb23ecac84-todas@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270116T180000
+DTEND;TZID=America/Sao_Paulo:20270116T200000
+RRULE:FREQ=WEEKLY;BYDAY=TH,SA;COUNT=3
+SUMMARY:Nada Bar ‒ Circuito OFF da 44° Oficina De Música de Curitiba
+LOCATION:Nada Bar\, Rua Desembargador Motta\, 3060\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e6edb23ecac84.html
+URL:https://agendaocuritiba.github.io/e/e6edb23ecac84.html
+END:VEVENT
+END:VCALENDAR

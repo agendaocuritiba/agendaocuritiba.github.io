@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e56d3c5774ee6-2027-02-20@agendao-curitiba
+DTSTAMP:20261216T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270220T200000
+DTEND;TZID=America/Sao_Paulo:20270220T220000
+SUMMARY:Purple Cat ‒ Circuito OFF da 44° Oficina De Música de Curitiba
+LOCATION:Purple Cat listening bar & records\, Alameda Doutor Carlos de Carvalho\, 691\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+URL:https://agendaocuritiba.github.io/e/e56d3c5774ee6.html
+END:VEVENT
+END:VCALENDAR

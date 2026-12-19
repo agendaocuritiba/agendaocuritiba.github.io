@@ -8,7 +8,7 @@ UID:e6cdd3694d120-todas@agendao-curitiba
 DTSTAMP:20261216T090000Z
 DTSTART;TZID=America/Sao_Paulo:20270113T200000
 DTEND;TZID=America/Sao_Paulo:20270113T220000
-RRULE:FREQ=DAILY;COUNT=4
+RRULE:FREQ=WEEKLY;BYDAY=WE,TH,FR,SA;COUNT=6
 SUMMARY:Restaurante Nina ‒ Circuito OFF da 44° Oficina De Música de Curitiba
 LOCATION:Restaurante Nina\, Rua Marechal Deodoro\, 847\, Curitiba - PR
 DESCRIPTION:https://agendaocuritiba.github.io/e/e6cdd3694d120.html
