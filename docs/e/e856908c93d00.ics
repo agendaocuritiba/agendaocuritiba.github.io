@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e856908c93d00@agendao-curitiba
+DTSTAMP:20261221T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270417T220000
+DTEND;TZID=America/Sao_Paulo:20270418T000000
+SUMMARY:Pedro Paulo e Alex
+LOCATION:Rodeo Curitiba\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e856908c93d00.html
+URL:https://agendaocuritiba.github.io/e/e856908c93d00.html
+END:VEVENT
+END:VCALENDAR
