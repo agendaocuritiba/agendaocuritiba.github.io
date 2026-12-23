@@ -1,0 +1,76 @@
+name: publicar (reserva)
+
+# Rede de segurança sem IA: se a rotina das 6h não publicar, publica a coleta de hoje com scripts/publicar.py
+# (os eventos novos saem sem resumo, que a rotina completa depois). Se nem a coleta chegou, dispara a coleta.
+on:
+  schedule:
+    # Em São Paulo (UTC-3): 7h37, 9h37 e 12h37. O GitHub pode atrasar horas, por isso são três.
+    - cron: "37 10 * * *"
+    - cron: "37 12 * * *"
+    - cron: "37 15 * * *"
+  workflow_run:
+    workflows: [coleta]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  actions: write
+
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      GH_TOKEN: ${{ github.token }}
+      RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Publicar se a rotina não publicou
+        run: |
+          hoje=$(TZ=America/Sao_Paulo date +%F)
+          hora=$(TZ=America/Sao_Paulo date +%H)
+          if [ "$GITHUB_EVENT_NAME" != "workflow_dispatch" ] && [ "$((10#$hora))" -lt 7 ]; then
+            echo "Antes das 7h: a vez é da rotina."; exit 0
+          fi
+          git fetch -q origin coleta-bruta
+          coleta=$(git show origin/coleta-bruta:meta.json | python3 -c 'import json,sys;print(json.load(sys.stdin)["data"])')
+          if [ "$coleta" != "$hoje" ]; then
+            gh workflow run coleta.yml || true
+          fi
+          set +e
+          python3 scripts/publicar.py
+          rc=$?
+          set -e
+          if [ "$rc" = "3" ]; then exit 0; fi
+          if [ "$rc" != "0" ]; then exit 1; fi
+          git config user.name "agendao-reserva"
+          git config user.email "actions@users.noreply.github.com"
+          git add docs state
+          git commit -q -m "$(cat work/resumo.txt) (publicação de reserva)"
+          git push -q origin HEAD:main
+          # Push feito com o token do Actions não dispara o Pages sozinho.
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" >/dev/null
+          bash scripts/coleta/avisar_ntfy.sh "Agendão: publicado pela reserva" \
+            "A rotina das 6h não publicou. $(cat work/resumo.txt)." default "https://agendaocuritiba.github.io/"
+
+      - name: Avisar site desatualizado
+        if: ${{ always() }}
+        run: |
+          hoje=$(TZ=America/Sao_Paulo date +%F)
+          hora=$(TZ=America/Sao_Paulo date +%H)
+          site=$(python3 -c 'import json;print(json.load(open("docs/data/events.json"))["meta"]["updated"])')
+          if [ "$((10#$hora))" -ge 9 ] && [ "$site" != "$hoje" ]; then
+            bash scripts/coleta/avisar_ntfy.sh "Agendão: site desatualizado" \
+              "O site ainda mostra a coleta de $site." high "$RUN_URL"
+          fi
