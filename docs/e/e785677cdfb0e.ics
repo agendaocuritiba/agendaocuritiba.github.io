@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e785677cdfb0e@agendao-curitiba
+DTSTAMP:20261223T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270415T190000
+DTEND;TZID=America/Sao_Paulo:20270415T210000
+SUMMARY:Gongada Drag
+LOCATION:Guairinha - Salvador de Ferrante\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e785677cdfb0e.html
+URL:https://agendaocuritiba.github.io/e/e785677cdfb0e.html
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e7d78dcc4e7f5-2027-01-23@agendao-curitiba
+DTSTAMP:20261223T090000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Chapeuzinho Vermelho
+LOCATION:Teatro Regina Vogue\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e7d78dcc4e7f5.html
+URL:https://agendaocuritiba.github.io/e/e7d78dcc4e7f5.html
+END:VEVENT
+END:VCALENDAR

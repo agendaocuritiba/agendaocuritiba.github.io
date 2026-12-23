@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:edb2272969070@agendao-curitiba
+DTSTAMP:20261223T090000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Grandes Golpes do Interior #1: Sufffer\, Pentelho\, Escärro\, Garra e Pedra por Pedra
+LOCATION:Sistema B\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/edb2272969070.html
+URL:https://agendaocuritiba.github.io/e/edb2272969070.html
+END:VEVENT
+END:VCALENDAR

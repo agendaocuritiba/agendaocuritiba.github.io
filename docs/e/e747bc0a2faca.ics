@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e747bc0a2faca@agendao-curitiba
+DTSTAMP:20261223T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261228T200000
+DTEND;TZID=America/Sao_Paulo:20261228T220000
+SUMMARY:Bye bye dezembro
+LOCATION:Latin bar f.l\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e747bc0a2faca.html
+URL:https://agendaocuritiba.github.io/e/e747bc0a2faca.html
+END:VEVENT
+END:VCALENDAR

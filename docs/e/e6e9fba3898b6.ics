@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e6e9fba3898b6@agendao-curitiba
+DTSTAMP:20261223T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270130T230000
+DTEND;TZID=America/Sao_Paulo:20270131T010000
+SUMMARY:Tonaco By Musafir
+LOCATION:Club Vibe\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e6e9fba3898b6.html
+URL:https://agendaocuritiba.github.io/e/e6e9fba3898b6.html
+END:VEVENT
+END:VCALENDAR
