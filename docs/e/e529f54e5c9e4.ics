@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e529f54e5c9e4@agendao-curitiba
+DTSTAMP:20261224T090000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Tnt
+LOCATION:STAGE GARDEN\, Avenida Marechal Floriano Peixoto  4142\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e529f54e5c9e4.html
+URL:https://agendaocuritiba.github.io/e/e529f54e5c9e4.html
+END:VEVENT
+END:VCALENDAR

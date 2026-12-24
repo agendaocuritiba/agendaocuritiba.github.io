@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ea830abe8d9e0-2027-01-12@agendao-curitiba
+DTSTAMP:20261224T090000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Tchê Garotos No Santa Marta Bar 21/01
+LOCATION:Santa Marta Bar\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/ea830abe8d9e0.html
+URL:https://agendaocuritiba.github.io/e/ea830abe8d9e0.html
+END:VEVENT
+END:VCALENDAR

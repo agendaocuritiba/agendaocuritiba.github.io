@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e5872136bf1a8@agendao-curitiba
+DTSTAMP:20261224T090000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Emo Superstars - Curitiba
+LOCATION:Tork N' Roll\, Curitiba - Pr\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e5872136bf1a8.html
+URL:https://agendaocuritiba.github.io/e/e5872136bf1a8.html
+END:VEVENT
+END:VCALENDAR

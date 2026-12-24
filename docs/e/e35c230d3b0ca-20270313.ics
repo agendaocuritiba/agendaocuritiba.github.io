@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e35c230d3b0ca-2027-03-13@agendao-curitiba
+DTSTAMP:20261224T090000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:O Motociclista No Globo Da Morte
+LOCATION:Guairinha - Salvador de Ferrante\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e35c230d3b0ca.html
+URL:https://agendaocuritiba.github.io/e/e35c230d3b0ca.html
+END:VEVENT
+END:VCALENDAR
