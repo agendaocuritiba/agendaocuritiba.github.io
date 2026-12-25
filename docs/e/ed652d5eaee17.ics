@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ed652d5eaee17@agendao-curitiba
+DTSTAMP:20261225T090000Z
+DTSTART;TZID=America/Sao_Paulo:20261225T100000
+DTEND;TZID=America/Sao_Paulo:20261225T120000
+SUMMARY:Natal Condor no Passeio Público
+LOCATION:Passeio Público\, Parque Passeio Público\, 335\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/ed652d5eaee17.html
+URL:https://agendaocuritiba.github.io/e/ed652d5eaee17.html
+END:VEVENT
+END:VCALENDAR

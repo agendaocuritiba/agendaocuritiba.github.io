@@ -1,137 +1,10 @@
 [
  {
-  "title": "Missa de Natal na Capela da Glória",
-  "category": "Festa/Balada",
-  "start": "2026-12-24",
-  "end": "2026-12-25",
-  "dates": [
-   "2026-12-24",
-   "2026-12-25"
-  ],
-  "time": "18h",
-  "venue": "Capela Nossa Senhora da Glória",
-  "address": "Avenida João Gualberto, 565",
-  "image": "https://mid-guia.curitiba.pr.gov.br/eventos/2026/10/27/feea1f8c-28f0-4b0f-b595-b5b6d55adad6.png",
-  "price": "Gratuito",
-  "sources": [
-   "Prefeitura de Curitiba",
-   "Blueticket",
-   "Shotgun",
-   "Teatro Guaíra"
-  ],
-  "originals": [
-   {
-    "oid": "gc:11879",
-    "source": "Prefeitura de Curitiba",
-    "title": "Missa de Natal na Capela da Glória",
-    "url": "https://guia.curitiba.pr.gov.br/evento/missa-de-natal-na-capela-da-gloria/11879",
-    "start": "2026-12-24",
-    "end": "2026-12-24",
-    "time": "18h",
-    "venue": "Capela Nossa Senhora da Glória",
-    "address": "Avenida João Gualberto, 565",
-    "image": "https://mid-guia.curitiba.pr.gov.br/eventos/2026/10/27/feea1f8c-28f0-4b0f-b595-b5b6d55adad6.png",
-    "category": "Natal de Curitiba",
-    "price": "Gratuito",
-    "site": "",
-    "firstSeen": "2026-12-11"
-   },
-   {
-    "oid": "bt:42314",
-    "source": "Blueticket",
-    "title": "Natal +55",
-    "url": "https://www.blueticket.com.br/evento/42314/natal-55",
-    "start": "2026-12-24",
-    "end": "2026-12-24",
-    "time": "23h59",
-    "venue": "+55 Bar",
-    "address": "",
-    "image": "",
-    "category": "Baladas",
-    "price": "",
-    "firstSeen": "2026-11-29"
-   },
-   {
-    "oid": "sg:natal-do-tangie",
-    "source": "Shotgun",
-    "title": "Natal Do Tangie",
-    "url": "https://shotgun.live/pt-br/events/natal-do-tangie",
-    "start": "2026-12-25",
-    "end": "2026-12-25",
-    "time": "20h",
-    "venue": "Tangie Under Club",
-    "address": "",
-    "image": "",
-    "category": "Festa/Balada",
-    "price": "",
-    "firstSeen": "2026-11-29"
-   },
-   {
-    "oid": "site:https://www.teatroguaira.pr.gov.br/Evento/Grande-Concerto-de-Natal-de-Curitiba-2026",
-    "source": "Teatro Guaíra",
-    "url": "https://www.teatroguaira.pr.gov.br/Evento/Grande-Concerto-de-Natal-de-Curitiba-2026",
-    "title": "Natal Condor no Passeio Público",
-    "start": "2026-12-24",
-    "end": "2026-12-25",
-    "time": "10h",
-    "venue": "Passeio Público",
-    "address": "Parque Passeio Público, 335",
-    "image": "",
-    "category": "Festa/Balada",
-    "price": "Gratuito",
-    "carried": true,
-    "firstSeen": "2026-11-29"
-   }
-  ],
-  "id": "e3d56b61a1b6c",
-  "firstSeen": "2026-12-11",
-  "updated": "2026-12-24"
- },
- {
-  "title": "Conto de Natal",
-  "category": "Show",
-  "start": "2026-12-24",
-  "end": "2026-12-24",
-  "dates": [
-   "2026-12-24"
-  ],
-  "time": "20h",
-  "venue": "PAINEL DIGITAL",
-  "address": "Rua Marechal Deodoro, 500",
-  "image": "https://mid-guia.curitiba.pr.gov.br/eventos/2026/12/17/e7907d93-ad53-4da6-b891-8d232cdea8e5.jpeg",
-  "price": "Gratuito",
-  "sources": [
-   "Prefeitura de Curitiba"
-  ],
-  "originals": [
-   {
-    "oid": "gc:12370",
-    "source": "Prefeitura de Curitiba",
-    "title": "Conto de Natal",
-    "url": "https://guia.curitiba.pr.gov.br/evento/conto-de-natal/12370",
-    "start": "2026-12-24",
-    "end": "2026-12-24",
-    "time": "20h",
-    "venue": "PAINEL DIGITAL",
-    "address": "Rua Marechal Deodoro, 500",
-    "image": "https://mid-guia.curitiba.pr.gov.br/eventos/2026/12/17/e7907d93-ad53-4da6-b891-8d232cdea8e5.jpeg",
-    "category": "Natal de Curitiba",
-    "price": "Gratuito",
-    "site": "",
-    "firstSeen": "2026-12-18"
-   }
-  ],
-  "id": "e7418da9d77a4",
-  "firstSeen": "2026-12-18",
-  "updated": "2026-12-24"
- },
- {
   "title": "Natal O Boticário na Rua XV de Novembro",
   "category": "Show",
-  "start": "2026-12-24",
+  "start": "2026-12-25",
   "end": "2026-12-26",
   "dates": [
-   "2026-12-24",
    "2026-12-25",
    "2026-12-26"
   ],
@@ -149,7 +22,7 @@
     "source": "Prefeitura de Curitiba",
     "title": "Natal O Boticário na Rua XV de Novembro",
     "url": "https://guia.curitiba.pr.gov.br/evento/natal-o-boticario-na-rua-xv-de-novembro/11848",
-    "start": "2026-12-24",
+    "start": "2026-12-25",
     "end": "2026-12-26",
     "time": "16h",
     "venue": "Rua XV de Novembro",
@@ -163,15 +36,14 @@
   ],
   "id": "e33f479b8d5a6",
   "firstSeen": "2026-11-26",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Show de Águas no Parque Tingui - O Natal da Natureza",
   "category": "Show",
-  "start": "2026-12-24",
+  "start": "2026-12-25",
   "end": "2026-12-30",
   "dates": [
-   "2026-12-24",
    "2026-12-25",
    "2026-12-26",
    "2026-12-27",
@@ -193,7 +65,7 @@
     "source": "Prefeitura de Curitiba",
     "title": "Show de Águas no Parque Tingui - O Natal da Natureza",
     "url": "https://guia.curitiba.pr.gov.br/evento/show-de-aguas-no-parque-tingui-o-natal-da-natureza/11883",
-    "start": "2026-12-24",
+    "start": "2026-12-25",
     "end": "2026-12-30",
     "time": "20h",
     "venue": "Parque Tingui",
@@ -207,15 +79,14 @@
   ],
   "id": "e81ea2dca0c5e",
   "firstSeen": "2026-11-29",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Natal da Família Moletta no Umbará",
   "category": "Feira/Exposição",
-  "start": "2026-12-24",
+  "start": "2026-12-25",
   "end": "2027-01-03",
   "dates": [
-   "2026-12-24",
    "2026-12-25",
    "2026-12-26",
    "2026-12-27",
@@ -241,7 +112,7 @@
     "source": "Prefeitura de Curitiba",
     "title": "Natal da Família Moletta no Umbará",
     "url": "https://guia.curitiba.pr.gov.br/evento/natal-da-familia-moletta-no-umbara/11858",
-    "start": "2026-12-24",
+    "start": "2026-12-25",
     "end": "2027-01-03",
     "time": "19h30",
     "venue": "Rua Iluminada Família Moletta",
@@ -255,15 +126,14 @@
   ],
   "id": "e90b57f585d7c",
   "firstSeen": "2026-11-29",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Rua 24 Horas: Uma Rua de Doces Memórias",
   "category": "Show",
-  "start": "2026-12-24",
+  "start": "2026-12-25",
   "end": "2027-01-06",
   "dates": [
-   "2026-12-24",
    "2026-12-25",
    "2026-12-26",
    "2026-12-27",
@@ -292,7 +162,7 @@
     "source": "Prefeitura de Curitiba",
     "title": "Rua 24 Horas: Uma Rua de Doces Memórias",
     "url": "https://guia.curitiba.pr.gov.br/evento/rua-24-horas-uma-rua-de-doces-memorias/12145",
-    "start": "2026-12-24",
+    "start": "2026-12-25",
     "end": "2027-01-06",
     "time": "19h",
     "venue": "Rua 24 Horas",
@@ -306,15 +176,14 @@
   ],
   "id": "e22c38b393010",
   "firstSeen": "2026-12-06",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Natal no Jardim Botânico",
   "category": "Feira/Exposição",
-  "start": "2026-12-24",
+  "start": "2026-12-25",
   "end": "2027-01-06",
   "dates": [
-   "2026-12-24",
    "2026-12-25",
    "2026-12-26",
    "2026-12-27",
@@ -343,7 +212,7 @@
     "source": "Prefeitura de Curitiba",
     "title": "Natal no Jardim Botânico",
     "url": "https://guia.curitiba.pr.gov.br/evento/natal-no-jardim-botanico/12146",
-    "start": "2026-12-24",
+    "start": "2026-12-25",
     "end": "2027-01-06",
     "time": "6h",
     "venue": "Jardim Botânico Municipal Francisca Maria Garfunkel Rischibieter",
@@ -357,15 +226,14 @@
   ],
   "id": "e8dd8d39371d2",
   "firstSeen": "2026-11-29",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Praça do Expedicionário",
   "category": "Show",
-  "start": "2026-12-24",
+  "start": "2026-12-25",
   "end": "2027-01-06",
   "dates": [
-   "2026-12-24",
    "2026-12-25",
    "2026-12-26",
    "2026-12-27",
@@ -394,7 +262,7 @@
     "source": "Prefeitura de Curitiba",
     "title": "Praça do Expedicionário",
     "url": "https://guia.curitiba.pr.gov.br/evento/praca-do-expedicionario/11933",
-    "start": "2026-12-24",
+    "start": "2026-12-25",
     "end": "2027-01-06",
     "time": "19h",
     "venue": "Praça do Expedicionário",
@@ -408,15 +276,14 @@
   ],
   "id": "e8c19b317dd6b",
   "firstSeen": "2026-11-26",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Estações de Luz",
   "category": "Feira/Exposição",
-  "start": "2026-12-24",
+  "start": "2026-12-25",
   "end": "2027-01-06",
   "dates": [
-   "2026-12-24",
    "2026-12-25",
    "2026-12-26",
    "2026-12-27",
@@ -445,7 +312,7 @@
     "source": "Prefeitura de Curitiba",
     "title": "Estações de Luz",
     "url": "https://guia.curitiba.pr.gov.br/evento/estacoes-de-luz/11923",
-    "start": "2026-12-24",
+    "start": "2026-12-25",
     "end": "2027-01-06",
     "time": "19h",
     "venue": "Estações-Tubo",
@@ -459,15 +326,14 @@
   ],
   "id": "e6b89e81e2ff5",
   "firstSeen": "2026-11-26",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Natal no Sesc da Esquina 2026",
   "category": "Show",
-  "start": "2026-12-24",
+  "start": "2026-12-25",
   "end": "2027-01-06",
   "dates": [
-   "2026-12-24",
    "2026-12-25",
    "2026-12-26",
    "2026-12-27",
@@ -496,7 +362,7 @@
     "source": "Prefeitura de Curitiba",
     "title": "Natal no Sesc da Esquina 2026",
     "url": "https://guia.curitiba.pr.gov.br/evento/natal-no-sesc-da-esquina-2026/11917",
-    "start": "2026-12-24",
+    "start": "2026-12-25",
     "end": "2027-01-06",
     "time": "19h",
     "venue": "Sesc da Esquina",
@@ -510,15 +376,14 @@
   ],
   "id": "e35dcf55936dc",
   "firstSeen": "2026-11-26",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Entre Vitrines, Cartas para o Futuro",
   "category": "Feira/Exposição",
-  "start": "2026-12-24",
+  "start": "2026-12-25",
   "end": "2027-01-06",
   "dates": [
-   "2026-12-24",
    "2026-12-25",
    "2026-12-26",
    "2026-12-27",
@@ -547,7 +412,7 @@
     "source": "Prefeitura de Curitiba",
     "title": "Entre Vitrines, Cartas para o Futuro",
     "url": "https://guia.curitiba.pr.gov.br/evento/entre-vitrines-cartas-para-o-futuro/12090",
-    "start": "2026-12-24",
+    "start": "2026-12-25",
     "end": "2027-01-06",
     "time": "9h",
     "venue": "Estabelecimentos Participantes",
@@ -561,15 +426,14 @@
   ],
   "id": "e8700be32db7a",
   "firstSeen": "2026-11-26",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Praça Santos Andrade - Um Grande Circuito de Natal",
   "category": "Show",
-  "start": "2026-12-24",
+  "start": "2026-12-25",
   "end": "2027-01-06",
   "dates": [
-   "2026-12-24",
    "2026-12-25",
    "2026-12-26",
    "2026-12-27",
@@ -598,7 +462,7 @@
     "source": "Prefeitura de Curitiba",
     "title": "Praça Santos Andrade - Um Grande Circuito de Natal",
     "url": "https://guia.curitiba.pr.gov.br/evento/praca-santos-andrade-um-grande-circuito-de-natal/11890",
-    "start": "2026-12-24",
+    "start": "2026-12-25",
     "end": "2027-01-06",
     "time": "20h",
     "venue": "Praça Santos Andrade",
@@ -612,15 +476,14 @@
   ],
   "id": "e3e75db505525",
   "firstSeen": "2026-11-26",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "O Grande Natal Baviera 2026",
   "category": "Show",
-  "start": "2026-12-24",
+  "start": "2026-12-25",
   "end": "2027-01-06",
   "dates": [
-   "2026-12-24",
    "2026-12-25",
    "2026-12-26",
    "2026-12-27",
@@ -649,7 +512,7 @@
     "source": "Prefeitura de Curitiba",
     "title": "O Grande Natal Baviera 2026",
     "url": "https://guia.curitiba.pr.gov.br/evento/o-grande-natal-baviera-2026/11947",
-    "start": "2026-12-24",
+    "start": "2026-12-25",
     "end": "2027-01-06",
     "time": "",
     "venue": "Restaurante Baviera e Palacete by Baviera",
@@ -663,15 +526,14 @@
   ],
   "id": "efd50439ea966",
   "firstSeen": "2026-11-29",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Concurso de Vitrinismo",
   "category": "Feira/Exposição",
-  "start": "2026-12-24",
+  "start": "2026-12-25",
   "end": "2027-01-06",
   "dates": [
-   "2026-12-24",
    "2026-12-25",
    "2026-12-26",
    "2026-12-27",
@@ -700,7 +562,7 @@
     "source": "Prefeitura de Curitiba",
     "title": "Concurso de Vitrinismo",
     "url": "https://guia.curitiba.pr.gov.br/evento/concurso-de-vitrinismo/11935",
-    "start": "2026-12-24",
+    "start": "2026-12-25",
     "end": "2027-01-06",
     "time": "",
     "venue": "Estabelecimentos Participantes",
@@ -714,15 +576,14 @@
   ],
   "id": "eee74f286ae5b",
   "firstSeen": "2026-11-26",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Árvore de Natal do Centro Cívico",
   "category": "Feira/Exposição",
-  "start": "2026-12-24",
+  "start": "2026-12-25",
   "end": "2027-01-06",
   "dates": [
-   "2026-12-24",
    "2026-12-25",
    "2026-12-26",
    "2026-12-27",
@@ -751,7 +612,7 @@
     "source": "Prefeitura de Curitiba",
     "title": "Árvore de Natal do Centro Cívico",
     "url": "https://guia.curitiba.pr.gov.br/evento/arvore-de-natal-do-centro-civico/11862",
-    "start": "2026-12-24",
+    "start": "2026-12-25",
     "end": "2027-01-06",
     "time": "19h",
     "venue": "Rotatória da Avenida Cândido de Abreu",
@@ -765,15 +626,14 @@
   ],
   "id": "ea0ddc3ea80f7",
   "firstSeen": "2026-11-29",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Exposição de obras: Por Onde Passam os Olhos: Cartografia Sensível do Bosque",
   "category": "Feira/Exposição",
-  "start": "2026-12-24",
+  "start": "2026-12-25",
   "end": "2027-01-30",
   "dates": [
-   "2026-12-24",
    "2026-12-25",
    "2026-12-26",
    "2026-12-27",
@@ -826,7 +686,7 @@
     "source": "Prefeitura de Curitiba",
     "title": "Exposição de obras: Por Onde Passam os Olhos: Cartografia Sensível do Bosque",
     "url": "https://guia.curitiba.pr.gov.br/evento/exposicao-de-obras-por-onde-passam-os-olhos-cartografia-sensivel-do-bosque/11804",
-    "start": "2026-12-24",
+    "start": "2026-12-25",
     "end": "2027-01-30",
     "time": "8h30",
     "venue": "Casa da Leitura Nair de Macedo",
@@ -840,12 +700,12 @@
   ],
   "id": "e70bc391c480b",
   "firstSeen": "2026-11-26",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Romeu Paulo da Costa - O olhar construído",
   "category": "Feira/Exposição",
-  "start": "2026-12-24",
+  "start": "2026-12-25",
   "end": "2027-12-30",
   "dates": [],
   "time": "9h",
@@ -862,7 +722,7 @@
     "source": "Prefeitura de Curitiba",
     "title": "Romeu Paulo da Costa - O olhar construído",
     "url": "https://guia.curitiba.pr.gov.br/evento/romeu-paulo-da-costa-o-olhar-construido/11378",
-    "start": "2026-12-24",
+    "start": "2026-12-25",
     "end": "2027-12-30",
     "time": "9h",
     "venue": "Casa Romário Martins",
@@ -876,15 +736,14 @@
   ],
   "id": "ea1161912527e",
   "firstSeen": "2026-11-26",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Parque Mikewood",
   "category": "Infantil",
-  "start": "2026-12-24",
+  "start": "2026-12-25",
   "end": "2027-01-31",
   "dates": [
-   "2026-12-24",
    "2026-12-25",
    "2026-12-26",
    "2026-12-27",
@@ -938,7 +797,7 @@
     "source": "Disk Ingressos",
     "title": "Parque Mikewood",
     "url": "https://www.diskingressos.com.br/grupo/3404",
-    "start": "2026-12-24",
+    "start": "2026-12-25",
     "end": "2027-01-31",
     "time": "",
     "venue": "Parque Mikewood",
@@ -951,15 +810,14 @@
   ],
   "id": "e3b59ed810cf7",
   "firstSeen": "2026-10-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Experiencia Música e Natureza",
   "category": "Show",
-  "start": "2026-12-24",
+  "start": "2026-12-25",
   "end": "2026-12-31",
   "dates": [
-   "2026-12-24",
    "2026-12-25",
    "2026-12-26",
    "2026-12-27",
@@ -982,7 +840,7 @@
     "source": "Disk Ingressos",
     "title": "Experiencia Música e Natureza",
     "url": "https://www.diskingressos.com.br/grupo/2601",
-    "start": "2026-12-24",
+    "start": "2026-12-25",
     "end": "2026-12-31",
     "time": "",
     "venue": "Parque Jaime Lerner",
@@ -995,18 +853,18 @@
   ],
   "id": "ecd0bdcb775ba",
   "firstSeen": "2026-11-07",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
-  "title": "Natalzão dos nortistas",
+  "title": "Tournée smart dave Curitiba",
   "category": "Show",
-  "start": "2026-12-24",
-  "end": "2026-12-24",
+  "start": "2026-12-25",
+  "end": "2026-12-25",
   "dates": [
-   "2026-12-24"
+   "2026-12-25"
   ],
-  "time": "22h",
-  "venue": "R. Francisco Derosso, 117",
+  "time": "21h",
+  "venue": "PLAY MUSIC CWB",
   "address": "",
   "image": "",
   "price": "",
@@ -1015,112 +873,29 @@
   ],
   "originals": [
    {
-    "oid": "sy:3608049",
+    "oid": "sy:3653977",
     "source": "Sympla",
-    "title": "NATALZÃO DOS NORTISTAS 2 EDIÇÃO",
-    "url": "https://www.sympla.com.br/evento/natalzao-dos-nortistas-2-edicao/3608049",
-    "start": "2026-12-24",
-    "end": "2026-12-24",
-    "time": "22h",
-    "venue": "R. Francisco Derosso, 117",
+    "title": "Tournée smart dave Curitiba",
+    "url": "https://www.sympla.com.br/evento/tournee-smart-dave-curitiba/3653977",
+    "start": "2026-12-25",
+    "end": "2026-12-25",
+    "time": "21h",
+    "venue": "PLAY MUSIC CWB",
     "address": "",
     "image": "",
     "category": "Show",
     "price": "",
-    "firstSeen": "2026-10-17"
-   },
-   {
-    "oid": "sy:3629079",
-    "source": "Sympla",
-    "title": "NATALZAO DOS NORTISTAS 2° EDIÇÃO",
-    "url": "https://www.sympla.com.br/evento/natalzao-dos-nortistas-2deg-edicao/3629079",
-    "start": "2026-12-24",
-    "end": "2026-12-24",
-    "time": "22h",
-    "venue": "New line club",
-    "address": "",
-    "image": "",
-    "category": "Show",
-    "price": "",
-    "firstSeen": "2026-12-23"
-   },
-   {
-    "oid": "sy:3649474",
-    "source": "Sympla",
-    "title": "Natalzão dos nortistas",
-    "url": "https://www.sympla.com.br/evento/natalzao-dos-nortistas/3649474",
-    "start": "2026-12-24",
-    "end": "2026-12-24",
-    "time": "22h",
-    "venue": "New line club",
-    "address": "",
-    "image": "",
-    "category": "Show",
-    "price": "",
-    "firstSeen": "2026-12-23"
+    "firstSeen": "2026-11-13"
    }
   ],
-  "id": "e3913db1c9f04",
-  "firstSeen": "2026-10-17",
-  "updated": "2026-12-24"
- },
- {
-  "title": "Jantar de Natal - Grand Mercure Curitiba Rayon",
-  "category": "Gastronomia",
-  "start": "2026-12-24",
-  "end": "2026-12-31",
-  "dates": [
-   "2026-12-24",
-   "2026-12-31"
-  ],
-  "time": "19h",
-  "venue": "Hotel Grand Mercura Curitiba Rayon",
-  "address": "",
-  "image": "",
-  "price": "",
-  "sources": [
-   "Sympla"
-  ],
-  "originals": [
-   {
-    "oid": "sy:3611384",
-    "source": "Sympla",
-    "title": "Jantar de Natal - Grand Mercure Curitiba Rayon",
-    "url": "https://www.sympla.com.br/evento/jantar-de-natal-grand-mercure-curitiba-rayon/3611384",
-    "start": "2026-12-24",
-    "end": "2026-12-24",
-    "time": "19h",
-    "venue": "Hotel Grand Mercura Curitiba Rayon",
-    "address": "",
-    "image": "",
-    "category": "Gastronomia",
-    "price": "",
-    "firstSeen": "2026-10-17"
-   },
-   {
-    "oid": "sy:3616132",
-    "source": "Sympla",
-    "title": "Antes da Virada: Jantar de Réveillon no Grand Mercure Curitiba Rayon",
-    "url": "https://www.sympla.com.br/evento/antes-da-virada-jantar-de-reveillon-no-grand-mercure-curitiba-rayon/3616132",
-    "start": "2026-12-31",
-    "end": "2026-12-31",
-    "time": "19h",
-    "venue": "Hotel Grand Mercura Curitiba Rayon",
-    "address": "",
-    "image": "",
-    "category": "Gastronomia",
-    "price": "",
-    "firstSeen": "2026-12-23"
-   }
-  ],
-  "id": "e34f568a98050",
-  "firstSeen": "2026-10-17",
-  "updated": "2026-12-24"
+  "id": "ef75b685a06a5",
+  "firstSeen": "2026-11-13",
+  "updated": "2026-12-25"
  },
  {
   "title": "Invasão Alien (Curitiba)",
   "category": "Feira/Exposição",
-  "start": "2026-12-24",
+  "start": "2026-12-25",
   "end": "2027-02-28",
   "dates": [],
   "time": "",
@@ -1137,7 +912,7 @@
     "source": "Sympla",
     "title": "INVASÃO ALIEN (CURITIBA)",
     "url": "https://www.sympla.com.br/evento/invasao-alien-curitiba/3656946",
-    "start": "2026-12-24",
+    "start": "2026-12-25",
     "end": "2027-02-28",
     "time": "",
     "venue": "Jockey Plaza Shopping",
@@ -1150,15 +925,14 @@
   ],
   "id": "e72db1607fa64",
   "firstSeen": "2026-11-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Tchê Garotos No Santa Marta Bar 21/01",
   "category": "Show",
-  "start": "2026-12-24",
+  "start": "2026-12-25",
   "end": "2027-01-21",
   "dates": [
-   "2026-12-24",
    "2026-12-25",
    "2026-12-26",
    "2026-12-27",
@@ -1202,7 +976,7 @@
     "source": "Sympla",
     "title": "TCHÊ GAROTOS NO SANTA MARTA BAR 21/01",
     "url": "https://www.sympla.com.br/evento/tche-garotos-no-santa-marta-bar-21-01/3689641",
-    "start": "2026-12-24",
+    "start": "2026-12-25",
     "end": "2027-01-21",
     "time": "",
     "venue": "Santa Marta Bar",
@@ -1215,81 +989,82 @@
   ],
   "id": "ea830abe8d9e0",
   "firstSeen": "2026-12-24",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
-  "title": "Tournée smart dave Curitiba",
-  "category": "Show",
+  "title": "Natal Do Tangie",
+  "category": "Festa/Balada",
   "start": "2026-12-25",
   "end": "2026-12-25",
   "dates": [
    "2026-12-25"
   ],
-  "time": "21h",
-  "venue": "PLAY MUSIC CWB",
+  "time": "20h",
+  "venue": "Tangie Under Club",
   "address": "",
   "image": "",
   "price": "",
   "sources": [
-   "Sympla"
+   "Shotgun"
   ],
   "originals": [
    {
-    "oid": "sy:3653977",
-    "source": "Sympla",
-    "title": "Tournée smart dave Curitiba",
-    "url": "https://www.sympla.com.br/evento/tournee-smart-dave-curitiba/3653977",
+    "oid": "sg:natal-do-tangie",
+    "source": "Shotgun",
+    "title": "Natal Do Tangie",
+    "url": "https://shotgun.live/pt-br/events/natal-do-tangie",
     "start": "2026-12-25",
     "end": "2026-12-25",
-    "time": "21h",
-    "venue": "PLAY MUSIC CWB",
+    "time": "20h",
+    "venue": "Tangie Under Club",
     "address": "",
     "image": "",
-    "category": "Show",
+    "category": "Festa/Balada",
     "price": "",
-    "firstSeen": "2026-11-13"
+    "firstSeen": "2026-11-29"
    }
   ],
-  "id": "ef75b685a06a5",
-  "firstSeen": "2026-11-13",
-  "updated": "2026-12-24"
+  "id": "e3d56b61a1b6c",
+  "firstSeen": "2026-12-11",
+  "updated": "2026-12-25"
  },
  {
-  "title": "Tour Curitiba Sombria",
-  "category": "Feira/Exposição",
-  "start": "2026-12-26",
-  "end": "2026-12-26",
+  "title": "Natal Condor no Passeio Público",
+  "category": "Festa/Balada",
+  "start": "2026-12-25",
+  "end": "2026-12-25",
   "dates": [
-   "2026-12-26"
+   "2026-12-25"
   ],
-  "time": "",
-  "venue": "SAIDAS: PRAÇA JOÃO CÂNDIDO",
-  "address": "",
+  "time": "10h",
+  "venue": "Passeio Público",
+  "address": "Parque Passeio Público, 335",
   "image": "",
-  "price": "",
+  "price": "Gratuito",
   "sources": [
-   "Disk Ingressos"
+   "Teatro Guaíra"
   ],
   "originals": [
    {
-    "oid": "dk:2057-G",
-    "source": "Disk Ingressos",
-    "title": "TOUR CURITIBA SOMBRIA",
-    "url": "https://www.diskingressos.com.br/grupo/2057",
-    "start": "2026-12-26",
-    "end": "2026-12-26",
-    "time": "",
-    "venue": "SAIDAS: PRAÇA JOÃO CÂNDIDO",
-    "address": "",
+    "oid": "site:https://www.teatroguaira.pr.gov.br/Evento/Grande-Concerto-de-Natal-de-Curitiba-2026",
+    "source": "Teatro Guaíra",
+    "url": "https://www.teatroguaira.pr.gov.br/Evento/Grande-Concerto-de-Natal-de-Curitiba-2026",
+    "title": "Natal Condor no Passeio Público",
+    "start": "2026-12-25",
+    "end": "2026-12-25",
+    "time": "10h",
+    "venue": "Passeio Público",
+    "address": "Parque Passeio Público, 335",
     "image": "",
-    "category": "",
-    "price": "",
-    "firstSeen": "2026-12-15"
+    "category": "Festa/Balada",
+    "price": "Gratuito",
+    "carried": true,
+    "firstSeen": "2026-11-29"
    }
   ],
-  "id": "ec5ee21c2ebe4",
-  "firstSeen": "2026-12-15",
-  "updated": "2026-12-24"
+  "id": "ed652d5eaee17",
+  "firstSeen": "2026-12-25",
+  "updated": "2026-12-25"
  },
  {
   "title": "Distrito 1340 Apresenta: The Last Dance",
@@ -1326,7 +1101,44 @@
   ],
   "id": "ebdfc1f074d65",
   "firstSeen": "2026-12-11",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
+ },
+ {
+  "title": "Tour Curitiba Sombria",
+  "category": "Feira/Exposição",
+  "start": "2026-12-26",
+  "end": "2026-12-26",
+  "dates": [
+   "2026-12-26"
+  ],
+  "time": "",
+  "venue": "SAIDAS: PRAÇA JOÃO CÂNDIDO",
+  "address": "",
+  "image": "",
+  "price": "",
+  "sources": [
+   "Disk Ingressos"
+  ],
+  "originals": [
+   {
+    "oid": "dk:2057-G",
+    "source": "Disk Ingressos",
+    "title": "TOUR CURITIBA SOMBRIA",
+    "url": "https://www.diskingressos.com.br/grupo/2057",
+    "start": "2026-12-26",
+    "end": "2026-12-26",
+    "time": "",
+    "venue": "SAIDAS: PRAÇA JOÃO CÂNDIDO",
+    "address": "",
+    "image": "",
+    "category": "",
+    "price": "",
+    "firstSeen": "2026-12-15"
+   }
+  ],
+  "id": "ec5ee21c2ebe4",
+  "firstSeen": "2026-12-15",
+  "updated": "2026-12-25"
  },
  {
   "title": "Confraternização dos Amigos, Músicos & Sambistas.",
@@ -1363,7 +1175,7 @@
   ],
   "id": "e81370261a655",
   "firstSeen": "2026-11-25",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "ENQUANTO O CASAMENTO NÃO SEPARE com MARCO ZENNI / STAND UP COMEDY",
@@ -1416,7 +1228,7 @@
   ],
   "id": "e9c11f1c72820",
   "firstSeen": "2026-11-25",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "AC/DC Cover Oficial Dirty Jack (SP)",
@@ -1453,7 +1265,7 @@
   ],
   "id": "ee100f187c233",
   "firstSeen": "2026-12-08",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Sabadou! Stand Up De Natal / Stand Up Comedy",
@@ -1490,7 +1302,7 @@
   ],
   "id": "efde3f16794f9",
   "firstSeen": "2026-12-14",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Funkada Braba - 26/12",
@@ -1527,7 +1339,7 @@
   ],
   "id": "ed43de9caf350",
   "firstSeen": "2026-12-21",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Bye bye dezembro",
@@ -1564,7 +1376,7 @@
   ],
   "id": "e747bc0a2faca",
   "firstSeen": "2026-12-23",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Virada Paradisíaca 2027",
@@ -1617,7 +1429,44 @@
   ],
   "id": "e712db72f9577",
   "firstSeen": "2026-10-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
+ },
+ {
+  "title": "Antes da Virada: Jantar de Réveillon no Grand Mercure Curitiba Rayon",
+  "category": "Gastronomia",
+  "start": "2026-12-31",
+  "end": "2026-12-31",
+  "dates": [
+   "2026-12-31"
+  ],
+  "time": "19h",
+  "venue": "Hotel Grand Mercura Curitiba Rayon",
+  "address": "",
+  "image": "",
+  "price": "",
+  "sources": [
+   "Sympla"
+  ],
+  "originals": [
+   {
+    "oid": "sy:3616132",
+    "source": "Sympla",
+    "title": "Antes da Virada: Jantar de Réveillon no Grand Mercure Curitiba Rayon",
+    "url": "https://www.sympla.com.br/evento/antes-da-virada-jantar-de-reveillon-no-grand-mercure-curitiba-rayon/3616132",
+    "start": "2026-12-31",
+    "end": "2026-12-31",
+    "time": "19h",
+    "venue": "Hotel Grand Mercura Curitiba Rayon",
+    "address": "",
+    "image": "",
+    "category": "Gastronomia",
+    "price": "",
+    "firstSeen": "2026-12-23"
+   }
+  ],
+  "id": "e34f568a98050",
+  "firstSeen": "2026-10-17",
+  "updated": "2026-12-25"
  },
  {
   "title": "Réveillon Madá 2027",
@@ -1654,7 +1503,7 @@
   ],
   "id": "eb9367544c590",
   "firstSeen": "2026-10-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Reveillon Rock Party 2027",
@@ -1691,7 +1540,7 @@
   ],
   "id": "ef2cb7a9d15a8",
   "firstSeen": "2026-12-07",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Almanac Réveillon 2027",
@@ -1728,7 +1577,7 @@
   ],
   "id": "eb104a7ef5ac4",
   "firstSeen": "2026-10-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Virada 2027 - Raveon | Soma Galeria",
@@ -1765,7 +1614,7 @@
   ],
   "id": "e96493872923a",
   "firstSeen": "2026-12-12",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Virada No Vu 2027 Com 2h De Open Bar",
@@ -1802,7 +1651,7 @@
   ],
   "id": "e714c03d2680d",
   "firstSeen": "2026-12-12",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "AFTER REVEILLON PARTY - Baile da ressaca",
@@ -1839,7 +1688,44 @@
   ],
   "id": "e05b31b93a71d",
   "firstSeen": "2026-12-02",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
+ },
+ {
+  "title": "Tomale",
+  "category": "Festa/Balada",
+  "start": "2027-01-07",
+  "end": "2027-01-07",
+  "dates": [
+   "2027-01-07"
+  ],
+  "time": "19h",
+  "venue": "Rua Trajano Reis, 351 - São Francisco, Curitiba - PR, 80510-220, Brasil",
+  "address": "",
+  "image": "",
+  "price": "",
+  "sources": [
+   "Shotgun"
+  ],
+  "originals": [
+   {
+    "oid": "sg:tomale",
+    "source": "Shotgun",
+    "title": "Tomale",
+    "url": "https://shotgun.live/pt-br/events/tomale",
+    "start": "2027-01-07",
+    "end": "2027-01-07",
+    "time": "19h",
+    "venue": "Rua Trajano Reis, 351 - São Francisco, Curitiba - PR, 80510-220, Brasil",
+    "address": "",
+    "image": "",
+    "category": "Festa/Balada",
+    "price": "",
+    "firstSeen": "2026-12-25"
+   }
+  ],
+  "id": "e7e9bb537214c",
+  "firstSeen": "2026-12-25",
+  "updated": "2026-12-25"
  },
  {
   "title": "Meu Pai é Radialista",
@@ -1886,7 +1772,7 @@
   ],
   "id": "e69407033e770",
   "firstSeen": "2026-12-06",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Tnt",
@@ -1923,7 +1809,7 @@
   ],
   "id": "e529f54e5c9e4",
   "firstSeen": "2026-12-24",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "CONVERSANDO BESTEIRA com ERINALDO NOBRE E GABRIEL MENDES / STAND UP COMEDY",
@@ -1960,7 +1846,7 @@
   ],
   "id": "e87703785c86f",
   "firstSeen": "2026-12-15",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Grand Opening: Petroski",
@@ -1997,7 +1883,7 @@
   ],
   "id": "ee523ebd54cd4",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Fatsync - Opening 2027",
@@ -2050,7 +1936,7 @@
   ],
   "id": "e2d94bb1389bc",
   "firstSeen": "2026-12-07",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Afrodisíaco",
@@ -2087,7 +1973,7 @@
   ],
   "id": "ef20bab5aef58",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Curso de Verão: Danza Mais",
@@ -2142,7 +2028,7 @@
   ],
   "id": "e9942fa04e53d",
   "firstSeen": "2026-12-15",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Vale da Música ‒ Circuito OFF da 44° Oficina de Música de Curitiba",
@@ -2591,7 +2477,7 @@
   ],
   "id": "ebbfddea7c906",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "De Beethoven A Jobim: A Universalidade Da Música",
@@ -2645,7 +2531,7 @@
   ],
   "id": "ef74af3b4c4d6",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Restaurante Nina ‒ Circuito OFF da 44° Oficina De Música de Curitiba",
@@ -2768,7 +2654,7 @@
   ],
   "id": "e6cdd3694d120",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Don Max - Circuito OFF da 44° Oficina de Música de Curitiba",
@@ -2891,7 +2777,7 @@
   ],
   "id": "ed0c2fcfd36ce",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "CONCERTO E CERIMÔNIA DE ABERTURA DA 44ª OFICINA DE MÚSICA DE CURITIBA",
@@ -2928,7 +2814,7 @@
   ],
   "id": "e546d754186f8",
   "firstSeen": "2026-12-15",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Palestra: Emergência Climática e o PlanClima de Curitiba - Com Felipe Maia Ehme, Diretor do Departamento de Mudanças Climáticas da SMMA",
@@ -2966,7 +2852,7 @@
   ],
   "id": "ea1e180c896bb",
   "firstSeen": "2026-12-18",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "COLLAB MUSICAL - Circuito OFF da 44ª Oficina de Música de Curitiba",
@@ -3021,7 +2907,7 @@
   ],
   "id": "e94992abf52c9",
   "firstSeen": "2026-12-18",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Koyaanisqatsi - Mostra Philip Glass – 90 Anos: “O Som Que Hipnotiza O Cinema”",
@@ -3212,7 +3098,7 @@
   ],
   "id": "e0254ee609cec",
   "firstSeen": "2026-12-18",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Sotak Comfusion Family",
@@ -3250,7 +3136,7 @@
   ],
   "id": "ed15e905519b0",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Música De Câmara Navona Ensemble – Vozes Da Hungria",
@@ -3373,7 +3259,7 @@
   ],
   "id": "ea22f5d914d73",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Senhora Da Canção: Brejeiras Cantam Ivone Lara – Participação Especial Áurea Martins",
@@ -3459,7 +3345,7 @@
   ],
   "id": "ef33039754e78",
   "firstSeen": "2026-12-15",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Casa Bambuê - Circuito OFF da 44° Oficina de Música de Curitiba",
@@ -3582,7 +3468,7 @@
   ],
   "id": "e5dfa3170e754",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Tributo A Tom Jobim: 100 Anos Do Maestro Soberano – Oabc Convida Daniel Jobim E Kell Smith",
@@ -3668,7 +3554,7 @@
   ],
   "id": "e5783dfe253fe",
   "firstSeen": "2026-12-15",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Quintal do Monge ‒ Circuito OFF da 44° Oficina De Música de Curitiba",
@@ -3740,7 +3626,7 @@
   ],
   "id": "ee6305d5f5421",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Purple Cat ‒ Circuito OFF da 44° Oficina De Música de Curitiba",
@@ -3878,7 +3764,7 @@
   ],
   "id": "e56d3c5774ee6",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Macro Bar e Pista ‒ Circuito OFF da 44ª Oficina de Música de Curitiba",
@@ -3982,7 +3868,7 @@
   ],
   "id": "e4ff6ad84e660",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Circuito OFF com Bruna Lucchesi",
@@ -4019,7 +3905,7 @@
   ],
   "id": "e4627f240a36b",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Quinta Roots - Baile de Forró Especial Ano Novo",
@@ -4056,7 +3942,7 @@
   ],
   "id": "eb411f72e3ee2",
   "firstSeen": "2026-12-23",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Oficina de plantio de flores - Crianças a partir de 8 anos",
@@ -4094,7 +3980,7 @@
   ],
   "id": "ec0df3017d91a",
   "firstSeen": "2026-12-18",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Maracatu Aroeira",
@@ -4132,7 +4018,7 @@
   ],
   "id": "ed5022f2ffdc7",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Forró De Maravilha – Tem Mulher No Forró",
@@ -4170,7 +4056,7 @@
   ],
   "id": "e5699acebc532",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Vestígios De Um Circo: Entre Alhures E Antanho",
@@ -4256,7 +4142,7 @@
   ],
   "id": "ef19004a83a82",
   "firstSeen": "2026-12-15",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Volte Às Raízes – Djambi E A Orquestra À Base De Sopro De Curitiba",
@@ -4342,7 +4228,7 @@
   ],
   "id": "e45a688cb45a7",
   "firstSeen": "2026-12-15",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Bicicletaria Cultural ‒ Circuito OFF da 44° Oficina De Música de Curitiba",
@@ -4380,7 +4266,7 @@
   ],
   "id": "eb179f8ae8a5c",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Porão Cavalo Baio ‒ Circuito OFF da 44ª Oficina de Música de Curitiba",
@@ -4486,7 +4372,7 @@
   ],
   "id": "eab1f6a93562d",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Tranquilo Apresenta Marcelo Tofani Convida Fbc - Curitiba (Pr)",
@@ -4539,7 +4425,7 @@
   ],
   "id": "e2110e26fc565",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Circuito OFF com Bia Goes e José Gobbo",
@@ -4576,7 +4462,7 @@
   ],
   "id": "ec4f6bf1050dc",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Do You Wanna Funk: MC Du Black",
@@ -4613,7 +4499,7 @@
   ],
   "id": "e18357922b964",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "House Society",
@@ -4650,7 +4536,7 @@
   ],
   "id": "eef76023f5cbc",
   "firstSeen": "2026-12-15",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Cine Luz - ELIS E TOM, SÓ TINHA DE SER COM VOCÊ",
@@ -4722,7 +4608,7 @@
   ],
   "id": "e7ff6ce5164b3",
   "firstSeen": "2026-12-19",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Camerata Utfpr Apresenta: Vivaldi Ao Ar Livre",
@@ -4760,7 +4646,7 @@
   ],
   "id": "e3610af4789f9",
   "firstSeen": "2026-12-18",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Tupi Pererê Conta E Canta",
@@ -4798,7 +4684,7 @@
   ],
   "id": "e959b3738ca74",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "MÚSICA ANTIGA - Júlia Abdalla & Ensemble",
@@ -4836,7 +4722,7 @@
   ],
   "id": "e98472030dfa0",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Aula de equilíbrio sobre bicicleta - Com Fernando Rosenbaum",
@@ -4874,7 +4760,7 @@
   ],
   "id": "e0dde8556bc5e",
   "firstSeen": "2026-12-18",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Carminha Canta João Lopes",
@@ -4912,7 +4798,7 @@
   ],
   "id": "e635d81c12ada",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Nhac-Nhoc - Circuito OFF da 44° Oficina de Música de Curitiba",
@@ -4967,7 +4853,7 @@
   ],
   "id": "e05e7752a9d27",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Nada Bar ‒ Circuito OFF da 44° Oficina De Música de Curitiba",
@@ -5039,7 +4925,7 @@
   ],
   "id": "e6edb23ecac84",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Música Antiga - Recital De Órgão: Obras De Johann Sebastian Bach",
@@ -5077,7 +4963,7 @@
   ],
   "id": "e92d71bc336c4",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Música Antiga - Concerto “As Nações - Trio Sonatas",
@@ -5115,7 +5001,7 @@
   ],
   "id": "e51a767eb8e44",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Recital Do Núcleo De Ópera Cumunitária De Curitiba",
@@ -5153,7 +5039,7 @@
   ],
   "id": "e9b1d01e43eae",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Sons Da Irlanda – Música Irlandesa E Celta Com Ana Cardon E Ríona Ní Chonbhuí",
@@ -5191,7 +5077,7 @@
   ],
   "id": "e61b0a1966acc",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Do Carimbó Ao Chamamé – Edu Ribeiro & Ary Colares + Quarteto Poty",
@@ -5277,7 +5163,7 @@
   ],
   "id": "eb90e6faad025",
   "firstSeen": "2026-12-15",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Villa Sonora ‒ Circuito OFF da 44° Oficina De Música de Curitiba",
@@ -5315,7 +5201,7 @@
   ],
   "id": "ef7ff725279c6",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Brasil Nativo Produções ‒ Circuito OFF da 44° Oficina De Música de Curitiba",
@@ -5387,7 +5273,7 @@
   ],
   "id": "e01a35d6dc310",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Carmina Burana De Carl Orff",
@@ -5457,7 +5343,7 @@
   ],
   "id": "e07d6f9807be4",
   "firstSeen": "2026-12-15",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Palco dos 5 Sentidos ‒ Circuito OFF da 44ª Oficina de Música de Curitiba",
@@ -5495,7 +5381,7 @@
   ],
   "id": "e7c386749bf39",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "94A Showcase",
@@ -5548,7 +5434,7 @@
   ],
   "id": "e0324ed99bc85",
   "firstSeen": "2026-12-15",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Horizonte",
@@ -5586,7 +5472,7 @@
   ],
   "id": "e31879d378727",
   "firstSeen": "2026-11-25",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Arte na Villa - 16 de janeiro de 2027.",
@@ -5623,7 +5509,7 @@
   ],
   "id": "ecd4bf97fc9a1",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Bio Dementia",
@@ -5660,7 +5546,7 @@
   ],
   "id": "e2fda269102ef",
   "firstSeen": "2026-12-19",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Pirates Summer: Dreysson Rodrigues",
@@ -5697,7 +5583,7 @@
   ],
   "id": "eb65f7874259b",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Entendida: Epidemia Da Dança",
@@ -5734,7 +5620,7 @@
   ],
   "id": "eee278282af07",
   "firstSeen": "2026-12-13",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Cinema Em Concerto – Com A Orquestra Uninter",
@@ -5772,7 +5658,7 @@
   ],
   "id": "e0eed34d4c4de",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Apresentação dos alunos participantes das práticas de Música Popular Brasileira",
@@ -5810,7 +5696,7 @@
   ],
   "id": "e9f2643620c4b",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Música Antiga Capelle - Musica Poética Retórica E Afetos Na Música Germânica",
@@ -5848,7 +5734,7 @@
   ],
   "id": "e9c380b65bc05",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Bicicletando",
@@ -5886,7 +5772,7 @@
   ],
   "id": "ef27ffb0d1c10",
   "firstSeen": "2026-12-18",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Soma Galeria  ‒ Circuito OFF da 44° Oficina De Música de Curitiba",
@@ -5924,7 +5810,7 @@
   ],
   "id": "e899c8b724329",
   "firstSeen": "2026-12-18",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Forró De Maravilha - Tem Mulher No Forró",
@@ -5962,7 +5848,7 @@
   ],
   "id": "e66bbd2335171",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Música Antiga Kammerstyl – Núcleo De Música De Câmara Barroca (Embap/Unespar)",
@@ -6000,7 +5886,7 @@
   ],
   "id": "e5565b1a1258e",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Show Grupo Velhos Amigos - Samba Da Velha Guarda Da Vila",
@@ -6038,7 +5924,7 @@
   ],
   "id": "e0dafc681c7fb",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "ORQUESTRA SINFÔNICA DA 44ª OFICINA DE MÚSICA DE CURITIBA",
@@ -6076,7 +5962,7 @@
   ],
   "id": "e41df00212cd5",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Show Do Grupo Jumpjazz",
@@ -6114,7 +6000,7 @@
   ],
   "id": "e2d9daa92830d",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Palavra Cantada - Participação Especial Progama Musicar",
@@ -6168,7 +6054,7 @@
   ],
   "id": "e9c95e1772375",
   "firstSeen": "2026-12-15",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Coletivo PIANOVERO: Ouvir Estrelas",
@@ -6206,7 +6092,7 @@
   ],
   "id": "ec2a22b3385fd",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Cine Luz - Gonzaga – De pai para filho",
@@ -6244,7 +6130,7 @@
   ],
   "id": "e81cbd2f14077",
   "firstSeen": "2026-12-19",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Prensa Café ‒ Circuito OFF da 44° Oficina de Música de Curitiba",
@@ -6316,7 +6202,7 @@
   ],
   "id": "e4f94fbe48a07",
   "firstSeen": "2026-12-19",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Nós Em Voz",
@@ -6354,7 +6240,7 @@
   ],
   "id": "e65c90958a853",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Concerto Dos Professores De Música Antiga",
@@ -6392,7 +6278,7 @@
   ],
   "id": "e6ea6e74161b5",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Espetáculo Já Que Sou Brasileiro – 10 Anos Em Cena",
@@ -6478,7 +6364,7 @@
   ],
   "id": "e04e828b6d103",
   "firstSeen": "2026-12-15",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Cataia Bar ‒ Circuito OFF da 44° Oficina De Música de Curitiba",
@@ -6516,7 +6402,7 @@
   ],
   "id": "e24a205beb8de",
   "firstSeen": "2026-12-18",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Palavra Cantada | 44ª Oficina De Música De Curitiba",
@@ -6553,7 +6439,7 @@
   ],
   "id": "ebaed346dca77",
   "firstSeen": "2026-12-18",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Biodiversão Com O Mago Jardineiro",
@@ -6591,7 +6477,7 @@
   ],
   "id": "e2d863014419a",
   "firstSeen": "2026-12-18",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Trilhas De Cinema Com A Big Belas Band",
@@ -6629,7 +6515,7 @@
   ],
   "id": "eda7dd8f01758",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Bloco De Pífanos De Curitiba",
@@ -6667,7 +6553,7 @@
   ],
   "id": "e97f0144316a7",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Davi Sartori Revive Tenório Jr.",
@@ -6705,7 +6591,7 @@
   ],
   "id": "ee680f1789992",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Bastidores E Canções: Histórias Da Música Brasileira Com Nelson Motta",
@@ -6775,7 +6661,7 @@
   ],
   "id": "e52ffea520ac5",
   "firstSeen": "2026-12-15",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Forró, Fé E Verdade – Chambinho Do Acordeon. Participação: Ruan Vaqueirinho",
@@ -6861,7 +6747,7 @@
   ],
   "id": "e1783fba825d8",
   "firstSeen": "2026-12-15",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Circuito OFF com Breno Ruiz",
@@ -6898,7 +6784,7 @@
   ],
   "id": "e6efdbfcd6398",
   "firstSeen": "2026-12-18",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Visita guiada ao Hipervisor Curitiba - Com Karin Nohara Carstens Gomes",
@@ -6936,7 +6822,7 @@
   ],
   "id": "e2aeae8362ab8",
   "firstSeen": "2026-12-18",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Música Antiga Recital De Cravo Jacques Ogg",
@@ -7008,7 +6894,7 @@
   ],
   "id": "e6718015ebfcd",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Recital De Canto",
@@ -7046,7 +6932,7 @@
   ],
   "id": "e2bd463b29a62",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Gabriel Schwartz – Folk-Bossa",
@@ -7084,7 +6970,7 @@
   ],
   "id": "e1f0f45ae6e75",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Noite Do Choro",
@@ -7170,7 +7056,7 @@
   ],
   "id": "ebb3e3264c0a9",
   "firstSeen": "2026-12-15",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Banda Lyra Curitibana Convida Sérgio Loroza",
@@ -7240,7 +7126,7 @@
   ],
   "id": "e62dfa41676ac",
   "firstSeen": "2026-12-15",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Música Antiga - All'Armi, Pensieri",
@@ -7278,7 +7164,7 @@
   ],
   "id": "e53ae88e76455",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Vivencia: Brincadeiras para criar cardume - Crianças de 3 a 8 anos",
@@ -7316,7 +7202,7 @@
   ],
   "id": "e5a81d50f7711",
   "firstSeen": "2026-12-18",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Bananeira Brass Band",
@@ -7354,7 +7240,7 @@
   ],
   "id": "e18152601f4bf",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Garibaldis E Sacis 28 Anos",
@@ -7392,7 +7278,7 @@
   ],
   "id": "e3fba456230d4",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Música Antiga - Recital De Cravo Em Homenagem A Roberto De Regina",
@@ -7430,7 +7316,7 @@
   ],
   "id": "e691d7abe8ba6",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Lívia Mattos Trio",
@@ -7468,7 +7354,7 @@
   ],
   "id": "ef1c65ee734f6",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Orquestra De Câmara De Curitiba",
@@ -7506,7 +7392,7 @@
   ],
   "id": "e0a108a2ab1ee",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Quem É De Sambar – Brasileirão Convida Marcos Sacramento",
@@ -7592,7 +7478,7 @@
   ],
   "id": "ef7e947161d27",
   "firstSeen": "2026-12-15",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Llama Bar - Circuito OFF da 44ª Oficina de Música de Curitiba",
@@ -7664,7 +7550,7 @@
   ],
   "id": "ecec9daf78919",
   "firstSeen": "2026-12-19",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Jokers Pub ‒ Circuito Off da 44° Oficina de Música de Curitiba",
@@ -7702,7 +7588,7 @@
   ],
   "id": "e0126e79c3938",
   "firstSeen": "2026-12-19",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Blitz – Turnê: As Aventuras Da Blitz",
@@ -7772,7 +7658,7 @@
   ],
   "id": "e339d54b2b0b3",
   "firstSeen": "2026-12-15",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Circuito OFF com Lari Finocchiaro e Thaïs Morell",
@@ -7809,7 +7695,7 @@
   ],
   "id": "e6d539261218e",
   "firstSeen": "2026-12-18",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Conhecendo as abelhas sem ferrão com Raoni Duarte",
@@ -7847,7 +7733,7 @@
   ],
   "id": "edba7f443e0eb",
   "firstSeen": "2026-12-18",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Noite Dos Professores De Mpb",
@@ -7885,7 +7771,7 @@
   ],
   "id": "eb3e0c6e77fe8",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Glauco Sölter – 40 Anos De Música",
@@ -7923,7 +7809,7 @@
   ],
   "id": "e1aab9eca0602",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "FEÉR TRATTORIA ‒ Circuito OFF da 44° Oficina De Música de Curitiba",
@@ -7995,7 +7881,7 @@
   ],
   "id": "e9c90dc321287",
   "firstSeen": "2026-12-19",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Os Garotin",
@@ -8065,7 +7951,7 @@
   ],
   "id": "e288b2a315072",
   "firstSeen": "2026-12-15",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "OSC – ORQUESTRA SINFÔNICA DE CURITIBA:  Sinfonia Jobim – The Lords on Stage",
@@ -8135,7 +8021,7 @@
   ],
   "id": "eb8788ab52195",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Circuito OFF com Ana Paula da Silva e Douglas Germano",
@@ -8172,7 +8058,7 @@
   ],
   "id": "eebe07c7d2d65",
   "firstSeen": "2026-12-20",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "O Baile - Rosa Armorial",
@@ -8210,7 +8096,7 @@
   ],
   "id": "efd1981ee8bb8",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Encerramento Da Classe De Música De Câmara",
@@ -8248,7 +8134,7 @@
   ],
   "id": "ecd7031fbb16f",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Oficina de Compostagem com Flávia de Sá Soto Maior",
@@ -8286,7 +8172,7 @@
   ],
   "id": "e15875ddbce22",
   "firstSeen": "2026-12-18",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Apresentação Dos Alunos Da Orquestra Armorial",
@@ -8324,7 +8210,7 @@
   ],
   "id": "e97445323891e",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Bombaião",
@@ -8362,7 +8248,7 @@
   ],
   "id": "ed4695a253b5a",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Rubia Divino – Show Liberdade",
@@ -8400,7 +8286,7 @@
   ],
   "id": "eab1aa9f6acf4",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Show “Garoto” – Marcel Powell E Daniel Migliavacca",
@@ -8438,7 +8324,7 @@
   ],
   "id": "e3ede72ca4371",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Clube Recreativo Dom Pedro II  ‒ Circuito OFF da 44° Oficina De Música de Curitiba",
@@ -8476,7 +8362,7 @@
   ],
   "id": "ef31b8cd5f09f",
   "firstSeen": "2026-12-19",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "BANDA SINFÔNICA DA 44ª OFICINA DE MÚSICA DE CURITIBA",
@@ -8530,7 +8416,7 @@
   ],
   "id": "e80fc2f693e90",
   "firstSeen": "2026-12-15",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Clubinho de Histórias",
@@ -8576,7 +8462,7 @@
   ],
   "id": "e07cb2dbdb076",
   "firstSeen": "2026-11-04",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Chapeuzinho Vermelho",
@@ -8631,7 +8517,7 @@
   ],
   "id": "e7d78dcc4e7f5",
   "firstSeen": "2026-12-23",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Nil Agra em \"40 anos, zero paciência\"",
@@ -8668,7 +8554,7 @@
   ],
   "id": "e0bfa40ade617",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Forró da Lua - 2027 - Lua Cheia de Janeiro",
@@ -8705,7 +8591,7 @@
   ],
   "id": "e411cddfcad36",
   "firstSeen": "2026-12-20",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Suco De Verão: DJ Matt D",
@@ -8742,7 +8628,7 @@
   ],
   "id": "e1925b374d43e",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "ANDERSON NOISE by NHOT TECHNO",
@@ -8779,7 +8665,7 @@
   ],
   "id": "e052ee553228c",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Candlelight: Vivaldi, As Quatro Estações",
@@ -8814,7 +8700,7 @@
   ],
   "id": "e39e76418ebb2",
   "firstSeen": "2026-10-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Candlelight: Tributo a Michael Jackson",
@@ -8851,7 +8737,7 @@
   ],
   "id": "e25c5b90836b0",
   "firstSeen": "2026-11-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Quarteto Alvorada",
@@ -8889,7 +8775,7 @@
   ],
   "id": "e27635fd0ccd2",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Encerramento Da Classe De Coro Infanto-Juvenil",
@@ -8927,7 +8813,7 @@
   ],
   "id": "e16774a5670f1",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Recital De Encerramento Da Classe De Piano",
@@ -8965,7 +8851,7 @@
   ],
   "id": "ea546f9a82259",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Música Antiga - Concerto De Encerramento Da Orquestra Armorial E Dança Barroca",
@@ -9019,7 +8905,7 @@
   ],
   "id": "e82246e6ec7c3",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Apresentação Dos Alunos De Mpb",
@@ -9057,7 +8943,7 @@
   ],
   "id": "e57c0bf165d6e",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Oficina de Kokedama de orquídeas com Iracema Bernardes",
@@ -9095,7 +8981,7 @@
   ],
   "id": "e6dfea891e796",
   "firstSeen": "2026-12-18",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Serra Acima Trio",
@@ -9133,7 +9019,7 @@
   ],
   "id": "ea5c16913385f",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Encerramento Das Classes  De Sopros Madeiras E Metais",
@@ -9171,7 +9057,7 @@
   ],
   "id": "e79b7ef498b8e",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Concerto De Encerramento Da Classe De Violão",
@@ -9209,7 +9095,7 @@
   ],
   "id": "e10025def5689",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Bloco De Pífanos De Curitiba",
@@ -9247,7 +9133,7 @@
   ],
   "id": "e94abc09420f0",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Concerto De Encerramento Da Orquestra De Cordas Da Oficina",
@@ -9285,7 +9171,7 @@
   ],
   "id": "ea7314cc63c2a",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Feira de trocas com Coletivo Lixo Zero",
@@ -9323,7 +9209,7 @@
   ],
   "id": "e1a2a33c36b0b",
   "firstSeen": "2026-12-18",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Encerramento da classe de composição",
@@ -9361,7 +9247,7 @@
   ],
   "id": "ea8ae6032c598",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Ana Lima Quarteto Apresenta: Em Tudo Vejo Amarelo",
@@ -9399,7 +9285,7 @@
   ],
   "id": "e7528749b5d34",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Encerramento Das Classes  De Cordas – Violinos, Violas, Violoncelos E Contrabaixos",
@@ -9437,7 +9323,7 @@
   ],
   "id": "ee198a72f866c",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Encerramento Da Classe De Ópera Estúdio - Ópera Don Giovanni De Wolfgang Amadeus Mozart",
@@ -9554,7 +9440,7 @@
   ],
   "id": "e52d81643bcc4",
   "firstSeen": "2026-12-15",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Show Da Rosa – Escola De Samba Rosa Do Povo",
@@ -9592,7 +9478,7 @@
   ],
   "id": "e0b776880aec0",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Espetáculo Brasileirinho No Morro",
@@ -9630,7 +9516,7 @@
   ],
   "id": "e7940d2a25e50",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "A História Do Acordeon – João Pedro Teixeira",
@@ -9668,7 +9554,7 @@
   ],
   "id": "ef5862daa5f12",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Concerto De Encerramento Mpb – Orquestras Da Oficina E Mariana Aydar",
@@ -9738,7 +9624,7 @@
   ],
   "id": "e90bde0fe73c4",
   "firstSeen": "2026-12-15",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Os Três Porquinhos",
@@ -9783,7 +9669,7 @@
   ],
   "id": "e0d0d552d1ba6",
   "firstSeen": "2026-10-23",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Summer Fest Reggae",
@@ -9820,7 +9706,7 @@
   ],
   "id": "eef589695a3b9",
   "firstSeen": "2026-12-08",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Revoada 360º",
@@ -9857,7 +9743,7 @@
   ],
   "id": "efd61345282a4",
   "firstSeen": "2026-12-23",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Pandora",
@@ -9894,7 +9780,7 @@
   ],
   "id": "e73973d177f0d",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Candlelight: Tributo a Linkin Park",
@@ -9931,7 +9817,7 @@
   ],
   "id": "ed9cb3b67d66e",
   "firstSeen": "2026-11-18",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Candlelight: Tributo a Phil Collins",
@@ -9968,7 +9854,7 @@
   ],
   "id": "eb8f00c5df47c",
   "firstSeen": "2026-11-25",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Cine Luz - MÚSICA INESPERADA",
@@ -10006,7 +9892,7 @@
   ],
   "id": "e7f68177594f2",
   "firstSeen": "2026-12-19",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Tupi Pererê Conta E Canta",
@@ -10044,7 +9930,7 @@
   ],
   "id": "eaab4cc43f725",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Orquestra De Metais E Percussão Gênesis",
@@ -10082,7 +9968,7 @@
   ],
   "id": "e1fae5c5bb998",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Viola E Cantoria – Rock Rural – Orquestra Viola E Cantoria",
@@ -10120,7 +10006,7 @@
   ],
   "id": "e0e6ff0925a57",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Música Antiga Ilex Ensemble - O Barroco Instrumental Português",
@@ -10158,7 +10044,7 @@
   ],
   "id": "e4784051f80de",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Duo Curityba - Violino E Piano - Tangos De Todas As Partes",
@@ -10196,7 +10082,7 @@
   ],
   "id": "e0f8704c9e309",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Rádio Caixinha De Condão - Caroline Casagrande – Luana Godin",
@@ -10234,7 +10120,7 @@
   ],
   "id": "efe84dbf18bec",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Mandala Folk",
@@ -10272,7 +10158,7 @@
   ],
   "id": "e11ec92e2a243",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Recital O Violão Através Dos Séculos Com Walmor Boza",
@@ -10310,7 +10196,7 @@
   ],
   "id": "e57b827e94a0e",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Encerramento Da Classe De Regência De Coro Adulto",
@@ -10348,7 +10234,7 @@
   ],
   "id": "e968c8d2ecad7",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Beatles Para Crianças – Meu Primeiro Show De Rock",
@@ -10386,7 +10272,7 @@
   ],
   "id": "ee45702ecc3e3",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "CONCERTO DE ENCERRAMENTO DA 44ª OFICINA DE MÚSICA DE CURITIBA ORQUESTRA E CORO SINFÔNICO",
@@ -10440,7 +10326,7 @@
   ],
   "id": "e906f7d3980cc",
   "firstSeen": "2026-12-15",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "COLÔNIA DE FÉRIAS MUSICAR - Regional Tatuquara",
@@ -10610,7 +10496,7 @@
   ],
   "id": "e7417bbe8a210",
   "firstSeen": "2026-12-18",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "The Symphony Of Expedition 33",
@@ -10647,7 +10533,7 @@
   ],
   "id": "ee913e08bf5e0",
   "firstSeen": "2026-11-04",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "VULTOS - diálogos com a eternidade",
@@ -10687,7 +10573,7 @@
   ],
   "id": "e43593dee4eab",
   "firstSeen": "2026-11-30",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Quadrado",
@@ -10724,7 +10610,7 @@
   ],
   "id": "e0b10a0e80657",
   "firstSeen": "2026-10-28",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Pink Lemonade By Trivø",
@@ -10761,7 +10647,7 @@
   ],
   "id": "ecc3cfcd0dc91",
   "firstSeen": "2026-12-15",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "\"EMBRULHA PRA VIAGEM\" ao Vivo",
@@ -10830,7 +10716,7 @@
   ],
   "id": "ee2f62c72fbd1",
   "firstSeen": "2026-10-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Smoke'N' Comedy Stand Up Comedy",
@@ -10899,7 +10785,7 @@
   ],
   "id": "e1c83cca56871",
   "firstSeen": "2026-11-28",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Pra Sempre Cringe | Curitiba/PR",
@@ -10936,7 +10822,7 @@
   ],
   "id": "ed8aa181bab72",
   "firstSeen": "2026-12-02",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "PERLA FLAMENCA TABLAO - Segunda Sessão 30-01-2027, 20h",
@@ -10988,7 +10874,7 @@
   ],
   "id": "e5c5ceb0a96b5",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "+55 Apresenta: MC Jacaré",
@@ -11025,7 +10911,7 @@
   ],
   "id": "e3cdcfcc6d5e2",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "TONACO by MUSAFIR",
@@ -11062,7 +10948,7 @@
   ],
   "id": "e6e9fba3898b6",
   "firstSeen": "2026-12-23",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Ensaios da Anitta 2027 - Curitiba",
@@ -11099,7 +10985,7 @@
   ],
   "id": "ef099fb783605",
   "firstSeen": "2026-10-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Tranquilo Apresenta Yoùn - Curitiba (Pr)",
@@ -11136,7 +11022,7 @@
   ],
   "id": "ef43205e83a8b",
   "firstSeen": "2026-12-11",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Turnê Dominguinho - Curitiba",
@@ -11204,7 +11090,7 @@
   ],
   "id": "e2d11f658d5a8",
   "firstSeen": "2026-10-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "25º BAILE DA RESSACA",
@@ -11241,7 +11127,7 @@
   ],
   "id": "e43fa5107a457",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Galactic Symphony",
@@ -11278,7 +11164,7 @@
   ],
   "id": "e73e12fc9c04b",
   "firstSeen": "2026-11-18",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Grandes Golpes do Interior #1: Sufffer, Pentelho, Escärro, Garra e Pedra por Pedra",
@@ -11315,7 +11201,7 @@
   ],
   "id": "edb2272969070",
   "firstSeen": "2026-12-23",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Comece A Andar E Voe",
@@ -11352,7 +11238,7 @@
   ],
   "id": "e7e1e40697087",
   "firstSeen": "2026-10-23",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Me Conte Uma Fofoca",
@@ -11405,7 +11291,7 @@
   ],
   "id": "e3966595138ff",
   "firstSeen": "2026-11-10",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Bloquinho da Mari CURITIBA",
@@ -11442,7 +11328,7 @@
   ],
   "id": "e21ac70bdb656",
   "firstSeen": "2026-11-26",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Candlelight: O Senhor dos Anéis",
@@ -11479,7 +11365,7 @@
   ],
   "id": "ef4592406b2b5",
   "firstSeen": "2026-11-12",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Cwb Festival - Edição Rj Vibes",
@@ -11532,7 +11418,7 @@
   ],
   "id": "ee079488b71c8",
   "firstSeen": "2026-11-30",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Andrea Vermont - a Arte de Viver",
@@ -11585,7 +11471,7 @@
   ],
   "id": "e8bc54efd76b2",
   "firstSeen": "2026-10-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Tokiodk",
@@ -11622,7 +11508,7 @@
   ],
   "id": "e810a5ea0e4f2",
   "firstSeen": "2026-12-06",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Mais Que Romântico de Verão",
@@ -11675,7 +11561,7 @@
   ],
   "id": "ea82e8e4587b2",
   "firstSeen": "2026-12-06",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Improvável",
@@ -11713,7 +11599,7 @@
   ],
   "id": "e9f0dccd56ba0",
   "firstSeen": "2026-12-07",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Etéreo Festival #3, Curitiba!",
@@ -11750,7 +11636,7 @@
   ],
   "id": "ed93380c097bb",
   "firstSeen": "2026-11-25",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Mortification",
@@ -11787,7 +11673,7 @@
   ],
   "id": "e51093f249f1b",
   "firstSeen": "2026-11-25",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Alcest",
@@ -11824,7 +11710,7 @@
   ],
   "id": "e818177e473bb",
   "firstSeen": "2026-11-25",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Pelos 4 Elementos: Uma Jornada Musical Sobre a Vida",
@@ -11877,7 +11763,7 @@
   ],
   "id": "e16a40e0d01da",
   "firstSeen": "2026-10-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Ballet de Kiev World Ballet Tour Apresenta o Lago dos Cisnes",
@@ -11930,7 +11816,7 @@
   ],
   "id": "e4ce0d955a1df",
   "firstSeen": "2026-12-01",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Buffalo Tom",
@@ -11983,7 +11869,7 @@
   ],
   "id": "e499490957a81",
   "firstSeen": "2026-10-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Totoro o Musical",
@@ -12020,7 +11906,7 @@
   ],
   "id": "e0bf2538feae4",
   "firstSeen": "2026-11-25",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Placebo",
@@ -12073,7 +11959,7 @@
   ],
   "id": "e299ac3a2798e",
   "firstSeen": "2026-10-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "The Skatalites : Curitiba",
@@ -12110,7 +11996,7 @@
   ],
   "id": "ebae0aa2d8db0",
   "firstSeen": "2026-12-23",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Sérgio Reis",
@@ -12163,7 +12049,7 @@
   ],
   "id": "effd89345390c",
   "firstSeen": "2026-10-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Candlelight: Disney Canções de Amor",
@@ -12220,7 +12106,7 @@
   ],
   "id": "ede57cadc4434",
   "firstSeen": "2026-12-18",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Candlelight: Coldplay & Imagine Dragons",
@@ -12255,7 +12141,7 @@
   ],
   "id": "eef65f8cfd466",
   "firstSeen": "2026-10-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Rhapsody Final Shows - Curitiba",
@@ -12307,7 +12193,7 @@
   ],
   "id": "e22c8705f9ffe",
   "firstSeen": "2026-11-25",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Gavin James",
@@ -12344,7 +12230,7 @@
   ],
   "id": "ef05708713368",
   "firstSeen": "2026-12-09",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Pauã em Seja Livre para Ser",
@@ -12381,7 +12267,7 @@
   ],
   "id": "e294cef515066",
   "firstSeen": "2026-10-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Déte Pexera Estreia Sua 11ª Turnê: Bobicinha Gostosa!",
@@ -12434,7 +12320,7 @@
   ],
   "id": "e448a73dac8ca",
   "firstSeen": "2026-12-15",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Uma Noite de Tango - Homenagem a Carlos Gardel e Astor Piazzolla",
@@ -12487,7 +12373,7 @@
   ],
   "id": "ecc5e986f1e86",
   "firstSeen": "2026-11-28",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Pigs & Diamonds - Pink Floyd Tribute - Urban Farm Animals 50Th Anniversary Tour",
@@ -12540,7 +12426,7 @@
   ],
   "id": "e4fe02281ee14",
   "firstSeen": "2026-12-11",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Raça Negra",
@@ -12593,7 +12479,7 @@
   ],
   "id": "e222eb0f3c874",
   "firstSeen": "2026-11-19",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Classicos do Rock Brasileiro",
@@ -12646,7 +12532,7 @@
   ],
   "id": "e2ed494722a4e",
   "firstSeen": "2026-12-16",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Michael Jackson Live Experience",
@@ -12683,7 +12569,7 @@
   ],
   "id": "e91bd2e498c8b",
   "firstSeen": "2026-10-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "O Motociclista No Globo Da Morte",
@@ -12721,7 +12607,7 @@
   ],
   "id": "e35c230d3b0ca",
   "firstSeen": "2026-12-24",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "29ª Conferência Espírita",
@@ -12759,7 +12645,7 @@
   ],
   "id": "ec3127a50731a",
   "firstSeen": "2026-10-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Caramelo - La Primera Vez",
@@ -12796,7 +12682,7 @@
   ],
   "id": "e90bc90d2ab6c",
   "firstSeen": "2026-12-09",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Iron Maiden Symphonic",
@@ -12849,7 +12735,7 @@
   ],
   "id": "e718011896414",
   "firstSeen": "2026-10-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Rick e Renner Pra Sempre",
@@ -12902,7 +12788,7 @@
   ],
   "id": "e66471a8868cb",
   "firstSeen": "2026-11-03",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Dilsinho +Ferrugem",
@@ -12955,7 +12841,7 @@
   ],
   "id": "eb6e20e011182",
   "firstSeen": "2026-12-01",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Paula Fernandes",
@@ -13008,7 +12894,7 @@
   ],
   "id": "e3d25aca7a28e",
   "firstSeen": "2026-10-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Classicos Encantados - o Musical In Concert",
@@ -13061,7 +12947,7 @@
   ],
   "id": "ebed53be7a4c5",
   "firstSeen": "2026-11-07",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Grease Highlights - o Musical In Concert",
@@ -13114,7 +13000,7 @@
   ],
   "id": "efa6b427d034a",
   "firstSeen": "2026-11-07",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Pink Floyd Experience In Concert",
@@ -13167,7 +13053,7 @@
   ],
   "id": "e2438ead7e4c8",
   "firstSeen": "2026-11-07",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Candlelight: O Melhor de Hans Zimmer",
@@ -13204,7 +13090,7 @@
   ],
   "id": "e6d6b7bda5f11",
   "firstSeen": "2026-12-08",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Seu Pereira",
@@ -13241,7 +13127,7 @@
   ],
   "id": "e6f54b14b0b6a",
   "firstSeen": "2026-12-19",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Emo Superstars - Curitiba",
@@ -13278,7 +13164,7 @@
   ],
   "id": "e5872136bf1a8",
   "firstSeen": "2026-12-24",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Kadabra - Show de Mágica",
@@ -13331,7 +13217,7 @@
   ],
   "id": "e1c60aa7a76f7",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Europe 2027",
@@ -13384,7 +13270,7 @@
   ],
   "id": "ebb898b64d217",
   "firstSeen": "2026-11-25",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Surto Coletivo - Temporada 2027",
@@ -13437,7 +13323,7 @@
   ],
   "id": "ef2041a60bc9b",
   "firstSeen": "2026-12-18",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Gongada Drag",
@@ -13474,7 +13360,7 @@
   ],
   "id": "e785677cdfb0e",
   "firstSeen": "2026-12-23",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Almah Experience 2027 | Curitiba",
@@ -13511,7 +13397,7 @@
   ],
   "id": "ed88ed559e490",
   "firstSeen": "2026-12-01",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Architects",
@@ -13564,7 +13450,7 @@
   ],
   "id": "ee05902b082fb",
   "firstSeen": "2026-11-25",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Negócios Exponenciais",
@@ -13603,7 +13489,7 @@
   ],
   "id": "e3ad14b803247",
   "firstSeen": "2026-12-03",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Martinho da Vila e Mart'nália",
@@ -13656,7 +13542,7 @@
   ],
   "id": "e32d095e161f7",
   "firstSeen": "2026-10-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Pedro Paulo e Alex",
@@ -13709,7 +13595,7 @@
   ],
   "id": "e856908c93d00",
   "firstSeen": "2026-12-21",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Vice-Versa | Arnaldo Antunes e Adriana Calcanhotto",
@@ -13762,7 +13648,7 @@
   ],
   "id": "e5e63615d5cac",
   "firstSeen": "2026-10-28",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Festival Coolritiba 2027",
@@ -13799,7 +13685,7 @@
   ],
   "id": "ea826d2047c51",
   "firstSeen": "2026-11-01",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Peça PSICÓLOGA SEGUNDO MEU PSIQUIATRA - COM HUMBERTO MARTINS E ALINE MÜLLER",
@@ -13837,7 +13723,7 @@
   ],
   "id": "ec15dae2f2c81",
   "firstSeen": "2026-11-19",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Amado Batista - Especial Dia das Mães",
@@ -13890,7 +13776,7 @@
   ],
   "id": "e032c8a6664f5",
   "firstSeen": "2026-12-11",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "ElixirConf BR",
@@ -13928,7 +13814,7 @@
   ],
   "id": "e60b8ce7f78e3",
   "firstSeen": "2026-11-20",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Xxxperience 2027",
@@ -13981,7 +13867,7 @@
   ],
   "id": "e889c68026dd4",
   "firstSeen": "2026-11-22",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Festival Coolritiba 2027",
@@ -14019,7 +13905,7 @@
   ],
   "id": "eb27c82f2c9e8",
   "firstSeen": "2026-12-11",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "A Bela e a Fera Symphonic - o Musical",
@@ -14072,7 +13958,7 @@
   ],
   "id": "e26d6672b9f2d",
   "firstSeen": "2026-11-25",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Abba Experience Extreme In Concert",
@@ -14125,7 +14011,7 @@
   ],
   "id": "e14a1bd307d7e",
   "firstSeen": "2026-11-25",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "La Dispute (Eua) + Zeta (Venezuela)",
@@ -14162,7 +14048,7 @@
   ],
   "id": "eae5f78cd2d89",
   "firstSeen": "2026-11-28",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Boma Cwb",
@@ -14215,7 +14101,7 @@
   ],
   "id": "e22eb7cf796e3",
   "firstSeen": "2026-11-29",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Show: Maria Clara e JP – Brincar e Imaginar",
@@ -14253,7 +14139,7 @@
   ],
   "id": "e593742840ab3",
   "firstSeen": "2026-12-17",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "\"rindo Alto\" com Paulinho Mixaria",
@@ -14306,7 +14192,7 @@
   ],
   "id": "e980ab0ef8558",
   "firstSeen": "2026-12-06",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  },
  {
   "title": "Candlelight: Especial Dia dos Namorados",
@@ -14343,6 +14229,6 @@
   ],
   "id": "e2e1bcc227bcc",
   "firstSeen": "2026-12-12",
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
  }
 ]
