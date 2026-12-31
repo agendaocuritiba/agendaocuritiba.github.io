@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e0ca3d88d1d02@agendao-curitiba
+DTSTAMP:20261231T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270417T190000
+DTEND;TZID=America/Sao_Paulo:20270417T210000
+SUMMARY:Candlelight: Tributo a Adele
+LOCATION:Teatro da FEP\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/e0ca3d88d1d02.html
+URL:https://agendaocuritiba.github.io/e/e0ca3d88d1d02.html
+END:VEVENT
+END:VCALENDAR
