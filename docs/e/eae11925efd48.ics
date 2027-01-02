@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eae11925efd48@agendao-curitiba
+DTSTAMP:20270102T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270116T203000
+DTEND;TZID=America/Sao_Paulo:20270116T223000
+SUMMARY:Boku no Comedian com Gabriel Ozaki e Jerval Machado / Stand Up Comedy
+LOCATION:Gaslight Comedy Club\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/eae11925efd48.html
+URL:https://agendaocuritiba.github.io/e/eae11925efd48.html
+END:VEVENT
+END:VCALENDAR

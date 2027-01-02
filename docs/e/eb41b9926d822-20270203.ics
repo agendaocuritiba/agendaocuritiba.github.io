@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Agendao Curitiba//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eb41b9926d822-2027-02-03@agendao-curitiba
+DTSTAMP:20270102T090000Z
+DTSTART;TZID=America/Sao_Paulo:20270203T203000
+DTEND;TZID=America/Sao_Paulo:20270203T223000
+SUMMARY:Quarta Do Improviso / Show De Improvisação
+LOCATION:Gaslight Comedy Club\, Curitiba - PR
+DESCRIPTION:https://agendaocuritiba.github.io/e/eb41b9926d822.html
+URL:https://agendaocuritiba.github.io/e/eb41b9926d822.html
+END:VEVENT
+END:VCALENDAR
